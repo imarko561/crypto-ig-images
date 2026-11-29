@@ -1,7 +1,7 @@
 [
   {
-    "dir": "posts/2026-11-29/012817-1",
-    "theme": "neon",
+    "dir": "posts/2026-11-29/211237-1",
+    "theme": "chart",
     "images": [
       "slide_01.png",
       "slide_02.png",
@@ -9,46 +9,8 @@
       "slide_04.png",
       "slide_05.png"
     ],
-    "caption": "Who really owns Tether? 👀 The FT reports a Russian VC with Kaspersky ties holds a multibillion-dollar stake. USDT is everywhere in crypto. Does ownership transparency matter to you?\n\n#crypto #tether #usdt #stablecoin #cryptonews #FT",
-    "source_url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607"
-  },
-  {
-    "dir": "posts/2026-11-29/012817-2",
-    "theme": "bold",
-    "images": [
-      "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
-    ],
-    "caption": "A European central bank just hit the brakes on bitcoin. 🛑 Latvia's bank pushes back on reserve plans and stays cautious on tokenization. Smart caution or missed opportunity?\n\n#crypto #bitcoin #latvia #bitcoinreserve #regulation #cryptonews",
-    "source_url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
-  },
-  {
-    "dir": "posts/2026-11-29/012817-3",
-    "theme": "term",
-    "images": [
-      "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
-    ],
-    "caption": "$1.4B stolen. The investigation is finished. And you can't read it. 🔒 Bybit's hack postmortem is staying under wraps. Should exchanges be forced to publish these?\n\n#crypto #bybit #hack #cybersecurity #cryptonews #transparency",
-    "source_url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it"
-  },
-  {
-    "dir": "posts/2026-11-29/012817-4",
-    "theme": "sunset",
-    "images": [
-      "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
-    ],
-    "caption": "CZ is NOT happy with Netflix. 🎬 He calls 'The Altruists' basically defamation and says lawyers are involved. Is he right, or is this just PR damage control?\n\n#crypto #cz #binance #netflix #sbf #cryptonews",
-    "source_url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599"
+    "story": "story.png",
+    "caption": "Bitcoin ETFs just set a record, and not a good one. About $5.5B left in November, topping June's $4.51B. Eight straight days of outflows. Smart money exit or buying chance?\n\n#bitcoin #crypto #bitcoinetf #btc #investing #cryptonews",
+    "source_url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
   }
 ]
