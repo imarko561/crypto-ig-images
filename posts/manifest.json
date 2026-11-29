@@ -1,7 +1,7 @@
 [
   {
-    "dir": "posts/2026-11-29/220857-1",
-    "theme": "paper",
+    "dir": "posts/2026-11-29/230953-1",
+    "theme": "neon",
     "images": [
       "slide_01.png",
       "slide_02.png",
@@ -10,7 +10,7 @@
       "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Is encryption under AI threat? Top cryptographers just formed a group to disclose cryptographic breaks, amid unconfirmed rumors of AI breakthroughs. Do you trust today's encryption?\n\n#crypto #bitcoin #encryption #AI #cybersecurity #blockchain",
-    "source_url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622"
+    "caption": "A single exploit just erased a token. $5.71M in USDT was drained from Pots Money's IBS on BNB Chain, and the funds still sit in one wallet. Would you trust a small DeFi app with your money?\n\n#crypto #hack #defi #bnbchain #usdt #cryptonews",
+    "source_url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
 ]
