@@ -1,36 +1,44 @@
 [
   {
-    "dir": "posts/2026-12-02/185229-1",
+    "dir": "posts/2026-12-02/190815-1",
     "theme": "studio",
     "design": {
-      "format": "single",
-      "slides": 0,
-      "end": false,
-      "layout": "frame",
-      "palette": "violet",
-      "font": "grotesk",
-      "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
-      "slide_layouts": [],
-      "mark": false,
-      "next_word": "Next",
-      "follow_head": "Don't miss the *next one*"
+      "format": "gallery",
+      "slides": 3,
+      "end": true,
+      "layout": "stat",
+      "palette": "orange",
+      "font": "anton",
+      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
+      "slide_layouts": [
+        "side",
+        "imgtop",
+        "imgbot"
+      ],
+      "mark": true,
+      "next_word": "More",
+      "follow_head": "Save this *post*"
     },
     "images": [
-      "slide_01.png"
+      "slide_01.png",
+      "slide_02.png",
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Binance just served hackers a court order, inside bitcoin payments. 23,444 tiny transfers carried a $6.5B freezing order, but a court order can't move stolen coins. Does this actually work?\n\n▪️ Binance sent 23,444 tiny bitcoin payments carrying a message to serve a court order.\n▪️ The Abu Dhabi court order targets more than 23,000 addresses tied to the October hack.\n▪️ A court order can't move the stolen coins by itself, so the hackers can still ignore it.\n\nSources: Decrypt, Bitcoin Magazine, CoinDesk\n\n#crypto #bitcoin #binance #cryptohack #cryptonews #blockchain",
-    "event": "Binance serves an Abu Dhabi court freezing order to hackers through 23,444 tiny bitcoin payments",
-    "title": "Binance *served* hackers a court order on-chain",
+    "caption": "XRP's lending launch just hit the brakes. 🛑 Ripple and validators pulled their votes after checks found issues, killing the Dec. 11 date. Smart caution or a worrying sign for XRPL?\n\nSources: CoinDesk, CryptoNews, U.Today\n\n#crypto #xrp #ripple #xrpledger #defi #cryptonews",
+    "event": "Ripple and XRP Ledger validators withdraw votes on lending amendments, cancelling the December launch after formal verification found issues",
+    "title": "XRP's big launch just got *pulled*",
     "source_titles": [
-      "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-      "Binance Serves Court Order to Bitcoin Hackers Through 23,444 Tiny Payments",
-      "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments"
+      "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+      "Ripple and validators pull XRP Ledger lending votes, scrapping Dec. 11 launch",
+      "Ripple Withdraws Support for Major XRP Ledger Lending Amendments"
     ],
     "source_urls": [
-      "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
-      "https://bitcoinmagazine.com/news/binance-court-order-bitcoin-hackers",
-      "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
+      "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+      "https://cryptonews.com/news/xrpl-lending-votes-withdrawn-formal-verification/",
+      "https://u.today/ripple-withdraws-support-for-major-xrp-ledger-lending-amendments"
     ]
   }
 ]

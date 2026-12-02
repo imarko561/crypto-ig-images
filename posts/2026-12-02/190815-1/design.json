@@ -1,0 +1,17 @@
+{
+  "format": "gallery",
+  "slides": 3,
+  "end": true,
+  "layout": "stat",
+  "palette": "orange",
+  "font": "anton",
+  "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
+  "slide_layouts": [
+    "side",
+    "imgtop",
+    "imgbot"
+  ],
+  "mark": true,
+  "next_word": "More",
+  "follow_head": "Save this *post*"
+}
