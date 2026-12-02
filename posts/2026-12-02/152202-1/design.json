@@ -1,0 +1,13 @@
+{
+  "seed": 13,
+  "format": "carousel",
+  "layout": "frame",
+  "palette": "violet",
+  "font": "archivo",
+  "art_style": "classical oil painting, renaissance style, dramatic chiaroscuro",
+  "mark": true,
+  "text_style": "card",
+  "first_image": "imgbot",
+  "next_word": "Swipe",
+  "follow_head": "Save this *post*"
+}
