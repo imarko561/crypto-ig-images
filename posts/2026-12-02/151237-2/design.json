@@ -1,0 +1,13 @@
+{
+  "seed": 14,
+  "format": "single",
+  "layout": "stack",
+  "palette": "gold",
+  "font": "anton",
+  "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
+  "mark": false,
+  "text_style": "plain",
+  "first_image": "imgbot",
+  "next_word": "More",
+  "follow_head": "Save this *post*"
+}

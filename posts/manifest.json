@@ -1,7 +1,7 @@
 [
   {
-    "dir": "posts/2026-12-02/140808-1",
-    "theme": "radar",
+    "dir": "posts/2026-12-02/151237-1",
+    "theme": "studio",
     "images": [
       "slide_01.png",
       "slide_02.png",
@@ -10,7 +10,31 @@
       "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Binance just served a court order... through the blockchain. 23,444 tiny bitcoin payments carried the message to addresses tied to the October hack. Smart legal move or just a stunt?\n\n#crypto #bitcoin #binance #cryptonews #hack #blockchain",
-    "source_url": "https://bitcoinmagazine.com/news/binance-court-order-bitcoin-hackers"
+    "caption": "Bitcoin is back under $60K and bond yields are above 5%. Rate hike bets are growing ahead of next week's Fed meeting. Is this the dip to buy or the start of more pain?\n\n#crypto #bitcoin #btc #fed #interestrates #cryptonews",
+    "source_url": "https://bitcoinmagazine.com/markets/bitcoin-price-under-60000-rate-hike"
+  },
+  {
+    "dir": "posts/2026-12-02/151237-2",
+    "theme": "studio",
+    "images": [
+      "slide_01.png"
+    ],
+    "story": "story.png",
+    "caption": "Binance just served a court order by sending 23,444 tiny bitcoin payments. The message targets addresses tied to the October hack. Genius legal move or pure theatre?\n\n▪️ Binance's lawyers sent tiny bitcoin payments carrying an on-chain message to serve a court order.\n▪️ The Abu Dhabi court's freezing order was aimed at more than 23,000 addresses tied to the October hack.\n▪️ Hackers may never read it. But is this a smart new way to serve legal papers?\n\n#crypto #bitcoin #binance #hack #blockchain #cryptonews",
+    "source_url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
+  },
+  {
+    "dir": "posts/2026-12-02/151237-3",
+    "theme": "studio",
+    "images": [
+      "slide_01.png",
+      "slide_02.png",
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png"
+    ],
+    "story": "story.png",
+    "caption": "USD1 slid to $0.94 and the OCC says it will look into it. Lawmakers are also questioning its bank charter. Would you hold a stablecoin with this much political heat?\n\n#crypto #stablecoin #usd1 #worldliberty #regulation #cryptonews",
+    "source_url": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress"
   }
 ]

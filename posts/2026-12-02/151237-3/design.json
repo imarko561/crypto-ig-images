@@ -1,0 +1,13 @@
+{
+  "seed": 15,
+  "format": "gallery",
+  "layout": "frame",
+  "palette": "red",
+  "font": "grotesk",
+  "art_style": "surreal conceptual art, impossible scale, clean simple composition",
+  "mark": false,
+  "text_style": "plain",
+  "first_image": "imgtop",
+  "next_word": "Next",
+  "follow_head": "Save this *post*"
+}
