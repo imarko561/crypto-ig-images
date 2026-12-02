@@ -1,16 +1,39 @@
 [
   {
-    "dir": "posts/2026-12-02/170803-1",
+    "dir": "posts/2026-12-02/184633-1",
     "theme": "studio",
+    "design": {
+      "format": "carousel",
+      "slides": 1,
+      "end": false,
+      "layout": "split",
+      "palette": "red",
+      "font": "oswald",
+      "art_style": "surreal conceptual art, impossible scale, clean simple composition",
+      "slide_layouts": [
+        "plain"
+      ],
+      "mark": false,
+      "next_word": "Swipe",
+      "follow_head": "Don't miss the *next one*"
+    },
     "images": [
       "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
+      "slide_02.png"
     ],
     "story": "story.png",
-    "caption": "10 days. $4.18B gone. Bitcoin ETF holders are heading for the exit. Glassnode flags possible hedge fund selling and holders are sitting on about 25% losses. Is this capitulation or only the start?\n\n#crypto #bitcoin #bitcoinetf #btc #cryptonews #glassnode",
-    "source_url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "caption": "Binance just texted hackers... on the blockchain. 23,444 tiny bitcoin payments carried a $6.5B Abu Dhabi freezing order. But a court order can't actually move the coins. Will this ever work?\n\nSources: Decrypt, Bitcoin Magazine, CoinDesk\n\n#crypto #bitcoin #binance #hack #cryptonews #blockchain",
+    "event": "Binance serves Abu Dhabi court freezing order to hackers via 23,444 tiny bitcoin payments",
+    "title": "Binance *served* hackers a court order in *bitcoin*",
+    "source_titles": [
+      "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
+      "Binance Serves Court Order to Bitcoin Hackers Through 23,444 Tiny Payments",
+      "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments"
+    ],
+    "source_urls": [
+      "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
+      "https://bitcoinmagazine.com/news/binance-court-order-bitcoin-hackers",
+      "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
+    ]
   }
 ]
