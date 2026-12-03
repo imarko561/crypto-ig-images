@@ -1,0 +1,17 @@
+{
+  "format": "carousel",
+  "slides": 3,
+  "end": true,
+  "layout": "stat",
+  "palette": "orange",
+  "font": "bebas",
+  "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
+  "slide_layouts": [
+    "quote",
+    "band",
+    "split"
+  ],
+  "mark": false,
+  "next_word": "Keep reading",
+  "follow_head": "Follow for *more*"
+}

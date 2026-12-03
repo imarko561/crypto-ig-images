@@ -1,23 +1,23 @@
 [
   {
-    "dir": "posts/2026-12-03/170157-1",
+    "dir": "posts/2026-12-03/170747-1",
     "theme": "studio",
     "design": {
-      "format": "gallery",
+      "format": "carousel",
       "slides": 3,
       "end": true,
-      "layout": "frame",
-      "palette": "blue",
-      "font": "archivo",
-      "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
+      "layout": "stat",
+      "palette": "orange",
+      "font": "bebas",
+      "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
       "slide_layouts": [
-        "imgtop",
-        "imgbot",
-        "full"
+        "quote",
+        "band",
+        "split"
       ],
-      "mark": true,
-      "next_word": "More",
-      "follow_head": "Don't miss the *next one*"
+      "mark": false,
+      "next_word": "Keep reading",
+      "follow_head": "Follow for *more*"
     },
     "images": [
       "slide_01.png",
@@ -27,18 +27,18 @@
       "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Bitcoin just had its ugliest day in four years. 📉 Quantum and AI fears hit while ~$2B in bets got wiped. Long-term holders are reportedly buying. Are you buying this dip or staying away?\n\nSources: Decrypt, Cointelegraph, CryptoSlate\n\n#crypto #bitcoin #btc #cryptocrash #quantum #bitcoinnews",
-    "event": "Bitcoin crashes to a 28-month low near $52K amid quantum and AI cryptography fears and about $2B in unwound crypto bets",
-    "title": "Bitcoin's worst day in *4 years*",
+    "caption": "Coins untouched for 17 years just moved. 👀 16 wallets, 50 BTC each, right after the NSA quantum alert. Analysts say it may be a precaution, but nobody knows. Smart upgrade or early warning?\n\nSources: Bitcoin Magazine, Cointelegraph, CoinDesk\n\n#crypto #bitcoin #btc #quantum #whalealert #cryptonews",
+    "event": "Bitcoin wallets dormant since 2009 move 800 BTC after NSA post-quantum alert",
+    "title": "Satoshi-era coins *just woke up*",
     "source_titles": [
-      "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-      "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
-      "Bitcoin crashes to two-year low as quantum fears mount and nearly $2 billion in crypto bets unravel"
+      "Bitcoin Wallets Dormant Since 2009 Move 800 BTC Amid Quantum Fears",
+      "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
+      "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert"
     ],
     "source_urls": [
-      "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
-      "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/"
+      "https://bitcoinmagazine.com/news/dormant-2009-bitcoin-wallets-move-800-btc",
+      "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years"
     ]
   }
 ]
