@@ -1,0 +1,17 @@
+{
+  "format": "gallery",
+  "slides": 3,
+  "end": true,
+  "layout": "frame",
+  "palette": "blue",
+  "font": "archivo",
+  "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
+  "slide_layouts": [
+    "imgtop",
+    "imgbot",
+    "full"
+  ],
+  "mark": true,
+  "next_word": "More",
+  "follow_head": "Don't miss the *next one*"
+}

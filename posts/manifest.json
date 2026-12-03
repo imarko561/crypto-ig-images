@@ -1,23 +1,23 @@
 [
   {
-    "dir": "posts/2026-12-02/190815-1",
+    "dir": "posts/2026-12-03/170157-1",
     "theme": "studio",
     "design": {
       "format": "gallery",
       "slides": 3,
       "end": true,
-      "layout": "stat",
-      "palette": "orange",
-      "font": "anton",
-      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
+      "layout": "frame",
+      "palette": "blue",
+      "font": "archivo",
+      "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
       "slide_layouts": [
-        "side",
         "imgtop",
-        "imgbot"
+        "imgbot",
+        "full"
       ],
       "mark": true,
       "next_word": "More",
-      "follow_head": "Save this *post*"
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
       "slide_01.png",
@@ -27,18 +27,18 @@
       "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "XRP's lending launch just hit the brakes. 🛑 Ripple and validators pulled their votes after checks found issues, killing the Dec. 11 date. Smart caution or a worrying sign for XRPL?\n\nSources: CoinDesk, CryptoNews, U.Today\n\n#crypto #xrp #ripple #xrpledger #defi #cryptonews",
-    "event": "Ripple and XRP Ledger validators withdraw votes on lending amendments, cancelling the December launch after formal verification found issues",
-    "title": "XRP's big launch just got *pulled*",
+    "caption": "Bitcoin just had its ugliest day in four years. 📉 Quantum and AI fears hit while ~$2B in bets got wiped. Long-term holders are reportedly buying. Are you buying this dip or staying away?\n\nSources: Decrypt, Cointelegraph, CryptoSlate\n\n#crypto #bitcoin #btc #cryptocrash #quantum #bitcoinnews",
+    "event": "Bitcoin crashes to a 28-month low near $52K amid quantum and AI cryptography fears and about $2B in unwound crypto bets",
+    "title": "Bitcoin's worst day in *4 years*",
     "source_titles": [
-      "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-      "Ripple and validators pull XRP Ledger lending votes, scrapping Dec. 11 launch",
-      "Ripple Withdraws Support for Major XRP Ledger Lending Amendments"
+      "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+      "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+      "Bitcoin crashes to two-year low as quantum fears mount and nearly $2 billion in crypto bets unravel"
     ],
     "source_urls": [
-      "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
-      "https://cryptonews.com/news/xrpl-lending-votes-withdrawn-formal-verification/",
-      "https://u.today/ripple-withdraws-support-for-major-xrp-ledger-lending-amendments"
+      "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+      "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/"
     ]
   }
 ]
