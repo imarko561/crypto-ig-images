@@ -1,44 +1,38 @@
 [
   {
-    "dir": "posts/2026-12-03/170747-1",
+    "dir": "posts/2026-12-03/190806-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 3,
-      "end": true,
-      "layout": "stat",
-      "palette": "orange",
+      "format": "single",
+      "slides": 0,
+      "end": false,
+      "layout": "stack",
+      "palette": "violet",
       "font": "bebas",
-      "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
-      "slide_layouts": [
-        "quote",
-        "band",
-        "split"
-      ],
+      "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
+      "slide_layouts": [],
       "mark": false,
-      "next_word": "Keep reading",
-      "follow_head": "Follow for *more*"
+      "next_word": "Next",
+      "follow_head": "Save this *post*"
     },
     "images": [
-      "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
+      "slide_01.png"
     ],
     "story": "story.png",
-    "caption": "Coins untouched for 17 years just moved. 👀 16 wallets, 50 BTC each, right after the NSA quantum alert. Analysts say it may be a precaution, but nobody knows. Smart upgrade or early warning?\n\nSources: Bitcoin Magazine, Cointelegraph, CoinDesk\n\n#crypto #bitcoin #btc #quantum #whalealert #cryptonews",
-    "event": "Bitcoin wallets dormant since 2009 move 800 BTC after NSA post-quantum alert",
-    "title": "Satoshi-era coins *just woke up*",
+    "caption": "A warning, not a break, and Bitcoin still fell 11%+ in a day. The NSA wants quantum-safe encryption now, but says there's no immediate widespread threat. Fear or smart pricing? Tell us below.\n\n▪️ Bitcoin fell more than 11% in a day after tech giants and US agencies pushed quantum-safe encryption.\n▪️ It wants an immediate switch after AI companies privately shared cryptographic discoveries.\n▪️ Officials say existing encryption faces no immediate, widespread threat from AI.\n\nSources: Decrypt, Cointelegraph, The Block\n\n#crypto #bitcoin #btc #quantum #NSA #cryptonews",
+    "event": "Bitcoin plunges double digits after NSA and Big Tech urge a faster switch to post-quantum cryptography",
+    "title": "The *NSA* just spooked *Bitcoin*",
     "source_titles": [
-      "Bitcoin Wallets Dormant Since 2009 Move 800 BTC Amid Quantum Fears",
-      "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
-      "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert"
+      "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+      "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
+      "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
+      "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research"
     ],
     "source_urls": [
-      "https://bitcoinmagazine.com/news/dormant-2009-bitcoin-wallets-move-800-btc",
-      "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years"
+      "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
+      "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+      "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534"
     ]
   }
 ]
