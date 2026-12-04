@@ -1,44 +1,36 @@
 [
   {
-    "dir": "posts/2026-12-04/190636-1",
+    "dir": "posts/2026-12-04/201652-1",
     "theme": "studio",
     "design": {
-      "format": "gallery",
-      "slides": 3,
+      "format": "reel",
+      "slides": 4,
       "end": true,
-      "layout": "frame",
-      "palette": "news",
-      "font": "archivo",
-      "art_style": "surreal conceptual art, impossible scale, clean simple composition",
-      "slide_layouts": [
-        "side",
-        "imgbot",
-        "imgtop"
-      ],
-      "mark": false,
+      "layout": "poster",
+      "palette": "gold",
+      "font": "bebas",
+      "art_style": "retro 1980s synthwave poster art, sunset grid, chrome reflections",
+      "slide_layouts": [],
+      "mark": true,
       "next_word": "Next",
-      "follow_head": "Stay *ahead*"
+      "follow_head": "Don't miss the *next one*",
+      "reel_text": "center",
+      "transition": "zoomin"
     },
-    "images": [
-      "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
-    ],
+    "images": [],
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
     "story": "story.png",
-    "caption": "Bitcoin miners just got a new power bill.\n\n• Trump signed a law: miners and data centers pay their own grid costs\n• House vote: 249-176\n• AI data centers are covered too\n\nFair rule or a hit to miners? Tell us below.\n\nSources: Bitcoin Magazine, CryptoNews, Cointelegraph\n\n#crypto #bitcoin #bitcoinmining #trump #regulation #AI",
-    "event": "Trump signs permitting law requiring bitcoin miners and AI data centers to pay their own grid costs",
-    "title": "Miners now *pay the bill* for their power",
+    "caption": "A major bank just cut its bitcoin forecast in half. Standard Chartered now sees $60K by end of 2026, down from $100K, blaming AI and quantum risks. Smart caution or selling the bottom? Tell us below.\n\nSources: The Block, Decrypt\n\n#crypto #bitcoin #btc #standardchartered #quantum #cryptonews",
+    "event": "Standard Chartered halves its long-term bitcoin price forecasts through 2030, citing AI and quantum risks",
+    "title": "A big bank just *halved* its bitcoin forecast",
     "source_titles": [
-      "Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs",
-      "Congress sends Trump bill making bitcoin miners and data centers pay their own grid costs",
-      "Trump signs law making data centers pay their own grid costs"
+      "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+      "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks"
     ],
     "source_urls": [
-      "https://bitcoinmagazine.com/politics/trump-signs-law-bitcoin-grid-costs",
-      "https://cryptonews.com/news/congress-bill-bitcoin-miners-grid-costs/",
-      "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+      "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks"
     ]
   }
 ]
