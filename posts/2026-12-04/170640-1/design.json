@@ -1,0 +1,16 @@
+{
+  "format": "carousel",
+  "slides": 2,
+  "end": true,
+  "layout": "stat",
+  "palette": "mint",
+  "font": "anton",
+  "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
+  "slide_layouts": [
+    "split",
+    "quote"
+  ],
+  "mark": true,
+  "next_word": "More",
+  "follow_head": "Follow for *more*"
+}
