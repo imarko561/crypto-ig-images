@@ -1,0 +1,17 @@
+{
+  "format": "gallery",
+  "slides": 3,
+  "end": true,
+  "layout": "frame",
+  "palette": "news",
+  "font": "archivo",
+  "art_style": "surreal conceptual art, impossible scale, clean simple composition",
+  "slide_layouts": [
+    "side",
+    "imgbot",
+    "imgtop"
+  ],
+  "mark": false,
+  "next_word": "Next",
+  "follow_head": "Stay *ahead*"
+}

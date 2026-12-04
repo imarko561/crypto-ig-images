@@ -1,40 +1,44 @@
 [
   {
-    "dir": "posts/2026-12-04/170640-1",
+    "dir": "posts/2026-12-04/190636-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 2,
+      "format": "gallery",
+      "slides": 3,
       "end": true,
-      "layout": "stat",
-      "palette": "mint",
-      "font": "anton",
-      "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
+      "layout": "frame",
+      "palette": "news",
+      "font": "archivo",
+      "art_style": "surreal conceptual art, impossible scale, clean simple composition",
       "slide_layouts": [
-        "split",
-        "quote"
+        "side",
+        "imgbot",
+        "imgtop"
       ],
-      "mark": true,
-      "next_word": "More",
-      "follow_head": "Follow for *more*"
+      "mark": false,
+      "next_word": "Next",
+      "follow_head": "Stay *ahead*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
-      "slide_04.png"
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Coins untouched since 2009 just moved. 👀 About 4,900 BTC left 98 early addresses, apparently a defensive shift as quantum fears grow. Nobody has confirmed why. Are early miners prepping for quantum, or is it something else?\n\nSources: The Defiant, CoinDesk\n\n#crypto #bitcoin #btc #satoshi #quantum #whalealert",
-    "event": "About 4,900 BTC from 98 early 2009-2010 Bitcoin addresses moves to new addresses amid quantum fears",
-    "title": "Satoshi-era coins just *woke up*",
+    "caption": "Bitcoin miners just got a new power bill.\n\n• Trump signed a law: miners and data centers pay their own grid costs\n• House vote: 249-176\n• AI data centers are covered too\n\nFair rule or a hit to miners? Tell us below.\n\nSources: Bitcoin Magazine, CryptoNews, Cointelegraph\n\n#crypto #bitcoin #bitcoinmining #trump #regulation #AI",
+    "event": "Trump signs permitting law requiring bitcoin miners and AI data centers to pay their own grid costs",
+    "title": "Miners now *pay the bill* for their power",
     "source_titles": [
-      "About 4,900 BTC Moves From 2009 and 2010 Addresses",
-      "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift"
+      "Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs",
+      "Congress sends Trump bill making bitcoin miners and data centers pay their own grid costs",
+      "Trump signs law making data centers pay their own grid costs"
     ],
     "source_urls": [
-      "https://thedefiant.io/news/blockchains/about-4-900-btc-moves-from-2009-and-2010-addresses",
-      "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift"
+      "https://bitcoinmagazine.com/politics/trump-signs-law-bitcoin-grid-costs",
+      "https://cryptonews.com/news/congress-bill-bitcoin-miners-grid-costs/",
+      "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     ]
   }
 ]
