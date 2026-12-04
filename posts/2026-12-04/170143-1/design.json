@@ -1,0 +1,18 @@
+{
+  "format": "carousel",
+  "slides": 4,
+  "end": true,
+  "layout": "split",
+  "palette": "paper",
+  "font": "grotesk",
+  "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
+  "slide_layouts": [
+    "center",
+    "band",
+    "split",
+    "bignum"
+  ],
+  "mark": false,
+  "next_word": "Swipe",
+  "follow_head": "Stay *ahead*"
+}

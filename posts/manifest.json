@@ -1,38 +1,50 @@
 [
   {
-    "dir": "posts/2026-12-03/190806-1",
+    "dir": "posts/2026-12-04/170143-1",
     "theme": "studio",
     "design": {
-      "format": "single",
-      "slides": 0,
-      "end": false,
-      "layout": "stack",
-      "palette": "violet",
-      "font": "bebas",
-      "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
-      "slide_layouts": [],
+      "format": "carousel",
+      "slides": 4,
+      "end": true,
+      "layout": "split",
+      "palette": "paper",
+      "font": "grotesk",
+      "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
+      "slide_layouts": [
+        "center",
+        "band",
+        "split",
+        "bignum"
+      ],
       "mark": false,
-      "next_word": "Next",
-      "follow_head": "Save this *post*"
+      "next_word": "Swipe",
+      "follow_head": "Stay *ahead*"
     },
     "images": [
-      "slide_01.png"
+      "slide_01.png",
+      "slide_02.png",
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png",
+      "slide_06.png"
     ],
     "story": "story.png",
-    "caption": "A warning, not a break, and Bitcoin still fell 11%+ in a day. The NSA wants quantum-safe encryption now, but says there's no immediate widespread threat. Fear or smart pricing? Tell us below.\n\n▪️ Bitcoin fell more than 11% in a day after tech giants and US agencies pushed quantum-safe encryption.\n▪️ It wants an immediate switch after AI companies privately shared cryptographic discoveries.\n▪️ Officials say existing encryption faces no immediate, widespread threat from AI.\n\nSources: Decrypt, Cointelegraph, The Block\n\n#crypto #bitcoin #btc #quantum #NSA #cryptonews",
-    "event": "Bitcoin plunges double digits after NSA and Big Tech urge a faster switch to post-quantum cryptography",
-    "title": "The *NSA* just spooked *Bitcoin*",
+    "caption": "The biggest bitcoin treasury bet in Japan just blinked. Metaplanet may sell ~15% of its BTC and dropped its 100K target. Smart risk management or the start of treasury firms folding? 👇\n\nSources: Bitcoin Magazine, Decrypt, Cointelegraph\n\n#crypto #bitcoin #metaplanet #bitcointreasury #btc #cryptonews",
+    "event": "Metaplanet revises capital policy to allow selling about 15% of its bitcoin and drops its 100,000 BTC target",
+    "title": "A *bitcoin* believer just said *\"maybe we sell\"*",
     "source_titles": [
-      "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
-      "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
-      "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
-      "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research"
+      "Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal",
+      "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
+      "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+      "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
+      "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target"
     ],
     "source_urls": [
-      "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
-      "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
-      "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534"
+      "https://bitcoinmagazine.com/news/metaplanet-sell-15-percent-bitcoin",
+      "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+      "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
+      "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target"
     ]
   }
 ]
