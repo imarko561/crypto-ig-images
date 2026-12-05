@@ -1,0 +1,18 @@
+{
+  "format": "carousel",
+  "slides": 4,
+  "end": true,
+  "layout": "stack",
+  "palette": "blue",
+  "font": "oswald",
+  "art_style": "isometric 3D miniature diorama, tilt-shift, tiny detailed world",
+  "slide_layouts": [
+    "bignum",
+    "band",
+    "card",
+    "split"
+  ],
+  "mark": false,
+  "next_word": "Next",
+  "follow_head": "Follow for *more*"
+}

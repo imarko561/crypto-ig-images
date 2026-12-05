@@ -1,28 +1,36 @@
 [
   {
-    "dir": "posts/2026-12-04/201652-1",
+    "dir": "posts/2026-12-05/170137-1",
     "theme": "studio",
     "design": {
-      "format": "reel",
+      "format": "carousel",
       "slides": 4,
       "end": true,
-      "layout": "poster",
-      "palette": "gold",
-      "font": "bebas",
-      "art_style": "retro 1980s synthwave poster art, sunset grid, chrome reflections",
-      "slide_layouts": [],
-      "mark": true,
+      "layout": "stack",
+      "palette": "blue",
+      "font": "oswald",
+      "art_style": "isometric 3D miniature diorama, tilt-shift, tiny detailed world",
+      "slide_layouts": [
+        "bignum",
+        "band",
+        "card",
+        "split"
+      ],
+      "mark": false,
       "next_word": "Next",
-      "follow_head": "Don't miss the *next one*",
-      "reel_text": "center",
-      "transition": "zoomin"
+      "follow_head": "Follow for *more*"
     },
-    "images": [],
-    "video": "reel.mp4",
-    "cover": "reel_cover.jpg",
+    "images": [
+      "slide_01.png",
+      "slide_02.png",
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png",
+      "slide_06.png"
+    ],
     "story": "story.png",
-    "caption": "A major bank just cut its bitcoin forecast in half. Standard Chartered now sees $60K by end of 2026, down from $100K, blaming AI and quantum risks. Smart caution or selling the bottom? Tell us below.\n\nSources: The Block, Decrypt\n\n#crypto #bitcoin #btc #standardchartered #quantum #cryptonews",
-    "event": "Standard Chartered halves its long-term bitcoin price forecasts through 2030, citing AI and quantum risks",
+    "caption": "A major bank just cut its bitcoin targets in half. The reason: AI and quantum risk. It now sees $60K by end of 2026. Real warning or classic bottom signal? Tell us below.\n\nSources: The Block, Decrypt\n\n#crypto #bitcoin #btc #standardchartered #quantum #cryptonews",
+    "event": "Standard Chartered halves its long-term bitcoin price targets for 2027-2030 citing AI and quantum risks",
     "title": "A big bank just *halved* its bitcoin forecast",
     "source_titles": [
       "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
