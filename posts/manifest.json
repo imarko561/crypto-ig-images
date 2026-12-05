@@ -1,44 +1,41 @@
 [
   {
-    "dir": "posts/2026-12-05/170637-1",
+    "dir": "posts/2026-12-05/190651-1",
     "theme": "studio",
     "design": {
-      "format": "single",
-      "slides": 0,
+      "format": "gallery",
+      "slides": 2,
       "end": false,
-      "layout": "overlay",
-      "palette": "orange",
-      "font": "grotesk",
-      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
-      "slide_layouts": [],
+      "layout": "split",
+      "palette": "mint",
+      "font": "playfair",
+      "art_style": "classical oil painting, renaissance style, dramatic chiaroscuro",
+      "slide_layouts": [
+        "imgbot",
+        "full"
+      ],
       "mark": false,
-      "next_word": "Swipe",
+      "next_word": "Next",
       "follow_head": "Stay *ahead*"
     },
     "images": [
-      "slide_01.png"
+      "slide_01.png",
+      "slide_02.png",
+      "slide_03.png"
     ],
     "story": "story.png",
-    "caption": "Trump Media just got a margin call on its bitcoin loan. 😬 It reportedly paid $25M, but the loan may still be close to its limit. If BTC keeps falling, who blinks first? Tell us below.\n\n▪️ Trump Media reportedly sent $25M to Blockchain.com after bitcoin's drop (Reuters).\n▪️ It took $450M in two loans to retire convertible notes. One loan is about $200M.\n▪️ BeInCrypto says the loan may still sit near 87% of its collateral. More drops could hurt.\n\nSources: BeInCrypto, Cointelegraph, CryptoPotato\n\n#crypto #bitcoin #trumpmedia #margincall #cryptonews #btc",
-    "event": "Trump Media reportedly sends $25 million to cover a margin call on its bitcoin-backed loan after bitcoin's drop",
-    "title": "Trump Media just got a *margin call*",
+    "caption": "Satoshi's wallet just woke up? Maybe not. Arkham says 124 other early mining rewards moved the same way, so the label may be wrong. Real Satoshi or false alarm?\n\nSources: CryptoPotato, BeInCrypto, The Defiant\n\n#crypto #bitcoin #satoshi #btc #arkham #cryptonews",
+    "event": "A wallet tagged as Satoshi's moves 50 BTC mined in 2009, while Arkham doubts it was Satoshi",
+    "title": "Did *Satoshi* just wake up after *17 years*?",
     "source_titles": [
-      "Trump Media's Bitcoin Loan Faces a $200 Million Risk",
-      "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-      "Trump Media Hit by $25 Million Margin Call as Bitcoin’s Price Collapses (Report)",
-      "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
-      "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
-      "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-      "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan"
+      "Ancient Pentoshi Wallet Awakens, Moves 50 BTC After 17 Years (Report)",
+      "Satoshi Wallet Moves 50 BTC From 2009: Is It Really Him?",
+      "Arkham Doubts Satoshi Moved 50 BTC Mined in 2009"
     ],
     "source_urls": [
-      "https://beincrypto.com/trump-media-margin-call-not-enough/",
-      "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://cryptopotato.com/trump-media-hit-by-25-million-margin-call-as-bitcoins-price-collapses-report/",
-      "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
-      "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-      "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-      "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan"
+      "https://cryptopotato.com/breaking-suspected-satoshi-nakamoto-wallet-awakens-moves-50-btc-after-17-years/",
+      "https://beincrypto.com/satoshi-wallet-50-btc-transfer-2009/",
+      "https://thedefiant.io/news/blockchains/arkham-doubts-satoshi-moved-50-btc-mined-in-2009"
     ]
   }
 ]
