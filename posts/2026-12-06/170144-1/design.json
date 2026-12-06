@@ -1,0 +1,17 @@
+{
+  "format": "carousel",
+  "slides": 3,
+  "end": true,
+  "layout": "split",
+  "palette": "red",
+  "font": "oswald",
+  "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
+  "slide_layouts": [
+    "band",
+    "plain",
+    "quote"
+  ],
+  "mark": true,
+  "next_word": "More",
+  "follow_head": "Save this *post*"
+}
