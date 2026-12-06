@@ -1,0 +1,15 @@
+{
+  "format": "carousel",
+  "slides": 1,
+  "end": false,
+  "layout": "frame",
+  "palette": "paper",
+  "font": "dmserif",
+  "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
+  "slide_layouts": [
+    "plain"
+  ],
+  "mark": false,
+  "next_word": "More",
+  "follow_head": "Follow for *more*"
+}

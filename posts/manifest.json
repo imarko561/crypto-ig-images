@@ -1,42 +1,39 @@
 [
   {
-    "dir": "posts/2026-12-06/170641-1",
+    "dir": "posts/2026-12-06/190640-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 2,
-      "end": true,
-      "layout": "poster",
-      "palette": "violet",
-      "font": "archivo",
-      "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
+      "slides": 1,
+      "end": false,
+      "layout": "frame",
+      "palette": "paper",
+      "font": "dmserif",
+      "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
       "slide_layouts": [
-        "card",
-        "band"
+        "plain"
       ],
-      "mark": true,
+      "mark": false,
       "next_word": "More",
       "follow_head": "Follow for *more*"
     },
     "images": [
       "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png"
+      "slide_02.png"
     ],
     "story": "story.png",
-    "caption": "Ethereum just warned that a core piece of privacy tech is broken. Tornado Cash users are told to withdraw calmly, while ordinary wallets and Ethereum itself are safe. Is privacy crypto still safe to use?\n\nSources: Decrypt, The Defiant, Crypto Briefing\n\n#crypto #ethereum #tornadocash #cryptonews #privacy #blockchain",
-    "event": "Ethereum Foundation says the BN254 curve used by Tornado Cash and other SNARK systems is insecure and urges users to withdraw funds",
-    "title": "Ethereum says Tornado Cash's *lock* is *broken*",
+    "caption": "16 days ago: buy the crash. Now: sold everything. 🔄 Kiyosaki says AI hacking fears made him exit crypto, though researchers say there's no immediate threat. Smart caution or panic selling?\n\nSources: Bitcoin Magazine, NewsBTC, BeInCrypto\n\n#crypto #bitcoin #kiyosaki #ai #cryptonews #quantum",
+    "event": "Robert Kiyosaki says he sold all his crypto over AI hacking fears, about 16 days after urging fans to buy bitcoin's crash",
+    "title": "Kiyosaki *dumps* all his crypto",
     "source_titles": [
-      "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-      "Ethereum Foundation Urges Tornado Cash Withdrawals",
-      "Ethereum Foundation warns of BN254 flaw affecting Tornado Cash and other SNARK systems"
+      "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
+      "Robert Kiyosaki Says He Sold All His Crypto Over AI Hacking Fears",
+      "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness"
     ],
     "source_urls": [
-      "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-      "https://thedefiant.io/news/security/ethereum-foundation-urges-tornado-cash-withdrawals",
-      "https://cryptobriefing.com/ethereum-foundation-tornado-cash-bn254-warning/"
+      "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
+      "https://www.newsbtc.com/bitcoin-news/robert-kiyosaki-sells-crypto-ai-fears/",
+      "https://beincrypto.com/robert-kiyosaki-sells-all-crypto-ai/"
     ]
   }
 ]
