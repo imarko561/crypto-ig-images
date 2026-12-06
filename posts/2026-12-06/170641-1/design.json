@@ -1,0 +1,16 @@
+{
+  "format": "carousel",
+  "slides": 2,
+  "end": true,
+  "layout": "poster",
+  "palette": "violet",
+  "font": "archivo",
+  "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
+  "slide_layouts": [
+    "card",
+    "band"
+  ],
+  "mark": true,
+  "next_word": "More",
+  "follow_head": "Follow for *more*"
+}

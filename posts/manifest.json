@@ -1,42 +1,42 @@
 [
   {
-    "dir": "posts/2026-12-06/170144-1",
+    "dir": "posts/2026-12-06/170641-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 3,
+      "slides": 2,
       "end": true,
-      "layout": "split",
-      "palette": "red",
-      "font": "oswald",
-      "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
+      "layout": "poster",
+      "palette": "violet",
+      "font": "archivo",
+      "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
       "slide_layouts": [
-        "band",
-        "plain",
-        "quote"
+        "card",
+        "band"
       ],
       "mark": true,
       "next_word": "More",
-      "follow_head": "Save this *post*"
+      "follow_head": "Follow for *more*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
+      "slide_04.png"
     ],
     "story": "story.png",
-    "caption": "Kraken is edging toward becoming a real bank. The OCC gave Payward conditional approval for a national trust bank, even though big banks pushed back. Is this crypto's moment, or a threat to banks?\n\nSources: Cointelegraph, The Block\n\n#crypto #bitcoin #kraken #regulation #cryptonews #banking",
-    "event": "Kraken parent Payward wins conditional OCC approval for a US national trust bank despite opposition from the Bank Policy Institute",
-    "title": "Kraken just got a *bank charter* (almost)",
+    "caption": "Ethereum just warned that a core piece of privacy tech is broken. Tornado Cash users are told to withdraw calmly, while ordinary wallets and Ethereum itself are safe. Is privacy crypto still safe to use?\n\nSources: Decrypt, The Defiant, Crypto Briefing\n\n#crypto #ethereum #tornadocash #cryptonews #privacy #blockchain",
+    "event": "Ethereum Foundation says the BN254 curve used by Tornado Cash and other SNARK systems is insecure and urges users to withdraw funds",
+    "title": "Ethereum says Tornado Cash's *lock* is *broken*",
     "source_titles": [
-      "Payward wins conditional OCC approval for US national trust bank",
-      "Kraken parent Payward wins conditional OCC approval for national trust bank"
+      "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "Ethereum Foundation Urges Tornado Cash Withdrawals",
+      "Ethereum Foundation warns of BN254 flaw affecting Tornado Cash and other SNARK systems"
     ],
     "source_urls": [
-      "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
+      "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "https://thedefiant.io/news/security/ethereum-foundation-urges-tornado-cash-withdrawals",
+      "https://cryptobriefing.com/ethereum-foundation-tornado-cash-bn254-warning/"
     ]
   }
 ]
