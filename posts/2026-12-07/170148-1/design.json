@@ -1,0 +1,17 @@
+{
+  "format": "carousel",
+  "slides": 3,
+  "end": true,
+  "layout": "stack",
+  "palette": "news",
+  "font": "bebas",
+  "art_style": "surreal conceptual art, impossible scale, clean simple composition",
+  "slide_layouts": [
+    "stat",
+    "card",
+    "center"
+  ],
+  "mark": false,
+  "next_word": "Swipe",
+  "follow_head": "Don't miss the *next one*"
+}
