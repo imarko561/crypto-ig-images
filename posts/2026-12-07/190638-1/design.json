@@ -1,0 +1,16 @@
+{
+  "format": "carousel",
+  "slides": 2,
+  "end": true,
+  "layout": "poster",
+  "palette": "gold",
+  "font": "archivo",
+  "art_style": "photorealistic editorial news photograph, shallow depth of field, natural dramatic light",
+  "slide_layouts": [
+    "card",
+    "bignum"
+  ],
+  "mark": true,
+  "next_word": "More",
+  "follow_head": "Follow for *more*"
+}
