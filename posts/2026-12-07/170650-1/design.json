@@ -1,0 +1,18 @@
+{
+  "format": "carousel",
+  "slides": 4,
+  "end": true,
+  "layout": "stat",
+  "palette": "mint",
+  "font": "grotesk",
+  "art_style": "glossy 3D render, soft studio lighting, smooth pastel gradient background, playful toy-like look",
+  "slide_layouts": [
+    "split",
+    "plain",
+    "card",
+    "quote"
+  ],
+  "mark": false,
+  "next_word": "Keep reading",
+  "follow_head": "Don't miss the *next one*"
+}

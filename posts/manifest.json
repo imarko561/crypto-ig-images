@@ -1,22 +1,23 @@
 [
   {
-    "dir": "posts/2026-12-07/170148-1",
+    "dir": "posts/2026-12-07/170650-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 3,
+      "slides": 4,
       "end": true,
-      "layout": "stack",
-      "palette": "news",
-      "font": "bebas",
-      "art_style": "surreal conceptual art, impossible scale, clean simple composition",
+      "layout": "stat",
+      "palette": "mint",
+      "font": "grotesk",
+      "art_style": "glossy 3D render, soft studio lighting, smooth pastel gradient background, playful toy-like look",
       "slide_layouts": [
-        "stat",
+        "split",
+        "plain",
         "card",
-        "center"
+        "quote"
       ],
       "mark": false,
-      "next_word": "Swipe",
+      "next_word": "Keep reading",
       "follow_head": "Don't miss the *next one*"
     },
     "images": [
@@ -24,23 +25,22 @@
       "slide_02.png",
       "slide_03.png",
       "slide_04.png",
-      "slide_05.png"
+      "slide_05.png",
+      "slide_06.png"
     ],
     "story": "story.png",
-    "caption": "A bitcoin treasury just sold 28% of its stack. Smarter Web dumped 805 BTC to wipe out its Coinbase loan and kill liquidation risk. Smart de-risking or the first of many forced sellers? 👇\n\nSources: Bitcoin Magazine, Decrypt, The Block\n\n#crypto #bitcoin #btc #bitcointreasury #coinbase #cryptonews",
-    "event": "UK-listed Smarter Web Company sells 805 BTC to fully repay its Coinbase loan",
-    "title": "A bitcoin treasury just *blinked* and sold 28%",
+    "caption": "The NSA may put AI cryptography research under lock and key. 🔒 Google, OpenAI and Anthropic have reportedly already paused work. Bitcoin holders just locked in $9B in losses. Overreaction or smart caution?\n\nSources: CryptoPotato, The Block, Decrypt\n\n#crypto #bitcoin #NSA #AI #cryptography #quantum",
+    "event": "Reuters reports the NSA is weighing restrictions and security clearances for AI-powered cryptography research, with Google, OpenAI and Anthropic already pausing work",
+    "title": "The NSA wants to *lock down* AI cryptography",
     "source_titles": [
-      "Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan",
-      "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
-      "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
-      "Smarter Web Sells 805 Bitcoin to Repay Coinbase Loan"
+      "Tech Giants Google, OpenAI, and Anthropic Pause Cryptographic Research (Report)",
+      "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+      "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI"
     ],
     "source_urls": [
-      "https://bitcoinmagazine.com/news/smarter-web-sells-805-bitcoin-at-44400",
-      "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
-      "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
-      "https://thedefiant.io/converge/cefi/smarter-web-sells-805-bitcoin-to-repay-coinbase-loan"
+      "https://cryptopotato.com/tech-giants-google-openai-and-anthropic-pause-cryptographic-research-report/",
+      "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+      "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
     ]
   }
 ]
