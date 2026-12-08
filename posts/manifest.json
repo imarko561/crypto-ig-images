@@ -1,43 +1,44 @@
 [
   {
-    "dir": "posts/2026-12-08/170149-1",
+    "dir": "posts/2026-12-08/170703-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 2,
-      "end": false,
-      "layout": "split",
-      "palette": "orange",
-      "font": "playfair",
-      "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
+      "format": "gallery",
+      "slides": 3,
+      "end": true,
+      "layout": "overlay",
+      "palette": "blue",
+      "font": "anton",
+      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
       "slide_layouts": [
-        "quote",
-        "split"
+        "imgtop",
+        "side",
+        "imgbot"
       ],
       "mark": false,
       "next_word": "Keep reading",
-      "follow_head": "Stay *ahead*"
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png"
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Wall Street is getting a crypto rulebook. The SEC wants brokers to hold bitcoin next to stocks, but customer crypto still wouldn't get SIPA protection. Is that safe enough for you to buy bitcoin at your broker?\n\nSources: BeInCrypto, The Block, The Defiant\n\n#crypto #bitcoin #SEC #regulation #wallstreet #cryptonews",
-    "event": "SEC proposes rules letting broker-dealers custody crypto alongside stocks, with a 20% haircut test for crypto commodities and 2% for payment stablecoins",
-    "title": "Wall Street may soon *hold your bitcoin*",
+    "caption": "KuCoin may be getting kicked out of Europe. 🇪🇺 Austria already halted its local unit, and the EU now wants a bloc-wide ban over Russia sanctions. Should exchanges be shut down for sanctions failures?\n\nSources: Cointelegraph, Decrypt, NewsBTC\n\n#crypto #kucoin #sanctions #EU #cryptonews #regulation",
+    "event": "EU weighs KuCoin transaction ban in new Russia sanctions package after Austria halts its local entity",
+    "title": "Is the EU about to *ban KuCoin*?",
     "source_titles": [
-      "SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal",
-      "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
-      "SEC Proposes Crypto Custody Rules for Broker-Dealers",
-      "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks"
+      "EU weighs KuCoin transaction ban in new Russia sanctions package",
+      "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+      "KuCoin Faces Potential EU Wide Ban Under New Russia Sanctions"
     ],
     "source_urls": [
-      "https://beincrypto.com/sec-broker-dealer-crypto-custody-rules/",
-      "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
-      "https://thedefiant.io/converge/regulation/sec-proposes-crypto-custody-rules-for-broker-dealers",
-      "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers"
+      "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+      "https://www.newsbtc.com/crypto-news/kucoin-eu-sanctions/"
     ]
   }
 ]
