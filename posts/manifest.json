@@ -1,44 +1,43 @@
 [
   {
-    "dir": "posts/2026-12-07/190638-1",
+    "dir": "posts/2026-12-08/170149-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
       "slides": 2,
-      "end": true,
-      "layout": "poster",
-      "palette": "gold",
-      "font": "archivo",
-      "art_style": "photorealistic editorial news photograph, shallow depth of field, natural dramatic light",
+      "end": false,
+      "layout": "split",
+      "palette": "orange",
+      "font": "playfair",
+      "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
       "slide_layouts": [
-        "card",
-        "bignum"
+        "quote",
+        "split"
       ],
-      "mark": true,
-      "next_word": "More",
-      "follow_head": "Follow for *more*"
+      "mark": false,
+      "next_word": "Keep reading",
+      "follow_head": "Stay *ahead*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png",
-      "slide_04.png"
+      "slide_03.png"
     ],
     "story": "story.png",
-    "caption": "Musk's Tesla-SpaceX mega-merger just fell apart over price. 🚀 Tesla dropped 9% premarket, and 30,000+ BTC stay split between the two firms. Does this hurt bitcoin or change nothing?\n\nSources: Decrypt, Cointelegraph, The Defiant\n\n#crypto #bitcoin #elonmusk #tesla #spacex #cryptonews",
-    "event": "Tesla and SpaceX end merger talks over valuation, Tesla stock falls and 30,000+ BTC stays split between the two firms",
-    "title": "Musk's *mega-merger* just collapsed. What about the *bitcoin*?",
+    "caption": "Wall Street is getting a crypto rulebook. The SEC wants brokers to hold bitcoin next to stocks, but customer crypto still wouldn't get SIPA protection. Is that safe enough for you to buy bitcoin at your broker?\n\nSources: BeInCrypto, The Block, The Defiant\n\n#crypto #bitcoin #SEC #regulation #wallstreet #cryptonews",
+    "event": "SEC proposes rules letting broker-dealers custody crypto alongside stocks, with a 20% haircut test for crypto commodities and 2% for payment stablecoins",
+    "title": "Wall Street may soon *hold your bitcoin*",
     "source_titles": [
-      "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
-      "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-      "Tesla and SpaceX End Merger Talks Without an Agreement",
-      "Tesla and SpaceX Merger Talks Collapse: How Will the Stocks React?"
+      "SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal",
+      "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
+      "SEC Proposes Crypto Custody Rules for Broker-Dealers",
+      "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks"
     ],
     "source_urls": [
-      "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
-      "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://thedefiant.io/frontier/technology/tesla-and-spacex-end-merger-talks-without-an-agreement",
-      "https://beincrypto.com/spacex-merger-talks-collapse-stocks-react/"
+      "https://beincrypto.com/sec-broker-dealer-crypto-custody-rules/",
+      "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+      "https://thedefiant.io/converge/regulation/sec-proposes-crypto-custody-rules-for-broker-dealers",
+      "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers"
     ]
   }
 ]

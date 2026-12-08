@@ -1,0 +1,16 @@
+{
+  "format": "carousel",
+  "slides": 2,
+  "end": false,
+  "layout": "split",
+  "palette": "orange",
+  "font": "playfair",
+  "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
+  "slide_layouts": [
+    "quote",
+    "split"
+  ],
+  "mark": false,
+  "next_word": "Keep reading",
+  "follow_head": "Stay *ahead*"
+}
