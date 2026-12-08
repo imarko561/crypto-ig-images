@@ -1,44 +1,34 @@
 [
   {
-    "dir": "posts/2026-12-08/170703-1",
+    "dir": "posts/2026-12-08/190700-1",
     "theme": "studio",
     "design": {
-      "format": "gallery",
-      "slides": 3,
-      "end": true,
-      "layout": "overlay",
-      "palette": "blue",
-      "font": "anton",
-      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
-      "slide_layouts": [
-        "imgtop",
-        "side",
-        "imgbot"
-      ],
-      "mark": false,
-      "next_word": "Keep reading",
-      "follow_head": "Don't miss the *next one*"
+      "format": "single",
+      "slides": 0,
+      "end": false,
+      "layout": "poster",
+      "palette": "violet",
+      "font": "bebas",
+      "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
+      "slide_layouts": [],
+      "mark": true,
+      "next_word": "Swipe",
+      "follow_head": "Stay *ahead*"
     },
     "images": [
-      "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
+      "slide_01.png"
     ],
     "story": "story.png",
-    "caption": "KuCoin may be getting kicked out of Europe. 🇪🇺 Austria already halted its local unit, and the EU now wants a bloc-wide ban over Russia sanctions. Should exchanges be shut down for sanctions failures?\n\nSources: Cointelegraph, Decrypt, NewsBTC\n\n#crypto #kucoin #sanctions #EU #cryptonews #regulation",
-    "event": "EU weighs KuCoin transaction ban in new Russia sanctions package after Austria halts its local entity",
-    "title": "Is the EU about to *ban KuCoin*?",
+    "caption": "Crypto may be heading into your retirement account. 👀 The Labor Department finalized a 401(k) rule on evaluating crypto and private assets. Employers aren't forced to offer it. Would you put bitcoin in your 401(k)?\n\n▪️ The US Labor Department finalized a rule on how 401(k) plans can weigh crypto and private assets.\n▪️ Employers don't have to offer crypto. The rule just sets how fiduciaries should evaluate it.\n▪️ Fiduciaries who follow a rigorous process are protected, which could ease the way for crypto.\n\nSources: Cointelegraph, Bitcoin Magazine\n\n#crypto #bitcoin #401k #retirement #regulation #cryptonews",
+    "event": "US Labor Department finalizes 401(k) rule on how plan fiduciaries can evaluate crypto and other alternative investments",
+    "title": "Your *401(k)* just got a crypto door",
     "source_titles": [
-      "EU weighs KuCoin transaction ban in new Russia sanctions package",
-      "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
-      "KuCoin Faces Potential EU Wide Ban Under New Russia Sanctions"
+      "Crypto in 401(k)s gets new ground rules from US Labor Department",
+      "Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets"
     ],
     "source_urls": [
-      "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
-      "https://www.newsbtc.com/crypto-news/kucoin-eu-sanctions/"
+      "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto"
     ]
   }
 ]
