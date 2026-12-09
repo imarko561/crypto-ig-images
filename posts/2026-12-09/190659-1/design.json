@@ -1,0 +1,16 @@
+{
+  "format": "carousel",
+  "slides": 2,
+  "end": false,
+  "layout": "frame",
+  "palette": "paper",
+  "font": "archivo",
+  "art_style": "photorealistic editorial news photograph, shallow depth of field, natural dramatic light",
+  "slide_layouts": [
+    "plain",
+    "quote"
+  ],
+  "mark": true,
+  "next_word": "Next",
+  "follow_head": "Don't miss the *next one*"
+}
