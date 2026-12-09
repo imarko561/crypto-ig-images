@@ -1,34 +1,37 @@
 [
   {
-    "dir": "posts/2026-12-08/190700-1",
+    "dir": "posts/2026-12-09/170147-1",
     "theme": "studio",
     "design": {
-      "format": "single",
-      "slides": 0,
+      "format": "carousel",
+      "slides": 1,
       "end": false,
-      "layout": "poster",
-      "palette": "violet",
-      "font": "bebas",
-      "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
-      "slide_layouts": [],
+      "layout": "stat",
+      "palette": "mint",
+      "font": "oswald",
+      "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
+      "slide_layouts": [
+        "bignum"
+      ],
       "mark": true,
       "next_word": "Swipe",
-      "follow_head": "Stay *ahead*"
+      "follow_head": "Save this *post*"
     },
     "images": [
-      "slide_01.png"
+      "slide_01.png",
+      "slide_02.png"
     ],
     "story": "story.png",
-    "caption": "Crypto may be heading into your retirement account. 👀 The Labor Department finalized a 401(k) rule on evaluating crypto and private assets. Employers aren't forced to offer it. Would you put bitcoin in your 401(k)?\n\n▪️ The US Labor Department finalized a rule on how 401(k) plans can weigh crypto and private assets.\n▪️ Employers don't have to offer crypto. The rule just sets how fiduciaries should evaluate it.\n▪️ Fiduciaries who follow a rigorous process are protected, which could ease the way for crypto.\n\nSources: Cointelegraph, Bitcoin Magazine\n\n#crypto #bitcoin #401k #retirement #regulation #cryptonews",
-    "event": "US Labor Department finalizes 401(k) rule on how plan fiduciaries can evaluate crypto and other alternative investments",
-    "title": "Your *401(k)* just got a crypto door",
+    "caption": "GameStop went all in on bitcoin, then walked out with a loss.\n\n• Sold 3,858 BTC for $328.7M\n• Bought in 2025 for $500M, exited ~20% below cost\n• No bitcoin left, per its 10-Q\n\nSmart exit or panic sell?\n\nSources: Decrypt, Bitcoin Magazine\n\n#crypto #bitcoin #gamestop #btc #treasury #cryptonews",
+    "event": "GameStop sells all its bitcoin, 3,858 BTC for $328.7M, exiting its treasury strategy about 20% below cost",
+    "title": "GameStop just *dumped* all its *bitcoin*",
     "source_titles": [
-      "Crypto in 401(k)s gets new ground rules from US Labor Department",
-      "Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets"
+      "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+      "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost"
     ],
     "source_urls": [
-      "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto"
+      "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+      "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin"
     ]
   }
 ]

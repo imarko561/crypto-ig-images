@@ -1,0 +1,15 @@
+{
+  "format": "carousel",
+  "slides": 1,
+  "end": false,
+  "layout": "stat",
+  "palette": "mint",
+  "font": "oswald",
+  "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
+  "slide_layouts": [
+    "bignum"
+  ],
+  "mark": true,
+  "next_word": "Swipe",
+  "follow_head": "Save this *post*"
+}
