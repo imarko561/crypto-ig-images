@@ -1,37 +1,50 @@
 [
   {
-    "dir": "posts/2026-12-09/170147-1",
+    "dir": "posts/2026-12-09/170721-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 1,
-      "end": false,
-      "layout": "stat",
-      "palette": "mint",
-      "font": "oswald",
-      "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
+      "format": "gallery",
+      "slides": 2,
+      "end": true,
+      "layout": "stack",
+      "palette": "news",
+      "font": "anton",
+      "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
       "slide_layouts": [
-        "bignum"
+        "full",
+        "imgtop"
       ],
-      "mark": true,
-      "next_word": "Swipe",
-      "follow_head": "Save this *post*"
+      "mark": false,
+      "next_word": "More",
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
       "slide_01.png",
-      "slide_02.png"
+      "slide_02.png",
+      "slide_03.png",
+      "slide_04.png"
     ],
     "story": "story.png",
-    "caption": "GameStop went all in on bitcoin, then walked out with a loss.\n\n• Sold 3,858 BTC for $328.7M\n• Bought in 2025 for $500M, exited ~20% below cost\n• No bitcoin left, per its 10-Q\n\nSmart exit or panic sell?\n\nSources: Decrypt, Bitcoin Magazine\n\n#crypto #bitcoin #gamestop #btc #treasury #cryptonews",
-    "event": "GameStop sells all its bitcoin, 3,858 BTC for $328.7M, exiting its treasury strategy about 20% below cost",
-    "title": "GameStop just *dumped* all its *bitcoin*",
+    "caption": "21 seconds is all it could take to crack a Bitcoin key. 😳 Google says 13 linked quantum computers could do it, but they don't exist yet. Are you worried, or is this hype?\n\nSources: CryptoPotato, Decrypt, BeInCrypto\n\n#crypto #bitcoin #quantum #google #ethereum #cryptonews",
+    "event": "Google Quantum AI paper estimates 13 networked quantum computers could crack a Bitcoin key in 21 seconds, though the hardware does not exist yet",
+    "title": "*21 seconds* to crack a Bitcoin key?",
     "source_titles": [
-      "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
-      "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost"
+      "Google Study: 13 Quantum Computers Can Crack Bitcoin in Seconds, But There’s a Catch",
+      "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
+      "21 Seconds to Crack a Bitcoin Key? Google's New Quantum Paper Explains How",
+      "Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don’t Exist Yet",
+      "Bitcoin Quantum Threat: Future Machines Could Crack Keys in 21 Seconds",
+      "Bitcoin Group Sees No Immediate Threat in Quantum Study",
+      "Should Bitcoin honor old keys if quantum computers can forge signatures?"
     ],
     "source_urls": [
-      "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
-      "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin"
+      "https://cryptopotato.com/google-study-13-quantum-computers-can-crack-bitcoin-in-seconds-but-theres-a-catch/",
+      "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+      "https://beincrypto.com/google-quantum-research-crypto-keys-coinbase/",
+      "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum",
+      "https://bitcoinist.com/bitcoin-quantum-threat-21-seconds/",
+      "https://thedefiant.io/news/security/bitcoin-group-sees-no-immediate-threat-in-quantum-study",
+      "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     ]
   }
 ]
