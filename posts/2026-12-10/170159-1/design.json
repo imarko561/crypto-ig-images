@@ -1,0 +1,17 @@
+{
+  "format": "carousel",
+  "slides": 3,
+  "end": true,
+  "layout": "overlay",
+  "palette": "blue",
+  "font": "bebas",
+  "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
+  "slide_layouts": [
+    "band",
+    "bignum",
+    "center"
+  ],
+  "mark": true,
+  "next_word": "Swipe",
+  "follow_head": "Save this *post*"
+}

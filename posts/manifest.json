@@ -1,41 +1,44 @@
 [
   {
-    "dir": "posts/2026-12-09/190659-1",
+    "dir": "posts/2026-12-10/170159-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 2,
-      "end": false,
-      "layout": "frame",
-      "palette": "paper",
-      "font": "archivo",
-      "art_style": "photorealistic editorial news photograph, shallow depth of field, natural dramatic light",
+      "slides": 3,
+      "end": true,
+      "layout": "overlay",
+      "palette": "blue",
+      "font": "bebas",
+      "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
       "slide_layouts": [
-        "plain",
-        "quote"
+        "band",
+        "bignum",
+        "center"
       ],
       "mark": true,
-      "next_word": "Next",
-      "follow_head": "Don't miss the *next one*"
+      "next_word": "Swipe",
+      "follow_head": "Save this *post*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png"
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "France may jail people for using Monero or Zcash. A bill filed by 26 deputies proposes up to 5 years and €375,000 fines, plus declaring self-custody wallets over €50,000. Is privacy a crime?\n\nSources: Bitcoin Magazine, NewsBTC, Decrypt\n\n#crypto #bitcoin #monero #privacy #france #regulation",
-    "event": "French lawmakers file a bill proposing up to 5 years in prison for using privacy coins or crypto mixers",
-    "title": "France wants *prison* for using *Monero*",
+    "caption": "Hong Kong just made crypto profits a lot friendlier for the rich. The new tax break targets funds and family offices, with 3,384 family offices already in town. Will other financial hubs follow?\n\nSources: The Block, NewsBTC, Cointelegraph\n\n#crypto #bitcoin #hongkong #cryptotax #institutional #cryptonews",
+    "event": "Hong Kong passes a bill extending tax exemptions to crypto profits for private funds and family offices",
+    "title": "Hong Kong just *rolled out the red carpet* for crypto money",
     "source_titles": [
-      "French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use",
-      "Using Privacy Coins Could Carry a 5 Year Prison Term in France",
-      "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers"
+      "Hong Kong passes crypto tax break bill for private funds and family offices",
+      "Hong Kong Approves Crypto Tax Break in Bid to Win Over Big Money",
+      "Hong Kong passes crypto tax break, courting funds and family offices"
     ],
     "source_urls": [
-      "https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison",
-      "https://www.newsbtc.com/crypto-news/france-privacy-coins-crypto-mixers-bill/",
-      "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers"
+      "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
+      "https://www.newsbtc.com/crypto-news/hong-kong-crypto-tax-break/",
+      "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     ]
   }
 ]
