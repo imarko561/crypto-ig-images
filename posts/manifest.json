@@ -1,44 +1,36 @@
 [
   {
-    "dir": "posts/2026-12-10/170159-1",
+    "dir": "posts/2026-12-10/182521-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 3,
-      "end": true,
-      "layout": "overlay",
-      "palette": "blue",
-      "font": "bebas",
-      "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
-      "slide_layouts": [
-        "band",
-        "bignum",
-        "center"
-      ],
-      "mark": true,
+      "format": "single",
+      "slides": 0,
+      "end": false,
+      "layout": "poster",
+      "palette": "violet",
+      "font": "anton",
+      "art_style": "isometric 3D miniature diorama, tilt-shift, tiny detailed world",
+      "slide_layouts": [],
+      "mark": false,
       "next_word": "Swipe",
       "follow_head": "Save this *post*"
     },
     "images": [
-      "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
+      "slide_01.png"
     ],
     "story": "story.png",
-    "caption": "Hong Kong just made crypto profits a lot friendlier for the rich. The new tax break targets funds and family offices, with 3,384 family offices already in town. Will other financial hubs follow?\n\nSources: The Block, NewsBTC, Cointelegraph\n\n#crypto #bitcoin #hongkong #cryptotax #institutional #cryptonews",
-    "event": "Hong Kong passes a bill extending tax exemptions to crypto profits for private funds and family offices",
-    "title": "Hong Kong just *rolled out the red carpet* for crypto money",
+    "caption": "Bitcoin gave back its $50K rebound in about a day.\n\n• Low of $47,462 on Thursday\n• US inflation still 3.7%\n• More Fed hikes expected in 2027\n\nIs this a bottom retest or the start of another leg down?\n\n▪️ Bitcoin hit a low of $47,462 Thursday, wiping out Wednesday's push above $50,000.\n▪️ US inflation held at 3.7% in November, a day after the Fed hiked rates by 0.25%.\n▪️ Markets now expect the Fed to keep raising rates in 2027, which pressures risk assets.\n\nSources: Decrypt, The Defiant, Bitcoin Magazine\n\n#crypto #bitcoin #BTC #inflation #Fed #cryptonews",
+    "event": "Bitcoin falls below $48,000 after US November inflation prints at 3.7%, a day after the Fed raised rates by a quarter point",
+    "title": "Bitcoin's *$50K* rebound lasted *one day*",
     "source_titles": [
-      "Hong Kong passes crypto tax break bill for private funds and family offices",
-      "Hong Kong Approves Crypto Tax Break in Bid to Win Over Big Money",
-      "Hong Kong passes crypto tax break, courting funds and family offices"
+      "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+      "Bitcoin Falls Below $48,000 After 3.7% US Inflation Print",
+      "Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000"
     ],
     "source_urls": [
-      "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
-      "https://www.newsbtc.com/crypto-news/hong-kong-crypto-tax-break/",
-      "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
+      "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-after-3-7-us-inflation-print",
+      "https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000"
     ]
   }
 ]
