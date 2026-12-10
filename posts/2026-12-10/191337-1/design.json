@@ -1,0 +1,18 @@
+{
+  "format": "carousel",
+  "slides": 4,
+  "end": true,
+  "layout": "split",
+  "palette": "gold",
+  "font": "archivo",
+  "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
+  "slide_layouts": [
+    "quote",
+    "card",
+    "bignum",
+    "split"
+  ],
+  "mark": true,
+  "next_word": "More",
+  "follow_head": "Stay *ahead*"
+}

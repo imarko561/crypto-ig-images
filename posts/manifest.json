@@ -1,36 +1,48 @@
 [
   {
-    "dir": "posts/2026-12-10/182521-1",
+    "dir": "posts/2026-12-10/191337-1",
     "theme": "studio",
     "design": {
-      "format": "single",
-      "slides": 0,
-      "end": false,
-      "layout": "poster",
-      "palette": "violet",
-      "font": "anton",
-      "art_style": "isometric 3D miniature diorama, tilt-shift, tiny detailed world",
-      "slide_layouts": [],
-      "mark": false,
-      "next_word": "Swipe",
-      "follow_head": "Save this *post*"
+      "format": "carousel",
+      "slides": 4,
+      "end": true,
+      "layout": "split",
+      "palette": "gold",
+      "font": "archivo",
+      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
+      "slide_layouts": [
+        "quote",
+        "card",
+        "bignum",
+        "split"
+      ],
+      "mark": true,
+      "next_word": "More",
+      "follow_head": "Stay *ahead*"
     },
     "images": [
-      "slide_01.png"
+      "slide_01.png",
+      "slide_02.png",
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png",
+      "slide_06.png"
     ],
     "story": "story.png",
-    "caption": "Bitcoin gave back its $50K rebound in about a day.\n\n• Low of $47,462 on Thursday\n• US inflation still 3.7%\n• More Fed hikes expected in 2027\n\nIs this a bottom retest or the start of another leg down?\n\n▪️ Bitcoin hit a low of $47,462 Thursday, wiping out Wednesday's push above $50,000.\n▪️ US inflation held at 3.7% in November, a day after the Fed hiked rates by 0.25%.\n▪️ Markets now expect the Fed to keep raising rates in 2027, which pressures risk assets.\n\nSources: Decrypt, The Defiant, Bitcoin Magazine\n\n#crypto #bitcoin #BTC #inflation #Fed #cryptonews",
-    "event": "Bitcoin falls below $48,000 after US November inflation prints at 3.7%, a day after the Fed raised rates by a quarter point",
-    "title": "Bitcoin's *$50K* rebound lasted *one day*",
+    "caption": "Wall Street is going onchain. Nasdaq plans Latitude ATS for tokenized stocks in Q2 2027, with BNY and Payward and same-day settlement. Cboe is chasing it too. Would you buy a tokenized stock?\n\nSources: Cointelegraph, Bitcoin Magazine, Bitcoinist\n\n#crypto #nasdaq #tokenization #stocks #blockchain #kraken",
+    "event": "Nasdaq plans Latitude ATS, a trading venue for issuer-sponsored tokenized stocks, targeted for Q2 2027 with BNY and Payward",
+    "title": "Nasdaq is putting *stocks* on the *blockchain*",
     "source_titles": [
-      "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-      "Bitcoin Falls Below $48,000 After 3.7% US Inflation Print",
-      "Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000"
+      "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+      "Nasdaq (NDAQ) Plans Latitude ATS, a Trading Venue for Tokenized Equities Set for Q2 2027",
+      "Nasdaq Tokenized Stocks Plan Puts Listed Companies in Control",
+      "Cboe and Ondo explore a US venue for tokenized stocks"
     ],
     "source_urls": [
-      "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
-      "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-after-3-7-us-inflation-print",
-      "https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000"
+      "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://bitcoinmagazine.com/news/nasdaq-ndaq-plans-latitude-ats-a-trading",
+      "https://bitcoinist.com/nasdaq-tokenized-stocks/",
+      "https://cryptoslate.com/cboe-and-ondo-explore-a-us-venue-for-tokenized-stocks/"
     ]
   }
 ]
