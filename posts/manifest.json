@@ -1,23 +1,23 @@
 [
   {
-    "dir": "posts/2026-12-11/170615-1",
+    "dir": "posts/2026-12-11/170653-1",
     "theme": "studio",
     "design": {
-      "format": "gallery",
+      "format": "carousel",
       "slides": 3,
       "end": true,
-      "layout": "stat",
-      "palette": "mint",
-      "font": "bebas",
-      "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
+      "layout": "frame",
+      "palette": "paper",
+      "font": "grotesk",
+      "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
       "slide_layouts": [
-        "side",
-        "imgbot",
-        "imgtop"
+        "split",
+        "center",
+        "band"
       ],
       "mark": false,
-      "next_word": "Keep reading",
-      "follow_head": "Save this *post*"
+      "next_word": "Swipe",
+      "follow_head": "Follow for *more*"
     },
     "images": [
       "slide_01.png",
@@ -27,9 +27,9 @@
       "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Your hardware wallet might not be as safe as you think. 👀 Ledger says older Bitcoin app versions (below 2.6.0) can expose Taproot keys, and Galaxy counts 1,211 BTC at risk. Have you updated your Ledger app?\n\nSources: Bitcoin Magazine, The Block, The Defiant\n\n#crypto #bitcoin #ledger #taproot #cryptosecurity #hardwarewallet",
-    "event": "Ledger confirms a flaw in older Bitcoin app versions that can expose Taproot keys, with Galaxy estimating 1,211 BTC at risk",
-    "title": "Ledger says *move your bitcoin* today",
+    "caption": "Is your Ledger safe? Ledger says older Bitcoin app versions can expose Taproot keys. Galaxy sees 1,211 BTC at risk. Update and move funds. Did you use Taproot on a Ledger?\n\nSources: Bitcoin Magazine, The Block, The Defiant\n\n#crypto #bitcoin #ledger #taproot #cryptosecurity #hack",
+    "event": "Ledger confirms flaw in older Bitcoin app versions that can expose Taproot keys; Galaxy estimates 1,211 BTC at risk",
+    "title": "Is your *Ledger* leaking your keys?",
     "source_titles": [
       "Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk",
       "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",

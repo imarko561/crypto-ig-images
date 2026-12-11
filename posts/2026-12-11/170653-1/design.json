@@ -1,0 +1,17 @@
+{
+  "format": "carousel",
+  "slides": 3,
+  "end": true,
+  "layout": "frame",
+  "palette": "paper",
+  "font": "grotesk",
+  "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
+  "slide_layouts": [
+    "split",
+    "center",
+    "band"
+  ],
+  "mark": false,
+  "next_word": "Swipe",
+  "follow_head": "Follow for *more*"
+}
