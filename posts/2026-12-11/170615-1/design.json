@@ -1,0 +1,17 @@
+{
+  "format": "gallery",
+  "slides": 3,
+  "end": true,
+  "layout": "stat",
+  "palette": "mint",
+  "font": "bebas",
+  "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
+  "slide_layouts": [
+    "side",
+    "imgbot",
+    "imgtop"
+  ],
+  "mark": false,
+  "next_word": "Keep reading",
+  "follow_head": "Save this *post*"
+}

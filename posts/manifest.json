@@ -1,48 +1,52 @@
 [
   {
-    "dir": "posts/2026-12-10/191337-1",
+    "dir": "posts/2026-12-11/170615-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 4,
+      "format": "gallery",
+      "slides": 3,
       "end": true,
-      "layout": "split",
-      "palette": "gold",
-      "font": "archivo",
-      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
+      "layout": "stat",
+      "palette": "mint",
+      "font": "bebas",
+      "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
       "slide_layouts": [
-        "quote",
-        "card",
-        "bignum",
-        "split"
+        "side",
+        "imgbot",
+        "imgtop"
       ],
-      "mark": true,
-      "next_word": "More",
-      "follow_head": "Stay *ahead*"
+      "mark": false,
+      "next_word": "Keep reading",
+      "follow_head": "Save this *post*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
       "slide_04.png",
-      "slide_05.png",
-      "slide_06.png"
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Wall Street is going onchain. Nasdaq plans Latitude ATS for tokenized stocks in Q2 2027, with BNY and Payward and same-day settlement. Cboe is chasing it too. Would you buy a tokenized stock?\n\nSources: Cointelegraph, Bitcoin Magazine, Bitcoinist\n\n#crypto #nasdaq #tokenization #stocks #blockchain #kraken",
-    "event": "Nasdaq plans Latitude ATS, a trading venue for issuer-sponsored tokenized stocks, targeted for Q2 2027 with BNY and Payward",
-    "title": "Nasdaq is putting *stocks* on the *blockchain*",
+    "caption": "Your hardware wallet might not be as safe as you think. 👀 Ledger says older Bitcoin app versions (below 2.6.0) can expose Taproot keys, and Galaxy counts 1,211 BTC at risk. Have you updated your Ledger app?\n\nSources: Bitcoin Magazine, The Block, The Defiant\n\n#crypto #bitcoin #ledger #taproot #cryptosecurity #hardwarewallet",
+    "event": "Ledger confirms a flaw in older Bitcoin app versions that can expose Taproot keys, with Galaxy estimating 1,211 BTC at risk",
+    "title": "Ledger says *move your bitcoin* today",
     "source_titles": [
-      "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
-      "Nasdaq (NDAQ) Plans Latitude ATS, a Trading Venue for Tokenized Equities Set for Q2 2027",
-      "Nasdaq Tokenized Stocks Plan Puts Listed Companies in Control",
-      "Cboe and Ondo explore a US venue for tokenized stocks"
+      "Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk",
+      "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "Ledger Urges At-Risk Taproot Users to Move Bitcoin",
+      "Ledger says Bitcoin Taproot flaw was patched in November",
+      "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+      "Ledger Wallet Security Alert: Is Your Bitcoin at Risk?",
+      "Ledger users urged to update devices over Bitcoin Taproot flaw"
     ],
     "source_urls": [
-      "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://bitcoinmagazine.com/news/nasdaq-ndaq-plans-latitude-ats-a-trading",
-      "https://bitcoinist.com/nasdaq-tokenized-stocks/",
-      "https://cryptoslate.com/cboe-and-ondo-explore-a-us-venue-for-tokenized-stocks/"
+      "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+      "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+      "https://thedefiant.io/news/security/ledger-urges-at-risk-taproot-users-to-move-bitcoin",
+      "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+      "https://bitcoinist.com/ledger-wallet-security-alert/",
+      "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     ]
   }
 ]
