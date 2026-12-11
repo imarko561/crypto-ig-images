@@ -1,0 +1,16 @@
+{
+  "format": "gallery",
+  "slides": 2,
+  "end": true,
+  "layout": "overlay",
+  "palette": "red",
+  "font": "grotesk",
+  "art_style": "retro 1980s synthwave poster art, sunset grid, chrome reflections",
+  "slide_layouts": [
+    "imgbot",
+    "full"
+  ],
+  "mark": false,
+  "next_word": "More",
+  "follow_head": "Follow for *more*"
+}

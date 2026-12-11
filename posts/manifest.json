@@ -1,52 +1,42 @@
 [
   {
-    "dir": "posts/2026-12-11/170653-1",
+    "dir": "posts/2026-12-11/190639-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 3,
+      "format": "gallery",
+      "slides": 2,
       "end": true,
-      "layout": "frame",
-      "palette": "paper",
+      "layout": "overlay",
+      "palette": "red",
       "font": "grotesk",
-      "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
+      "art_style": "retro 1980s synthwave poster art, sunset grid, chrome reflections",
       "slide_layouts": [
-        "split",
-        "center",
-        "band"
+        "imgbot",
+        "full"
       ],
       "mark": false,
-      "next_word": "Swipe",
+      "next_word": "More",
       "follow_head": "Follow for *more*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
+      "slide_04.png"
     ],
     "story": "story.png",
-    "caption": "Is your Ledger safe? Ledger says older Bitcoin app versions can expose Taproot keys. Galaxy sees 1,211 BTC at risk. Update and move funds. Did you use Taproot on a Ledger?\n\nSources: Bitcoin Magazine, The Block, The Defiant\n\n#crypto #bitcoin #ledger #taproot #cryptosecurity #hack",
-    "event": "Ledger confirms flaw in older Bitcoin app versions that can expose Taproot keys; Galaxy estimates 1,211 BTC at risk",
-    "title": "Is your *Ledger* leaking your keys?",
+    "caption": "Coinbase just won a 3.5-year fight. A Washington judge ruled its staking isn't a security and set aside a $4M fine. Will other states back down too? 👇\n\nSources: CryptoPotato, Cointelegraph, The Block\n\n#crypto #coinbase #staking #regulation #bitcoin #cryptonews",
+    "event": "Washington state judge rules Coinbase staking is not a security and sets aside a proposed $4 million fine",
+    "title": "Coinbase just *beat* a state in court",
     "source_titles": [
-      "Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk",
-      "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-      "Ledger Urges At-Risk Taproot Users to Move Bitcoin",
-      "Ledger says Bitcoin Taproot flaw was patched in November",
-      "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
-      "Ledger Wallet Security Alert: Is Your Bitcoin at Risk?",
-      "Ledger users urged to update devices over Bitcoin Taproot flaw"
+      "Washington Tribunal Sides With Coinbase in Crypto Staking Dispute",
+      "Washington state judge rules Coinbase staking is not a security",
+      "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle"
     ],
     "source_urls": [
-      "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
-      "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-      "https://thedefiant.io/news/security/ledger-urges-at-risk-taproot-users-to-move-bitcoin",
-      "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
-      "https://bitcoinist.com/ledger-wallet-security-alert/",
-      "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "https://cryptopotato.com/washington-tribunal-sides-with-coinbase-in-crypto-staking-dispute/",
+      "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
     ]
   }
 ]
