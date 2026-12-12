@@ -1,39 +1,40 @@
 [
   {
-    "dir": "posts/2026-12-12/170644-1",
+    "dir": "posts/2026-12-12/190639-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 2,
-      "end": false,
-      "layout": "poster",
-      "palette": "violet",
-      "font": "bebas",
-      "art_style": "classical oil painting, renaissance style, dramatic chiaroscuro",
+      "format": "gallery",
+      "slides": 3,
+      "end": true,
+      "layout": "split",
+      "palette": "orange",
+      "font": "oswald",
+      "art_style": "glossy 3D render, soft studio lighting, smooth pastel gradient background, playful toy-like look",
       "slide_layouts": [
-        "split",
-        "stat"
+        "imgtop",
+        "side",
+        "imgbot"
       ],
       "mark": false,
-      "next_word": "Next",
+      "next_word": "More",
       "follow_head": "Stay *ahead*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png"
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Someone just woke up after 10 years. 😳 Three dormant Ethereum wallets moved 90,000+ ETH (~$133M), coins first bought at $1.47 each. Is this a cash-out or just a wallet move? Tell us below 👇\n\nSources: CryptoPotato, The Block\n\n#crypto #ethereum #eth #whalealert #cryptonews #blockchain",
-    "event": "Three dormant Ethereum addresses move over 90,000 ETH (~$133M) after more than 10 years, coins originally bought at $1.47 per ETH",
-    "title": "A *10-year* sleeper just woke up with *$133M*",
+    "caption": "Bitcoin holders are sitting on a record $355B in paper losses. That's the most Glassnode has recorded. Is this the capitulation zone or just the start? Drop your take below.\n\nSource: Crypto Briefing\n\n#crypto #bitcoin #btc #glassnode #bitcoinprice #cryptonews",
+    "event": "Glassnode says bitcoin holders sit on a record $355 billion in unrealized paper losses",
+    "title": "Bitcoin holders are *$355 billion* underwater",
     "source_titles": [
-      "Ethereum Whale Wakes up After 10 Years to Move Massive Holdings: Details Inside",
-      "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years"
+      "Bitcoin holders sit on a record $355 billion in paper losses, Glassnode says"
     ],
     "source_urls": [
-      "https://cryptopotato.com/ethereum-whale-wakes-up-after-10-years-to-move-massive-holdings-details-inside/",
-      "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704"
+      "https://cryptobriefing.com/bitcoin-holders-record-355-billion-paper-losses/"
     ]
   }
 ]
