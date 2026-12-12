@@ -1,42 +1,34 @@
 [
   {
-    "dir": "posts/2026-12-11/190639-1",
+    "dir": "posts/2026-12-12/170139-1",
     "theme": "studio",
     "design": {
-      "format": "gallery",
-      "slides": 2,
-      "end": true,
-      "layout": "overlay",
-      "palette": "red",
-      "font": "grotesk",
-      "art_style": "retro 1980s synthwave poster art, sunset grid, chrome reflections",
-      "slide_layouts": [
-        "imgbot",
-        "full"
-      ],
+      "format": "single",
+      "slides": 0,
+      "end": false,
+      "layout": "frame",
+      "palette": "news",
+      "font": "archivo",
+      "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
+      "slide_layouts": [],
       "mark": false,
-      "next_word": "More",
-      "follow_head": "Follow for *more*"
+      "next_word": "Swipe",
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
-      "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png"
+      "slide_01.png"
     ],
     "story": "story.png",
-    "caption": "Coinbase just won a 3.5-year fight. A Washington judge ruled its staking isn't a security and set aside a $4M fine. Will other states back down too? 👇\n\nSources: CryptoPotato, Cointelegraph, The Block\n\n#crypto #coinbase #staking #regulation #bitcoin #cryptonews",
-    "event": "Washington state judge rules Coinbase staking is not a security and sets aside a proposed $4 million fine",
-    "title": "Coinbase just *beat* a state in court",
+    "caption": "12 seconds. That's all it took.\n\nA hacker drained about $5.2M from Solana protocol Hylo with a flash loan, then bragged onchain: \"gg no re.\"\n\nWould you still trust DeFi with your money?\n\n▪️ A flash loan exploit on Solana's Hylo netted the attacker about $5.2M.\n▪️ 40 minutes in, the wallet posted onchain: \"gg no re see you on x.com.\"\n▪️ Flash loans let attackers borrow big, strike and repay in one go.\n\nSources: Crypto Briefing, The Block\n\n#crypto #solana #defi #hack #cryptonews #blockchain",
+    "event": "Attacker drains about $5.19 million from Solana protocol Hylo in a 12-second flash loan exploit",
+    "title": "*12 seconds*. $5 million gone.",
     "source_titles": [
-      "Washington Tribunal Sides With Coinbase in Crypto Staking Dispute",
-      "Washington state judge rules Coinbase staking is not a security",
-      "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle"
+      "Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit",
+      "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds"
     ],
     "source_urls": [
-      "https://cryptopotato.com/washington-tribunal-sides-with-coinbase-in-crypto-staking-dispute/",
-      "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
+      "https://cryptobriefing.com/hylo-solana-flash-loan-exploit-hyusd/",
+      "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
     ]
   }
 ]
