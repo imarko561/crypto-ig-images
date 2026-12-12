@@ -1,34 +1,39 @@
 [
   {
-    "dir": "posts/2026-12-12/170139-1",
+    "dir": "posts/2026-12-12/170644-1",
     "theme": "studio",
     "design": {
-      "format": "single",
-      "slides": 0,
+      "format": "carousel",
+      "slides": 2,
       "end": false,
-      "layout": "frame",
-      "palette": "news",
-      "font": "archivo",
-      "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
-      "slide_layouts": [],
+      "layout": "poster",
+      "palette": "violet",
+      "font": "bebas",
+      "art_style": "classical oil painting, renaissance style, dramatic chiaroscuro",
+      "slide_layouts": [
+        "split",
+        "stat"
+      ],
       "mark": false,
-      "next_word": "Swipe",
-      "follow_head": "Don't miss the *next one*"
+      "next_word": "Next",
+      "follow_head": "Stay *ahead*"
     },
     "images": [
-      "slide_01.png"
+      "slide_01.png",
+      "slide_02.png",
+      "slide_03.png"
     ],
     "story": "story.png",
-    "caption": "12 seconds. That's all it took.\n\nA hacker drained about $5.2M from Solana protocol Hylo with a flash loan, then bragged onchain: \"gg no re.\"\n\nWould you still trust DeFi with your money?\n\n▪️ A flash loan exploit on Solana's Hylo netted the attacker about $5.2M.\n▪️ 40 minutes in, the wallet posted onchain: \"gg no re see you on x.com.\"\n▪️ Flash loans let attackers borrow big, strike and repay in one go.\n\nSources: Crypto Briefing, The Block\n\n#crypto #solana #defi #hack #cryptonews #blockchain",
-    "event": "Attacker drains about $5.19 million from Solana protocol Hylo in a 12-second flash loan exploit",
-    "title": "*12 seconds*. $5 million gone.",
+    "caption": "Someone just woke up after 10 years. 😳 Three dormant Ethereum wallets moved 90,000+ ETH (~$133M), coins first bought at $1.47 each. Is this a cash-out or just a wallet move? Tell us below 👇\n\nSources: CryptoPotato, The Block\n\n#crypto #ethereum #eth #whalealert #cryptonews #blockchain",
+    "event": "Three dormant Ethereum addresses move over 90,000 ETH (~$133M) after more than 10 years, coins originally bought at $1.47 per ETH",
+    "title": "A *10-year* sleeper just woke up with *$133M*",
     "source_titles": [
-      "Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit",
-      "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds"
+      "Ethereum Whale Wakes up After 10 Years to Move Massive Holdings: Details Inside",
+      "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years"
     ],
     "source_urls": [
-      "https://cryptobriefing.com/hylo-solana-flash-loan-exploit-hyusd/",
-      "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+      "https://cryptopotato.com/ethereum-whale-wakes-up-after-10-years-to-move-massive-holdings-details-inside/",
+      "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704"
     ]
   }
 ]
