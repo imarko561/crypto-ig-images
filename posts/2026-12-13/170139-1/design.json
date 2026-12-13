@@ -1,0 +1,16 @@
+{
+  "format": "carousel",
+  "slides": 2,
+  "end": true,
+  "layout": "stack",
+  "palette": "red",
+  "font": "archivo",
+  "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
+  "slide_layouts": [
+    "card",
+    "split"
+  ],
+  "mark": false,
+  "next_word": "Swipe",
+  "follow_head": "Don't miss the *next one*"
+}

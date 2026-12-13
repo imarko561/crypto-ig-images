@@ -1,40 +1,38 @@
 [
   {
-    "dir": "posts/2026-12-12/190639-1",
+    "dir": "posts/2026-12-13/170139-1",
     "theme": "studio",
     "design": {
-      "format": "gallery",
-      "slides": 3,
+      "format": "carousel",
+      "slides": 2,
       "end": true,
-      "layout": "split",
-      "palette": "orange",
-      "font": "oswald",
-      "art_style": "glossy 3D render, soft studio lighting, smooth pastel gradient background, playful toy-like look",
+      "layout": "stack",
+      "palette": "red",
+      "font": "archivo",
+      "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
       "slide_layouts": [
-        "imgtop",
-        "side",
-        "imgbot"
+        "card",
+        "split"
       ],
       "mark": false,
-      "next_word": "More",
-      "follow_head": "Stay *ahead*"
+      "next_word": "Swipe",
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
+      "slide_04.png"
     ],
     "story": "story.png",
-    "caption": "Bitcoin holders are sitting on a record $355B in paper losses. That's the most Glassnode has recorded. Is this the capitulation zone or just the start? Drop your take below.\n\nSource: Crypto Briefing\n\n#crypto #bitcoin #btc #glassnode #bitcoinprice #cryptonews",
-    "event": "Glassnode says bitcoin holders sit on a record $355 billion in unrealized paper losses",
-    "title": "Bitcoin holders are *$355 billion* underwater",
+    "caption": "One chat. $282M gone. 😳 A holder reportedly handed their seed phrase to fake support. Reported by one outlet, details unconfirmed. Real support never asks for it. Have you ever almost fallen for a scam like this?\n\nSource: Crypto Briefing\n\n#crypto #bitcoin #scam #cryptosecurity #seedphrase #cryptonews",
+    "event": "A crypto holder reportedly loses $282 million after sharing a seed phrase with fake support",
+    "title": "One *message* cost him *$282 million*",
     "source_titles": [
-      "Bitcoin holders sit on a record $355 billion in paper losses, Glassnode says"
+      "Crypto holder reportedly loses $282 million after sharing seed phrase with fake support"
     ],
     "source_urls": [
-      "https://cryptobriefing.com/bitcoin-holders-record-355-billion-paper-losses/"
+      "https://cryptobriefing.com/crypto-holder-loses-282m-seed-phrase-scam/"
     ]
   }
 ]
