@@ -1,0 +1,16 @@
+{
+  "format": "carousel",
+  "slides": 2,
+  "end": false,
+  "layout": "overlay",
+  "palette": "mint",
+  "font": "anton",
+  "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
+  "slide_layouts": [
+    "bignum",
+    "center"
+  ],
+  "mark": true,
+  "next_word": "Next",
+  "follow_head": "Save this *post*"
+}
