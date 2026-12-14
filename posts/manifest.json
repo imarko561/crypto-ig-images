@@ -1,39 +1,50 @@
 [
   {
-    "dir": "posts/2026-12-13/190719-1",
+    "dir": "posts/2026-12-14/170139-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 1,
-      "end": false,
-      "layout": "poster",
-      "palette": "blue",
-      "font": "bebas",
-      "art_style": "surreal conceptual art, impossible scale, clean simple composition",
+      "slides": 4,
+      "end": true,
+      "layout": "stat",
+      "palette": "violet",
+      "font": "oswald",
+      "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
       "slide_layouts": [
-        "stat"
+        "split",
+        "card",
+        "plain",
+        "bignum"
       ],
-      "mark": true,
+      "mark": false,
       "next_word": "Swipe",
-      "follow_head": "Don't miss the *next one*"
+      "follow_head": "Follow for *more*"
     },
     "images": [
       "slide_01.png",
-      "slide_02.png"
+      "slide_02.png",
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png",
+      "slide_06.png"
     ],
     "story": "story.png",
-    "caption": "Bitcoin miners are earning less than at any point in history.\n\nDifficulty just fell 7.18%, but pay is still near record lows, and miners may be forced to sell coins.\n\nDo cash-strapped miners make the sell-off worse?\n\nSources: CryptoPotato, The Defiant, BeInCrypto\n\n#crypto #bitcoin #bitcoinmining #btc #hashprice #cryptonews",
-    "event": "Bitcoin mining difficulty falls 7.18% while miner pay (hashprice) sits near record lows",
-    "title": "Bitcoin miners are *earning less* than ever",
+    "caption": "Trezor's shipping partner leaked data on 114,133 customers. Some already got phishing texts. Never share your seed phrase, no matter who asks. Did you buy a hardware wallet online? Are you worried?\n\nSources: U.Today, Crypto Briefing, The Block\n\n#crypto #bitcoin #trezor #security #phishing #hardwarewallet",
+    "event": "Trezor confirms its shipping partner Skladon leaked data of 114,133 customers, including old unanonymized orders, with some already hit by phishing texts",
+    "title": "Your *Trezor* order may have *leaked*",
     "source_titles": [
-      "Bitcoin Mining Difficulty Falls 7.18%, but Miner Pay Is Still Near Record Lows",
-      "Bitcoin Mining Difficulty Falls 7.18% After Hashprice Low",
-      "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low"
+      "Trezor Confirms Massive Data Leak Affecting 114,133 Customers",
+      "Trezor shipping partner Skladon leak widens to 114,133 customers",
+      "Trezor shipping partner leak widens to include 114,000 customers",
+      "Trezor Says Skladon Leaked Two More Datasets Covering 114,133 Customers",
+      "Trezor Says Skladon Breach Exposed 114,133 Customers’ Data"
     ],
     "source_urls": [
-      "https://cryptopotato.com/bitcoin-mining-difficulty-falls-7-18-but-miner-pay-is-still-near-record-lows/",
-      "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-falls-7-18-after-hashprice-low",
-      "https://beincrypto.com/bitcoin-miners-record-low-hashprice/"
+      "https://u.today/trezor-confirms-massive-data-leak-affecting-114133-customers",
+      "https://cryptobriefing.com/trezor-skladon-leak-widens-114133-customers/",
+      "https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151",
+      "https://bitcoinmagazine.com/news/trezor-says-skladon-leaked-two-datsets",
+      "https://thedefiant.io/news/security/trezor-says-skladon-breach-exposed-114-133-customers-data"
     ]
   }
 ]

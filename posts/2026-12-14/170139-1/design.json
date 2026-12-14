@@ -1,0 +1,18 @@
+{
+  "format": "carousel",
+  "slides": 4,
+  "end": true,
+  "layout": "stat",
+  "palette": "violet",
+  "font": "oswald",
+  "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
+  "slide_layouts": [
+    "split",
+    "card",
+    "plain",
+    "bignum"
+  ],
+  "mark": false,
+  "next_word": "Swipe",
+  "follow_head": "Follow for *more*"
+}
