@@ -1,0 +1,16 @@
+{
+  "format": "carousel",
+  "slides": 2,
+  "end": true,
+  "layout": "split",
+  "palette": "news",
+  "font": "archivo",
+  "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
+  "slide_layouts": [
+    "center",
+    "quote"
+  ],
+  "mark": false,
+  "next_word": "Keep reading",
+  "follow_head": "Don't miss the *next one*"
+}

@@ -1,50 +1,40 @@
 [
   {
-    "dir": "posts/2026-12-14/170139-1",
+    "dir": "posts/2026-12-14/170645-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 4,
+      "slides": 2,
       "end": true,
-      "layout": "stat",
-      "palette": "violet",
-      "font": "oswald",
-      "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
+      "layout": "split",
+      "palette": "news",
+      "font": "archivo",
+      "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
       "slide_layouts": [
-        "split",
-        "card",
-        "plain",
-        "bignum"
+        "center",
+        "quote"
       ],
       "mark": false,
-      "next_word": "Swipe",
-      "follow_head": "Follow for *more*"
+      "next_word": "Keep reading",
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
-      "slide_04.png",
-      "slide_05.png",
-      "slide_06.png"
+      "slide_04.png"
     ],
     "story": "story.png",
-    "caption": "Trezor's shipping partner leaked data on 114,133 customers. Some already got phishing texts. Never share your seed phrase, no matter who asks. Did you buy a hardware wallet online? Are you worried?\n\nSources: U.Today, Crypto Briefing, The Block\n\n#crypto #bitcoin #trezor #security #phishing #hardwarewallet",
-    "event": "Trezor confirms its shipping partner Skladon leaked data of 114,133 customers, including old unanonymized orders, with some already hit by phishing texts",
-    "title": "Your *Trezor* order may have *leaked*",
+    "caption": "Bitcoin just snapped its 9-week losing streak. 😳 ETFs bought $571M, but BTC is already back under $47K. The last time this happened, in 2022, it fell another 40%. Relief rally or trap?\n\nSources: Decrypt, Cointelegraph\n\n#crypto #bitcoin #btc #bitcoinetf #cryptonews #trading",
+    "event": "Bitcoin snaps a nine-week losing streak with a ~3% weekly gain and ETFs draw $571M, then slips back under $47K",
+    "title": "Bitcoin *just broke* a 9-week curse",
     "source_titles": [
-      "Trezor Confirms Massive Data Leak Affecting 114,133 Customers",
-      "Trezor shipping partner Skladon leak widens to 114,133 customers",
-      "Trezor shipping partner leak widens to include 114,000 customers",
-      "Trezor Says Skladon Leaked Two More Datasets Covering 114,133 Customers",
-      "Trezor Says Skladon Breach Exposed 114,133 Customers’ Data"
+      "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+      "Bitcoin snaps 9-week losing streak with nearly 3% gain"
     ],
     "source_urls": [
-      "https://u.today/trezor-confirms-massive-data-leak-affecting-114133-customers",
-      "https://cryptobriefing.com/trezor-skladon-leak-widens-114133-customers/",
-      "https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151",
-      "https://bitcoinmagazine.com/news/trezor-says-skladon-leaked-two-datsets",
-      "https://thedefiant.io/news/security/trezor-says-skladon-breach-exposed-114-133-customers-data"
+      "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
+      "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     ]
   }
 ]
