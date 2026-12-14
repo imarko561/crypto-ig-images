@@ -1,0 +1,17 @@
+{
+  "format": "carousel",
+  "slides": 3,
+  "end": true,
+  "layout": "stack",
+  "palette": "red",
+  "font": "anton",
+  "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
+  "slide_layouts": [
+    "quote",
+    "bignum",
+    "card"
+  ],
+  "mark": false,
+  "next_word": "Swipe",
+  "follow_head": "Don't miss the *next one*"
+}
