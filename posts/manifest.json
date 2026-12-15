@@ -1,36 +1,39 @@
 [
   {
-    "dir": "posts/2026-12-15/170216-1",
+    "dir": "posts/2026-12-15/170705-1",
     "theme": "studio",
     "design": {
-      "format": "single",
-      "slides": 0,
+      "format": "carousel",
+      "slides": 1,
       "end": false,
-      "layout": "overlay",
-      "palette": "blue",
-      "font": "playfair",
-      "art_style": "photorealistic editorial news photograph, shallow depth of field, natural dramatic light",
-      "slide_layouts": [],
+      "layout": "frame",
+      "palette": "violet",
+      "font": "grotesk",
+      "art_style": "retro 1980s synthwave poster art, sunset grid, chrome reflections",
+      "slide_layouts": [
+        "band"
+      ],
       "mark": false,
       "next_word": "Keep reading",
       "follow_head": "Follow for *more*"
     },
     "images": [
-      "slide_01.png"
+      "slide_01.png",
+      "slide_02.png"
     ],
     "story": "story.png",
-    "caption": "$9.6B stolen in one year. 💸\n\nCertiK says the Binance hack is two-thirds of it, but even without it losses jumped by a third. Hackers now target the devices and signing systems around the code.\n\nIs your crypto really safe?\n\n▪️ CertiK counts $9.62B lost to hacks through Dec. 14, up 149% from 2025.\n▪️ The Binance hack made up about two-thirds of all losses; five incidents were nearly 80%.\n▪️ Without Binance, losses still rose by a third as attackers hit signing systems and devices.\n\nSources: The Defiant, Decrypt, Cointelegraph\n\n#crypto #bitcoin #hack #binance #cybersecurity #certik",
-    "event": "CertiK reports record $9.62B in crypto hack losses in 2026, dominated by the Binance hack",
-    "title": "Hackers just stole *$9.6 billion* this year",
+    "caption": "The stablecoin countdown has started. The OCC now takes federal license applications, and the GENIUS Act deadline is January 18, about five weeks away. Who will make it in time? Tell us below.\n\nSources: NewsBTC, Decrypt, The Block\n\n#crypto #stablecoins #GENIUSAct #regulation #cryptonews #fintech",
+    "event": "OCC opens stablecoin issuer license applications to nonbanks ahead of the GENIUS Act's January 18 compliance deadline",
+    "title": "Stablecoin issuers have *5 weeks* to get licensed",
     "source_titles": [
-      "Binance Hack Drives Record $9.62B in Losses, CertiK Says",
-      "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-      "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK"
+      "US Stablecoin Market Opens to New Players Under the GENIUS Act",
+      "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+      "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers"
     ],
     "source_urls": [
-      "https://thedefiant.io/news/security/binance-hack-drives-record-9-62b-in-losses-certik-says",
-      "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-      "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "https://www.newsbtc.com/crypto-news/us-stablecoin-licensing-genius-act/",
+      "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+      "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
     ]
   }
 ]
