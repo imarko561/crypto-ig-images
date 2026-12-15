@@ -1,44 +1,36 @@
 [
   {
-    "dir": "posts/2026-12-14/190641-1",
+    "dir": "posts/2026-12-15/170216-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 3,
-      "end": true,
-      "layout": "stack",
-      "palette": "red",
-      "font": "anton",
-      "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
-      "slide_layouts": [
-        "quote",
-        "bignum",
-        "card"
-      ],
+      "format": "single",
+      "slides": 0,
+      "end": false,
+      "layout": "overlay",
+      "palette": "blue",
+      "font": "playfair",
+      "art_style": "photorealistic editorial news photograph, shallow depth of field, natural dramatic light",
+      "slide_layouts": [],
       "mark": false,
-      "next_word": "Swipe",
-      "follow_head": "Don't miss the *next one*"
+      "next_word": "Keep reading",
+      "follow_head": "Follow for *more*"
     },
     "images": [
-      "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
+      "slide_01.png"
     ],
     "story": "story.png",
-    "caption": "Saylor bought bitcoin again, but the real money went elsewhere. 500 BTC ($23.8M) vs $307M in preferred stock buybacks, and the cap is now $5B. Still a bitcoin play, or something else?\n\nSources: U.Today, Bitcoin Magazine, Cointelegraph\n\n#crypto #bitcoin #strategy #saylor #MSTR #cryptonews",
-    "event": "Strategy buys 500 BTC for $23.8M while spending $307M on preferred stock buybacks and raising the buyback cap to $5B",
-    "title": "Saylor bought *Bitcoin*, but spent *13x more* elsewhere",
+    "caption": "$9.6B stolen in one year. 💸\n\nCertiK says the Binance hack is two-thirds of it, but even without it losses jumped by a third. Hackers now target the devices and signing systems around the code.\n\nIs your crypto really safe?\n\n▪️ CertiK counts $9.62B lost to hacks through Dec. 14, up 149% from 2025.\n▪️ The Binance hack made up about two-thirds of all losses; five incidents were nearly 80%.\n▪️ Without Binance, losses still rose by a third as attackers hit signing systems and devices.\n\nSources: The Defiant, Decrypt, Cointelegraph\n\n#crypto #bitcoin #hack #binance #cybersecurity #certik",
+    "event": "CertiK reports record $9.62B in crypto hack losses in 2026, dominated by the Binance hack",
+    "title": "Hackers just stole *$9.6 billion* this year",
     "source_titles": [
-      "Strategy Buys 500 More Bitcoin, Sells $365 Million in Stock",
-      "Strategy (MSTR) Buys 500 Bitcoin at $47,590, Spends $307M on STRC Buybacks",
-      "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B"
+      "Binance Hack Drives Record $9.62B in Losses, CertiK Says",
+      "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+      "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK"
     ],
     "source_urls": [
-      "https://u.today/strategy-buys-500-more-bitcoin-sells-365-million-in-stock",
-      "https://bitcoinmagazine.com/news/strategy-mstr-buys-500-bitcoin-at-47590",
-      "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "https://thedefiant.io/news/security/binance-hack-drives-record-9-62b-in-losses-certik-says",
+      "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+      "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     ]
   }
 ]
