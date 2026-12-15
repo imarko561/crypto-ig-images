@@ -1,39 +1,44 @@
 [
   {
-    "dir": "posts/2026-12-15/170705-1",
+    "dir": "posts/2026-12-15/190635-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 1,
-      "end": false,
-      "layout": "frame",
-      "palette": "violet",
-      "font": "grotesk",
-      "art_style": "retro 1980s synthwave poster art, sunset grid, chrome reflections",
+      "format": "gallery",
+      "slides": 3,
+      "end": true,
+      "layout": "stat",
+      "palette": "orange",
+      "font": "anton",
+      "art_style": "classical oil painting, renaissance style, dramatic chiaroscuro",
       "slide_layouts": [
-        "band"
+        "imgtop",
+        "full",
+        "imgbot"
       ],
       "mark": false,
-      "next_word": "Keep reading",
-      "follow_head": "Follow for *more*"
+      "next_word": "Next",
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
       "slide_01.png",
-      "slide_02.png"
+      "slide_02.png",
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "The stablecoin countdown has started. The OCC now takes federal license applications, and the GENIUS Act deadline is January 18, about five weeks away. Who will make it in time? Tell us below.\n\nSources: NewsBTC, Decrypt, The Block\n\n#crypto #stablecoins #GENIUSAct #regulation #cryptonews #fintech",
-    "event": "OCC opens stablecoin issuer license applications to nonbanks ahead of the GENIUS Act's January 18 compliance deadline",
-    "title": "Stablecoin issuers have *5 weeks* to get licensed",
+    "caption": "Bitcoin just gave back a whole week of gains in one evening. 📉 It hit $45K as leveraged longs got forced out and big Hyperliquid whales bet on more downside. Dip to buy or trap?\n\nSources: CryptoSlate, NewsBTC, Bitcoin Magazine\n\n#crypto #bitcoin #btc #cryptonews #hyperliquid #trading",
+    "event": "Bitcoin falls to about $45,000 in an evening selloff as leveraged longs are liquidated, erasing the prior week's gain",
+    "title": "Bitcoin just *erased* its only good week",
     "source_titles": [
-      "US Stablecoin Market Opens to New Players Under the GENIUS Act",
-      "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-      "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers"
+      "Bitcoin crashes below $45,000 as Hyperliquid whales bet on further downside",
+      "Bitcoin Price Crashes Below $45,000, Wiping Out Most of December’s Gains",
+      "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain"
     ],
     "source_urls": [
-      "https://www.newsbtc.com/crypto-news/us-stablecoin-licensing-genius-act/",
-      "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
-      "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
+      "https://cryptoslate.com/bitcoin-crashes-below-45000-as-hyperliquid-whales-bet-on-further-downside/",
+      "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/",
+      "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000"
     ]
   }
 ]
