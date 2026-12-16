@@ -1,44 +1,37 @@
 [
   {
-    "dir": "posts/2026-12-16/170640-1",
+    "dir": "posts/2026-12-16/190631-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 4,
-      "end": true,
-      "layout": "stack",
-      "palette": "news",
-      "font": "bebas",
-      "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
+      "format": "gallery",
+      "slides": 2,
+      "end": false,
+      "layout": "overlay",
+      "palette": "violet",
+      "font": "playfair",
+      "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
       "slide_layouts": [
-        "card",
-        "stat",
-        "bignum",
-        "split"
+        "side",
+        "imgtop"
       ],
-      "mark": true,
+      "mark": false,
       "next_word": "More",
-      "follow_head": "Follow for *more*"
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png",
-      "slide_06.png"
+      "slide_03.png"
     ],
     "story": "story.png",
-    "caption": "Most of all bitcoin is now sitting at a loss, the most in 11 years. K33 says 60.7% of supply is underwater after the rally fizzled in a day. Is this the bottom, or just the start of the pain? 👇\n\nSources: Bitcoinist, The Block\n\n#crypto #bitcoin #btc #bitcoinprice #cryptonews #K33",
-    "event": "Record 12.25 million BTC held at a loss as bitcoin erases its first weekly gain since October",
-    "title": "*60%* of all bitcoin is now *underwater*",
+    "caption": "Metaplanet just moved about half its bitcoin to Coinbase Prime. 8,410 BTC, roughly $380M, in 18 hours. A sale isn't confirmed, but the timing is loud. Dump incoming or just a custody move?\n\nSource: BeInCrypto\n\n#crypto #bitcoin #metaplanet #whalealert #bitcointreasury #coinbase",
+    "event": "Metaplanet moves 8,410 BTC (about 52% of holdings, ~$380M) to Coinbase Prime in about 18 hours, per on-chain data",
+    "title": "Is Metaplanet *about to dump* its bitcoin?",
     "source_titles": [
-      "Bitcoin Supply in Loss Hits a Record 12.25 Million BTC After Rally Fails",
-      "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October"
+      "Metaplanet Moves 52% of Its Bitcoin to Coinbase Prime: Is a Big Sell-Off Coming?"
     ],
     "source_urls": [
-      "https://bitcoinist.com/bitcoin-supply-in-loss-record/",
-      "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632"
+      "https://beincrypto.com/metaplanet-moves-52-percent-bitcoin-coinbase-prime/"
     ]
   }
 ]

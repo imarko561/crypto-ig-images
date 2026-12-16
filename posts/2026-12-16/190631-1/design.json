@@ -1,0 +1,16 @@
+{
+  "format": "gallery",
+  "slides": 2,
+  "end": false,
+  "layout": "overlay",
+  "palette": "violet",
+  "font": "playfair",
+  "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
+  "slide_layouts": [
+    "side",
+    "imgtop"
+  ],
+  "mark": false,
+  "next_word": "More",
+  "follow_head": "Don't miss the *next one*"
+}
