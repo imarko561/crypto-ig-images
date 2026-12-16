@@ -1,34 +1,44 @@
 [
   {
-    "dir": "posts/2026-12-16/170139-1",
+    "dir": "posts/2026-12-16/170640-1",
     "theme": "studio",
     "design": {
-      "format": "single",
-      "slides": 0,
-      "end": false,
-      "layout": "split",
-      "palette": "paper",
-      "font": "oswald",
-      "art_style": "isometric 3D miniature diorama, tilt-shift, tiny detailed world",
-      "slide_layouts": [],
-      "mark": false,
-      "next_word": "Keep reading",
-      "follow_head": "Stay *ahead*"
+      "format": "carousel",
+      "slides": 4,
+      "end": true,
+      "layout": "stack",
+      "palette": "news",
+      "font": "bebas",
+      "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
+      "slide_layouts": [
+        "card",
+        "stat",
+        "bignum",
+        "split"
+      ],
+      "mark": true,
+      "next_word": "More",
+      "follow_head": "Follow for *more*"
     },
     "images": [
-      "slide_01.png"
+      "slide_01.png",
+      "slide_02.png",
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png",
+      "slide_06.png"
     ],
     "story": "story.png",
-    "caption": "The biggest bitcoin treasury just admitted a mistake.\n• Sold too much STRC in early 2026 (75.3M shares)\n• Now eyeing cash for downturns\n• Rare for Strategy\nSmart course correction or a warning sign?\n\n▪️ IR head CJ Jain said Strategy sold too much STRC preferred stock during early-2026 enthusiasm.\n▪️ Strategy issued 75.3 million STRC shares in the first half of 2026 to fuel its bitcoin buying.\n▪️ It's weighing a more cautious approach and holding cash for bitcoin downturns. Like now.\n\nSources: Cointelegraph, Decrypt\n\n#crypto #bitcoin #strategy #saylor #MSTR #STRC",
-    "event": "Strategy's investor relations head admits the company overissued STRC preferred stock to fund bitcoin buying and eyes holding cash for downturns",
-    "title": "Saylor's Strategy just admitted it *overdid* it",
+    "caption": "Most of all bitcoin is now sitting at a loss, the most in 11 years. K33 says 60.7% of supply is underwater after the rally fizzled in a day. Is this the bottom, or just the start of the pain? 👇\n\nSources: Bitcoinist, The Block\n\n#crypto #bitcoin #btc #bitcoinprice #cryptonews #K33",
+    "event": "Record 12.25 million BTC held at a loss as bitcoin erases its first weekly gain since October",
+    "title": "*60%* of all bitcoin is now *underwater*",
     "source_titles": [
-      "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-      "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying"
+      "Bitcoin Supply in Loss Hits a Record 12.25 Million BTC After Rally Fails",
+      "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October"
     ],
     "source_urls": [
-      "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying"
+      "https://bitcoinist.com/bitcoin-supply-in-loss-record/",
+      "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632"
     ]
   }
 ]

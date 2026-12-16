@@ -1,0 +1,18 @@
+{
+  "format": "carousel",
+  "slides": 4,
+  "end": true,
+  "layout": "stack",
+  "palette": "news",
+  "font": "bebas",
+  "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
+  "slide_layouts": [
+    "card",
+    "stat",
+    "bignum",
+    "split"
+  ],
+  "mark": true,
+  "next_word": "More",
+  "follow_head": "Follow for *more*"
+}
