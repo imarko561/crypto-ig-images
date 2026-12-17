@@ -1,36 +1,44 @@
 [
   {
-    "dir": "posts/2026-12-17/170639-1",
+    "dir": "posts/2026-12-17/190652-1",
     "theme": "studio",
     "design": {
-      "format": "single",
-      "slides": 0,
-      "end": false,
-      "layout": "split",
-      "palette": "mint",
-      "font": "grotesk",
-      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
-      "slide_layouts": [],
+      "format": "carousel",
+      "slides": 4,
+      "end": true,
+      "layout": "frame",
+      "palette": "news",
+      "font": "archivo",
+      "art_style": "photorealistic editorial news photograph, shallow depth of field, natural dramatic light",
+      "slide_layouts": [
+        "center",
+        "band",
+        "split",
+        "card"
+      ],
       "mark": false,
-      "next_word": "Keep reading",
-      "follow_head": "Save this *post*"
+      "next_word": "Next",
+      "follow_head": "Stay *ahead*"
     },
     "images": [
-      "slide_01.png"
+      "slide_01.png",
+      "slide_02.png",
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png",
+      "slide_06.png"
     ],
     "story": "story.png",
-    "caption": "Robinhood wants a bank license. 🏦\n\nIt filed with the OCC for a national trust charter to hold crypto. OKX and MoonPay did the same recently. Comments close Jan 7, 2027, and its services aren't confirmed.\n\nWill crypto custody giants lose ground to Robinhood?\n\n▪️ Robinhood asked the OCC for a national trust bank charter to offer crypto custody.\n▪️ OKX and MoonPay also went after national trust charters in recent weeks.\n▪️ Comments are due Jan 7, 2027. Its exact services are not confirmed yet.\n\nSources: Cointelegraph, The Block, Bitcoinist\n\n#crypto #robinhood #bitcoin #cryptonews #banking #custody",
-    "event": "Robinhood applies to the OCC for a national trust bank charter to offer crypto custody",
-    "title": "Robinhood wants to become a *bank*",
+    "caption": "The SEC just gave DeFi lending a quiet thumbs-up. Staff say lending non-security crypto into permissionless pools isn't a securities deal. It's a memo, not a rule. Is that enough for you to trust it?\n\nSources: Bitcoin Magazine, The Block\n\n#crypto #bitcoin #DeFi #SEC #cryptoregulation #cryptonews",
+    "event": "SEC Corporation Finance staff says lending non-security crypto like bitcoin into permissionless onchain pools is not a securities transaction",
+    "title": "The SEC just *blessed* DeFi lending",
     "source_titles": [
-      "Robinhood joins crypto firms seeking US national bank charters",
-      "Robinhood seeks OCC national trust bank charter to provide crypto custody",
-      "Robinhood Bank Charter Bid Could Challenge Crypto Custody Giants"
+      "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
+      "SEC clarifies certain lending pools fall outside securities registration requirements"
     ],
     "source_urls": [
-      "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
-      "https://bitcoinist.com/robinhood-bank-charter-crypto-custody/"
+      "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
+      "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866"
     ]
   }
 ]

@@ -1,0 +1,18 @@
+{
+  "format": "carousel",
+  "slides": 4,
+  "end": true,
+  "layout": "frame",
+  "palette": "news",
+  "font": "archivo",
+  "art_style": "photorealistic editorial news photograph, shallow depth of field, natural dramatic light",
+  "slide_layouts": [
+    "center",
+    "band",
+    "split",
+    "card"
+  ],
+  "mark": false,
+  "next_word": "Next",
+  "follow_head": "Stay *ahead*"
+}
