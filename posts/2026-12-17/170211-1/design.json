@@ -1,0 +1,17 @@
+{
+  "format": "carousel",
+  "slides": 3,
+  "end": true,
+  "layout": "stat",
+  "palette": "orange",
+  "font": "anton",
+  "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
+  "slide_layouts": [
+    "bignum",
+    "center",
+    "quote"
+  ],
+  "mark": true,
+  "next_word": "Next",
+  "follow_head": "Follow for *more*"
+}

@@ -1,37 +1,44 @@
 [
   {
-    "dir": "posts/2026-12-16/190631-1",
+    "dir": "posts/2026-12-17/170211-1",
     "theme": "studio",
     "design": {
-      "format": "gallery",
-      "slides": 2,
-      "end": false,
-      "layout": "overlay",
-      "palette": "violet",
-      "font": "playfair",
-      "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
+      "format": "carousel",
+      "slides": 3,
+      "end": true,
+      "layout": "stat",
+      "palette": "orange",
+      "font": "anton",
+      "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
       "slide_layouts": [
-        "side",
-        "imgtop"
+        "bignum",
+        "center",
+        "quote"
       ],
-      "mark": false,
-      "next_word": "More",
-      "follow_head": "Don't miss the *next one*"
+      "mark": true,
+      "next_word": "Next",
+      "follow_head": "Follow for *more*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png"
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Metaplanet just moved about half its bitcoin to Coinbase Prime. 8,410 BTC, roughly $380M, in 18 hours. A sale isn't confirmed, but the timing is loud. Dump incoming or just a custody move?\n\nSource: BeInCrypto\n\n#crypto #bitcoin #metaplanet #whalealert #bitcointreasury #coinbase",
-    "event": "Metaplanet moves 8,410 BTC (about 52% of holdings, ~$380M) to Coinbase Prime in about 18 hours, per on-chain data",
-    "title": "Is Metaplanet *about to dump* its bitcoin?",
+    "caption": "Ethereum researchers say they found a 'much more devastating' attack on the cryptography behind crypto wallets. Binance is in 'bunker mode'. Real danger or fear-mongering? Tell us below.\n\nSources: Crypto Briefing, Decrypt, The Block\n\n#crypto #bitcoin #ethereum #quantum #cryptography #binance",
+    "event": "Ethereum Foundation's Justin Drake says seven researchers found a 'much more devastating attack' on elliptic curve cryptography, with Binance going into 'bunker mode'",
+    "title": "A *'devastating'* attack on Bitcoin's *cryptography*?",
     "source_titles": [
-      "Metaplanet Moves 52% of Its Bitcoin to Coinbase Prime: Is a Big Sell-Off Coming?"
+      "Ethereum Foundation found a ‘much more devastating attack’ on Bitcoin’s cryptography",
+      "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says"
     ],
     "source_urls": [
-      "https://beincrypto.com/metaplanet-moves-52-percent-bitcoin-coinbase-prime/"
+      "https://cryptobriefing.com/ethereum-foundation-found-a-much-more-devastating-attack-on-bitcoins/",
+      "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
     ]
   }
 ]
