@@ -1,44 +1,36 @@
 [
   {
-    "dir": "posts/2026-12-17/170211-1",
+    "dir": "posts/2026-12-17/170639-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 3,
-      "end": true,
-      "layout": "stat",
-      "palette": "orange",
-      "font": "anton",
-      "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
-      "slide_layouts": [
-        "bignum",
-        "center",
-        "quote"
-      ],
-      "mark": true,
-      "next_word": "Next",
-      "follow_head": "Follow for *more*"
+      "format": "single",
+      "slides": 0,
+      "end": false,
+      "layout": "split",
+      "palette": "mint",
+      "font": "grotesk",
+      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
+      "slide_layouts": [],
+      "mark": false,
+      "next_word": "Keep reading",
+      "follow_head": "Save this *post*"
     },
     "images": [
-      "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
+      "slide_01.png"
     ],
     "story": "story.png",
-    "caption": "Ethereum researchers say they found a 'much more devastating' attack on the cryptography behind crypto wallets. Binance is in 'bunker mode'. Real danger or fear-mongering? Tell us below.\n\nSources: Crypto Briefing, Decrypt, The Block\n\n#crypto #bitcoin #ethereum #quantum #cryptography #binance",
-    "event": "Ethereum Foundation's Justin Drake says seven researchers found a 'much more devastating attack' on elliptic curve cryptography, with Binance going into 'bunker mode'",
-    "title": "A *'devastating'* attack on Bitcoin's *cryptography*?",
+    "caption": "Robinhood wants a bank license. 🏦\n\nIt filed with the OCC for a national trust charter to hold crypto. OKX and MoonPay did the same recently. Comments close Jan 7, 2027, and its services aren't confirmed.\n\nWill crypto custody giants lose ground to Robinhood?\n\n▪️ Robinhood asked the OCC for a national trust bank charter to offer crypto custody.\n▪️ OKX and MoonPay also went after national trust charters in recent weeks.\n▪️ Comments are due Jan 7, 2027. Its exact services are not confirmed yet.\n\nSources: Cointelegraph, The Block, Bitcoinist\n\n#crypto #robinhood #bitcoin #cryptonews #banking #custody",
+    "event": "Robinhood applies to the OCC for a national trust bank charter to offer crypto custody",
+    "title": "Robinhood wants to become a *bank*",
     "source_titles": [
-      "Ethereum Foundation found a ‘much more devastating attack’ on Bitcoin’s cryptography",
-      "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-      "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says"
+      "Robinhood joins crypto firms seeking US national bank charters",
+      "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+      "Robinhood Bank Charter Bid Could Challenge Crypto Custody Giants"
     ],
     "source_urls": [
-      "https://cryptobriefing.com/ethereum-foundation-found-a-much-more-devastating-attack-on-bitcoins/",
-      "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-      "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
+      "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+      "https://bitcoinist.com/robinhood-bank-charter-crypto-custody/"
     ]
   }
 ]
