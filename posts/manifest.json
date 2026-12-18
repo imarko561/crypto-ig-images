@@ -1,46 +1,44 @@
 [
   {
-    "dir": "posts/2026-12-18/170645-1",
+    "dir": "posts/2026-12-18/190653-1",
     "theme": "studio",
     "design": {
-      "format": "gallery",
-      "slides": 3,
+      "format": "carousel",
+      "slides": 4,
       "end": true,
-      "layout": "poster",
-      "palette": "violet",
-      "font": "bebas",
-      "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
+      "layout": "stat",
+      "palette": "orange",
+      "font": "grotesk",
+      "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
       "slide_layouts": [
-        "full",
-        "imgbot",
-        "side"
+        "band",
+        "plain",
+        "card",
+        "split"
       ],
       "mark": false,
-      "next_word": "Keep reading",
-      "follow_head": "Save this *post*"
+      "next_word": "Swipe",
+      "follow_head": "Follow for *more*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
       "slide_04.png",
-      "slide_05.png"
+      "slide_05.png",
+      "slide_06.png"
     ],
     "story": "story.png",
-    "caption": "Bitcoin devs just backed down on quantum. Waystone drops the controversial Tripwire after pushback, giving users more control over protecting funds. Was dropping it the right call or a risky delay?\n\nSources: Decrypt, CryptoPotato, Cointelegraph\n\n#crypto #bitcoin #quantum #btc #waystone #cryptonews",
-    "event": "Bitcoin developers publish revised quantum-era upgrade proposal 'Waystone', dropping the controversial 'Tripwire' feature after community pushback",
-    "title": "Bitcoin devs just *backed down* on quantum",
+    "caption": "Bybit just cut off KuCoin Global. Bybit barred transfers after an EU sanctions ban, and KuCoin says users should withdraw before Jan. 7 while it fights the ruling. Would you move your funds now or wait? 👇\n\nSources: The Defiant, The Block\n\n#crypto #bybit #kucoin #sanctions #cryptonews #exchange",
+    "event": "Bybit bars transfers with KuCoin Global after EU sanctions ban; KuCoin to challenge the ban and urges users to withdraw before Jan. 7",
+    "title": "Two crypto giants just *cut each other off*",
     "source_titles": [
-      "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "Bitcoin Developers Revise Post-Quantum Upgrade After Community Pushback",
-      "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-      "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback"
+      "Bybit Bars Transfers With KuCoin Global After EU Sanctions",
+      "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds"
     ],
     "source_urls": [
-      "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-      "https://cryptopotato.com/bitcoin-developers-revise-post-quantum-upgrade-after-community-pushback/",
-      "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053"
+      "https://thedefiant.io/news/regulation/bybit-bars-transfers-with-kucoin-global-after-eu-sanctions",
+      "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938"
     ]
   }
 ]
