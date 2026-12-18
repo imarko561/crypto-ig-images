@@ -1,44 +1,45 @@
 [
   {
-    "dir": "posts/2026-12-17/190652-1",
+    "dir": "posts/2026-12-18/170151-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 4,
-      "end": true,
-      "layout": "frame",
-      "palette": "news",
-      "font": "archivo",
-      "art_style": "photorealistic editorial news photograph, shallow depth of field, natural dramatic light",
+      "slides": 2,
+      "end": false,
+      "layout": "overlay",
+      "palette": "blue",
+      "font": "anton",
+      "art_style": "retro 1980s synthwave poster art, sunset grid, chrome reflections",
       "slide_layouts": [
-        "center",
-        "band",
-        "split",
-        "card"
+        "quote",
+        "bignum"
       ],
       "mark": false,
-      "next_word": "Next",
+      "next_word": "Keep reading",
       "follow_head": "Stay *ahead*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png",
-      "slide_06.png"
+      "slide_03.png"
     ],
     "story": "story.png",
-    "caption": "The SEC just gave DeFi lending a quiet thumbs-up. Staff say lending non-security crypto into permissionless pools isn't a securities deal. It's a memo, not a rule. Is that enough for you to trust it?\n\nSources: Bitcoin Magazine, The Block\n\n#crypto #bitcoin #DeFi #SEC #cryptoregulation #cryptonews",
-    "event": "SEC Corporation Finance staff says lending non-security crypto like bitcoin into permissionless onchain pools is not a securities transaction",
-    "title": "The SEC just *blessed* DeFi lending",
+    "caption": "Cash App's compliance gamble just cost nearly $1B. Prosecutors say criminals used bitcoin flows on the app for years. Fair price, or just the cost of doing business? Tell us below.\n\nSources: Bitcoin Magazine, CryptoNews, The Block\n\n#crypto #bitcoin #cashapp #block #regulation #cryptonews",
+    "event": "Block (Cash App) agrees to $964 million DOJ deferred prosecution deal over Bank Secrecy Act anti-money laundering failures",
+    "title": "Jack Dorsey's Block just wrote a *$964M* check",
     "source_titles": [
-      "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
-      "SEC clarifies certain lending pools fall outside securities registration requirements"
+      "Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal",
+      "Block agrees to $964 million DOJ deal over Cash App money laundering failures",
+      "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
+      "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures"
     ],
     "source_urls": [
-      "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
-      "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866"
+      "https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy",
+      "https://cryptonews.com/news/block-cash-app-doj-964-million-settlement/",
+      "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+      "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures"
     ]
   }
 ]

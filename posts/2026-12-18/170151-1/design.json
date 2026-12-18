@@ -1,0 +1,16 @@
+{
+  "format": "carousel",
+  "slides": 2,
+  "end": false,
+  "layout": "overlay",
+  "palette": "blue",
+  "font": "anton",
+  "art_style": "retro 1980s synthwave poster art, sunset grid, chrome reflections",
+  "slide_layouts": [
+    "quote",
+    "bignum"
+  ],
+  "mark": false,
+  "next_word": "Keep reading",
+  "follow_head": "Stay *ahead*"
+}
