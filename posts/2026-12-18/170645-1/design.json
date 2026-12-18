@@ -1,0 +1,17 @@
+{
+  "format": "gallery",
+  "slides": 3,
+  "end": true,
+  "layout": "poster",
+  "palette": "violet",
+  "font": "bebas",
+  "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
+  "slide_layouts": [
+    "full",
+    "imgbot",
+    "side"
+  ],
+  "mark": false,
+  "next_word": "Keep reading",
+  "follow_head": "Save this *post*"
+}
