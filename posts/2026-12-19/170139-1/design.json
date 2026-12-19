@@ -1,0 +1,16 @@
+{
+  "format": "carousel",
+  "slides": 2,
+  "end": true,
+  "layout": "frame",
+  "palette": "mint",
+  "font": "archivo",
+  "art_style": "classical oil painting, renaissance style, dramatic chiaroscuro",
+  "slide_layouts": [
+    "bignum",
+    "card"
+  ],
+  "mark": false,
+  "next_word": "More",
+  "follow_head": "Save this *post*"
+}
