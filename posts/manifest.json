@@ -1,42 +1,32 @@
 [
   {
-    "dir": "posts/2026-12-19/170638-1",
+    "dir": "posts/2026-12-19/190636-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 3,
-      "end": true,
-      "layout": "overlay",
-      "palette": "gold",
-      "font": "playfair",
-      "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
-      "slide_layouts": [
-        "card",
-        "quote",
-        "plain"
-      ],
+      "format": "single",
+      "slides": 0,
+      "end": false,
+      "layout": "poster",
+      "palette": "blue",
+      "font": "bebas",
+      "art_style": "isometric 3D miniature diorama, tilt-shift, tiny detailed world",
+      "slide_layouts": [],
       "mark": false,
       "next_word": "Swipe",
       "follow_head": "Follow for *more*"
     },
     "images": [
-      "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
+      "slide_01.png"
     ],
     "story": "story.png",
-    "caption": "Coinbase just cut ties with its ID verification vendor after a data breach. It says funds are safe, but the number of affected users isn't disclosed. Would you still hand an exchange your ID? Tell us below.\n\nSources: Decrypt, BeInCrypto\n\n#crypto #coinbase #databreach #cybersecurity #bitcoin #cryptonews",
-    "event": "Coinbase cuts ties with identity verification vendor AU10TIX after a breach exposed some customer data",
-    "title": "Coinbase *dumps* a vendor after another *breach*",
+    "caption": "Gala hit the pause button. The hacker hit play. 😳 About $4.5M was drained from its Ethereum bridge, and a researcher links it to the recent Fusionist attack. Should bridges ever be this easy to flip back on?\n\n▪️ An attacker drained about $4.5 million from Gala Games' Ethereum bridge.\n▪️ Gala paused the bridge to stop it, but the attacker switched it back on and drained it.\n▪️ A researcher links the exploit to the recent Fusionist attack.\n\nSource: The Block\n\n#crypto #hack #gala #ethereum #defi #cryptonews",
+    "event": "Gala Games hacker drains $4.5 million from Ethereum bridge, reportedly linked to the recent Fusionist attack; attacker re-enabled the bridge after Gala paused it",
+    "title": "Gala paused its bridge. The hacker *turned it back on*",
     "source_titles": [
-      "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-      "Coinbase Hit By Another Data Breach"
+      "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack"
     ],
     "source_urls": [
-      "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-      "https://beincrypto.com/coinbase-data-breach-customer-id-records/"
+      "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
     ]
   }
 ]
