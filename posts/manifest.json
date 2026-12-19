@@ -1,38 +1,42 @@
 [
   {
-    "dir": "posts/2026-12-19/170139-1",
+    "dir": "posts/2026-12-19/170638-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 2,
+      "slides": 3,
       "end": true,
-      "layout": "frame",
-      "palette": "mint",
-      "font": "archivo",
-      "art_style": "classical oil painting, renaissance style, dramatic chiaroscuro",
+      "layout": "overlay",
+      "palette": "gold",
+      "font": "playfair",
+      "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
       "slide_layouts": [
-        "bignum",
-        "card"
+        "card",
+        "quote",
+        "plain"
       ],
       "mark": false,
-      "next_word": "More",
-      "follow_head": "Save this *post*"
+      "next_word": "Swipe",
+      "follow_head": "Follow for *more*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
-      "slide_04.png"
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Tether just wiped out $474M of Iran-linked USDT. Minutes later, nearly the same amount landed in a Bitfinex-tagged wallet, and creditor payment is unconfirmed. Is this justice or just moving money around?\n\nSource: CryptoSlate\n\n#crypto #tether #usdt #stablecoins #sanctions #cryptonews",
-    "event": "Tether destroys $474 million in Iran-linked USDT after a US court authorizes liquidation",
-    "title": "Tether just *burned* *$474M* of Iran-linked cash",
+    "caption": "Coinbase just cut ties with its ID verification vendor after a data breach. It says funds are safe, but the number of affected users isn't disclosed. Would you still hand an exchange your ID? Tell us below.\n\nSources: Decrypt, BeInCrypto\n\n#crypto #coinbase #databreach #cybersecurity #bitcoin #cryptonews",
+    "event": "Coinbase cuts ties with identity verification vendor AU10TIX after a breach exposed some customer data",
+    "title": "Coinbase *dumps* a vendor after another *breach*",
     "source_titles": [
-      "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation"
+      "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+      "Coinbase Hit By Another Data Breach"
     ],
     "source_urls": [
-      "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/"
+      "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+      "https://beincrypto.com/coinbase-data-breach-customer-id-records/"
     ]
   }
 ]

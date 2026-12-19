@@ -1,0 +1,17 @@
+{
+  "format": "carousel",
+  "slides": 3,
+  "end": true,
+  "layout": "overlay",
+  "palette": "gold",
+  "font": "playfair",
+  "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
+  "slide_layouts": [
+    "card",
+    "quote",
+    "plain"
+  ],
+  "mark": false,
+  "next_word": "Swipe",
+  "follow_head": "Follow for *more*"
+}
