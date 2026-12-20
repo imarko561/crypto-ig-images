@@ -1,37 +1,40 @@
 [
   {
-    "dir": "posts/2026-12-20/170649-1",
+    "dir": "posts/2026-12-20/190650-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 2,
-      "end": false,
-      "layout": "frame",
-      "palette": "news",
-      "font": "archivo",
-      "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
+      "slides": 3,
+      "end": true,
+      "layout": "overlay",
+      "palette": "mint",
+      "font": "bebas",
+      "art_style": "surreal conceptual art, impossible scale, clean simple composition",
       "slide_layouts": [
-        "quote",
-        "center"
+        "bignum",
+        "band",
+        "quote"
       ],
       "mark": false,
-      "next_word": "More",
+      "next_word": "Keep reading",
       "follow_head": "Stay *ahead*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png"
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Crypto's new rule-makers just got their jobs. The Senate confirmed Trump's SEC and CFTC picks on Sunday, just as oversight of crypto and prediction markets looms. Friendly regulators or tighter leash?\n\nSource: The Block\n\n#crypto #bitcoin #SEC #CFTC #cryptoregulation #predictionmarkets",
-    "event": "US Senate confirms President Trump's commissioner picks at the SEC and CFTC",
-    "title": "Crypto's *new referees* just got confirmed",
+    "caption": "Nearly $4B in paper losses for the Trump family's crypto in 2026. WLFI is at a record low. CNBC says early token buys are down about $1.8B. Is this a bad year or a bad bet?\n\nSource: CryptoPotato\n\n#crypto #bitcoin #WLFI #Trump #cryptonews #altcoins",
+    "event": "Trump family's crypto holdings shed nearly $4 billion in 2026 as WLFI hits a record low",
+    "title": "The Trump family just *lost* nearly *$4 billion* in crypto",
     "source_titles": [
-      "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms"
+      "Trump Family’s Crypto Holdings Shed Nearly $4B in 2026 as WLFI Hits Record Low"
     ],
     "source_urls": [
-      "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
+      "https://cryptopotato.com/trump-familys-crypto-holdings-shed-nearly-4b-in-2026-as-wlfi-hits-record-low/"
     ]
   }
 ]
