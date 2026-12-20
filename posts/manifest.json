@@ -1,44 +1,37 @@
 [
   {
-    "dir": "posts/2026-12-20/170155-1",
+    "dir": "posts/2026-12-20/170649-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 4,
-      "end": true,
-      "layout": "stat",
-      "palette": "orange",
-      "font": "anton",
-      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
+      "slides": 2,
+      "end": false,
+      "layout": "frame",
+      "palette": "news",
+      "font": "archivo",
+      "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
       "slide_layouts": [
-        "center",
-        "band",
-        "stat",
-        "bignum"
+        "quote",
+        "center"
       ],
       "mark": false,
       "next_word": "More",
-      "follow_head": "Don't miss the *next one*"
+      "follow_head": "Stay *ahead*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png",
-      "slide_06.png"
+      "slide_03.png"
     ],
     "story": "story.png",
-    "caption": "Money is quietly running for the exits. $118M has left Tornado Cash since a BN254 warning, with about $369M still stuck in pools that can't be patched. Would you stay or withdraw?\n\nSources: The Defiant, Bitcoinist\n\n#crypto #ethereum #tornadocash #privacy #defi #cryptonews",
-    "event": "Tornado Cash sees $118 million net outflows after Ethereum Foundation researcher's BN254 warning, with about $369 million still in unpatchable Ethereum pools",
-    "title": "*$118 million* just fled Tornado Cash",
+    "caption": "Crypto's new rule-makers just got their jobs. The Senate confirmed Trump's SEC and CFTC picks on Sunday, just as oversight of crypto and prediction markets looms. Friendly regulators or tighter leash?\n\nSource: The Block\n\n#crypto #bitcoin #SEC #CFTC #cryptoregulation #predictionmarkets",
+    "event": "US Senate confirms President Trump's commissioner picks at the SEC and CFTC",
+    "title": "Crypto's *new referees* just got confirmed",
     "source_titles": [
-      "Tornado Cash Net Outflows Hit $118 Million After Warning",
-      "Tornado Cash’s $118 Million Exodus Leaves $368 Million Exposed"
+      "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms"
     ],
     "source_urls": [
-      "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
-      "https://bitcoinist.com/tornado-cash-bn254-118-million-outflows/"
+      "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
     ]
   }
 ]

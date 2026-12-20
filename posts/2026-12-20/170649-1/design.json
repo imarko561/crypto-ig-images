@@ -1,0 +1,16 @@
+{
+  "format": "carousel",
+  "slides": 2,
+  "end": false,
+  "layout": "frame",
+  "palette": "news",
+  "font": "archivo",
+  "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
+  "slide_layouts": [
+    "quote",
+    "center"
+  ],
+  "mark": false,
+  "next_word": "More",
+  "follow_head": "Stay *ahead*"
+}
