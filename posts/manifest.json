@@ -1,32 +1,44 @@
 [
   {
-    "dir": "posts/2026-12-19/190636-1",
+    "dir": "posts/2026-12-20/170155-1",
     "theme": "studio",
     "design": {
-      "format": "single",
-      "slides": 0,
-      "end": false,
-      "layout": "poster",
-      "palette": "blue",
-      "font": "bebas",
-      "art_style": "isometric 3D miniature diorama, tilt-shift, tiny detailed world",
-      "slide_layouts": [],
+      "format": "carousel",
+      "slides": 4,
+      "end": true,
+      "layout": "stat",
+      "palette": "orange",
+      "font": "anton",
+      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
+      "slide_layouts": [
+        "center",
+        "band",
+        "stat",
+        "bignum"
+      ],
       "mark": false,
-      "next_word": "Swipe",
-      "follow_head": "Follow for *more*"
+      "next_word": "More",
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
-      "slide_01.png"
+      "slide_01.png",
+      "slide_02.png",
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png",
+      "slide_06.png"
     ],
     "story": "story.png",
-    "caption": "Gala hit the pause button. The hacker hit play. 😳 About $4.5M was drained from its Ethereum bridge, and a researcher links it to the recent Fusionist attack. Should bridges ever be this easy to flip back on?\n\n▪️ An attacker drained about $4.5 million from Gala Games' Ethereum bridge.\n▪️ Gala paused the bridge to stop it, but the attacker switched it back on and drained it.\n▪️ A researcher links the exploit to the recent Fusionist attack.\n\nSource: The Block\n\n#crypto #hack #gala #ethereum #defi #cryptonews",
-    "event": "Gala Games hacker drains $4.5 million from Ethereum bridge, reportedly linked to the recent Fusionist attack; attacker re-enabled the bridge after Gala paused it",
-    "title": "Gala paused its bridge. The hacker *turned it back on*",
+    "caption": "Money is quietly running for the exits. $118M has left Tornado Cash since a BN254 warning, with about $369M still stuck in pools that can't be patched. Would you stay or withdraw?\n\nSources: The Defiant, Bitcoinist\n\n#crypto #ethereum #tornadocash #privacy #defi #cryptonews",
+    "event": "Tornado Cash sees $118 million net outflows after Ethereum Foundation researcher's BN254 warning, with about $369 million still in unpatchable Ethereum pools",
+    "title": "*$118 million* just fled Tornado Cash",
     "source_titles": [
-      "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack"
+      "Tornado Cash Net Outflows Hit $118 Million After Warning",
+      "Tornado Cash’s $118 Million Exodus Leaves $368 Million Exposed"
     ],
     "source_urls": [
-      "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+      "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
+      "https://bitcoinist.com/tornado-cash-bn254-118-million-outflows/"
     ]
   }
 ]
