@@ -1,40 +1,48 @@
 [
   {
-    "dir": "posts/2026-12-20/190650-1",
+    "dir": "posts/2026-12-21/170139-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 3,
+      "slides": 4,
       "end": true,
-      "layout": "overlay",
-      "palette": "mint",
-      "font": "bebas",
-      "art_style": "surreal conceptual art, impossible scale, clean simple composition",
+      "layout": "split",
+      "palette": "blue",
+      "font": "grotesk",
+      "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
       "slide_layouts": [
-        "bignum",
-        "band",
+        "split",
+        "stat",
+        "card",
         "quote"
       ],
       "mark": false,
       "next_word": "Keep reading",
-      "follow_head": "Stay *ahead*"
+      "follow_head": "Save this *post*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
       "slide_04.png",
-      "slide_05.png"
+      "slide_05.png",
+      "slide_06.png"
     ],
     "story": "story.png",
-    "caption": "Nearly $4B in paper losses for the Trump family's crypto in 2026. WLFI is at a record low. CNBC says early token buys are down about $1.8B. Is this a bad year or a bad bet?\n\nSource: CryptoPotato\n\n#crypto #bitcoin #WLFI #Trump #cryptonews #altcoins",
-    "event": "Trump family's crypto holdings shed nearly $4 billion in 2026 as WLFI hits a record low",
-    "title": "The Trump family just *lost* nearly *$4 billion* in crypto",
+    "caption": "Satoshi's coins haven't moved in years. Adam Back says that will change. A single transaction could shake the market. Would you panic or celebrate if 1M BTC woke up?\n\nSources: CryptoPotato, Decrypt, NewsBTC\n\n#crypto #bitcoin #satoshi #adamback #btc #cryptonews",
+    "event": "Blockstream co-founder Adam Back predicts Satoshi Nakamoto will eventually move his roughly 1 million BTC, sparking speculation",
+    "title": "Is *Satoshi* about to *wake up*?",
     "source_titles": [
-      "Trump Family’s Crypto Holdings Shed Nearly $4B in 2026 as WLFI Hits Record Low"
+      "Could Satoshi Finally Move His Bitcoin? Adam Back Shares His View",
+      "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+      "Adam Back Thinks Satoshi Nakamoto Will Finally Move His Bitcoin",
+      "Satoshi Nakamoto to Move His Bitcoin, Adam Back Predicts"
     ],
     "source_urls": [
-      "https://cryptopotato.com/trump-familys-crypto-holdings-shed-nearly-4b-in-2026-as-wlfi-hits-record-low/"
+      "https://cryptopotato.com/could-satoshi-finally-move-his-bitcoin-adam-back-shares-his-view/",
+      "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+      "https://www.newsbtc.com/bitcoin-news/adam-back-satoshi-nakamoto-bitcoin/",
+      "https://u.today/satoshi-nakamoto-to-move-his-bitcoin-adam-back-predicts"
     ]
   }
 ]

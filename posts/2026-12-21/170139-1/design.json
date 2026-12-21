@@ -1,0 +1,18 @@
+{
+  "format": "carousel",
+  "slides": 4,
+  "end": true,
+  "layout": "split",
+  "palette": "blue",
+  "font": "grotesk",
+  "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
+  "slide_layouts": [
+    "split",
+    "stat",
+    "card",
+    "quote"
+  ],
+  "mark": false,
+  "next_word": "Keep reading",
+  "follow_head": "Save this *post*"
+}
