@@ -1,48 +1,37 @@
 [
   {
-    "dir": "posts/2026-12-21/170701-1",
+    "dir": "posts/2026-12-21/190642-1",
     "theme": "studio",
     "design": {
-      "format": "gallery",
-      "slides": 2,
-      "end": true,
-      "layout": "stack",
-      "palette": "red",
-      "font": "oswald",
-      "art_style": "classical oil painting, renaissance style, dramatic chiaroscuro",
+      "format": "carousel",
+      "slides": 1,
+      "end": false,
+      "layout": "stat",
+      "palette": "gold",
+      "font": "bebas",
+      "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
       "slide_layouts": [
-        "imgtop",
-        "side"
+        "center"
       ],
       "mark": false,
-      "next_word": "Keep reading",
-      "follow_head": "Save this *post*"
+      "next_word": "Next",
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
       "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png"
+      "slide_02.png"
     ],
     "story": "story.png",
-    "caption": "One firm now owns 5% of all Ethereum. 👀 Bitmine holds 6.12M ETH after 17 months of weekly buying, but its latest buy was the smallest of 2026 and no new target was set. Is this the top or just a pause?\n\nSources: CryptoPotato, The Block, U.Today\n\n#crypto #ethereum #ETH #bitmine #tomlee #cryptonews",
-    "event": "Tom Lee's Bitmine reaches 5% of all Ethereum supply, holding about 6.12 million ETH after 17 months of weekly buying",
-    "title": "One company now owns *5%* of all *Ethereum*",
+    "caption": "Septillions of fake DOGE, real cash gone 🐕💸 A bridge exploit let an attacker mint unbacked tokens and sell a sliver for roughly $2-5M, per reports. Are bridges just too risky to use?\n\nSources: The Block, U.Today\n\n#crypto #dogecoin #hack #bridge #defi #cryptonews",
+    "event": "Attacker mints septillions of unbacked DOGE on the doge.gay bridge and cashes out about $5 million",
+    "title": "A hacker printed *septillions* of fake *DOGE*",
     "source_titles": [
-      "BitMine Reaches 5% of Ethereum Supply With Smallest Weekly Buy of 2026",
-      "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
-      "Tom Lee’s Bitmine Now Controls 5% of All Ethereum (ETH)",
-      "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-      "BitMine Holds 5% of All Ethereum After Record 17-Month Buying Spree",
-      "BitMine Says It Reached Its 5% Ether Supply Target"
+      "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+      "Fake DOGE Floods Market"
     ],
     "source_urls": [
-      "https://cryptopotato.com/bitmine-reaches-5-of-ethereum-supply-with-smallest-weekly-buy-of-2026/",
-      "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
-      "https://u.today/tom-lees-bitmine-now-controls-5-of-all-ethereum-eth",
-      "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-      "https://beincrypto.com/bitmine-immersion-5-percent-ethereum-supply/",
-      "https://thedefiant.io/converge/tradfi-and-fintech/bitmine-says-it-reached-its-5-ether-supply-target"
+      "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+      "https://u.today/fake-doge-floods-market"
     ]
   }
 ]
