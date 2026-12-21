@@ -1,0 +1,16 @@
+{
+  "format": "gallery",
+  "slides": 2,
+  "end": true,
+  "layout": "stack",
+  "palette": "red",
+  "font": "oswald",
+  "art_style": "classical oil painting, renaissance style, dramatic chiaroscuro",
+  "slide_layouts": [
+    "imgtop",
+    "side"
+  ],
+  "mark": false,
+  "next_word": "Keep reading",
+  "follow_head": "Save this *post*"
+}
