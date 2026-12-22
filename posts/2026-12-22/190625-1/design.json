@@ -1,0 +1,16 @@
+{
+  "format": "gallery",
+  "slides": 2,
+  "end": false,
+  "layout": "overlay",
+  "palette": "blue",
+  "font": "anton",
+  "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
+  "slide_layouts": [
+    "imgbot",
+    "full"
+  ],
+  "mark": false,
+  "next_word": "Swipe",
+  "follow_head": "Don't miss the *next one*"
+}

@@ -1,48 +1,41 @@
 [
   {
-    "dir": "posts/2026-12-22/170646-1",
+    "dir": "posts/2026-12-22/190625-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 4,
-      "end": true,
-      "layout": "split",
-      "palette": "violet",
-      "font": "playfair",
-      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
+      "format": "gallery",
+      "slides": 2,
+      "end": false,
+      "layout": "overlay",
+      "palette": "blue",
+      "font": "anton",
+      "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
       "slide_layouts": [
-        "quote",
-        "plain",
-        "split",
-        "center"
+        "imgbot",
+        "full"
       ],
       "mark": false,
       "next_word": "Swipe",
-      "follow_head": "Follow for *more*"
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png",
-      "slide_06.png"
+      "slide_03.png"
     ],
     "story": "story.png",
-    "caption": "48 websites, gone. 🚨\nThe DOJ says a crypto scheme aimed at Americans paid early investors with newer deposits.\nHas anyone ever pitched you “easy” crypto returns? What tipped you off? 👇\n\nSources: Bitcoin Magazine, Decrypt, U.Today\n\n#crypto #cryptonews #cryptoscam #ponzischeme #DOJ #bitcoin",
-    "event": "US Justice Department seizes 48 web domains tied to the alleged PO Wealth Sharing and Vantapeak crypto Ponzi scheme",
-    "title": "The DOJ just pulled *48 websites* offline",
+    "caption": "Some bets may soon be off the table ⛔\nCongress passed a ban on war and death contracts, but sports were left out. It still needs Trump's signature.\nWhere would YOU draw the line? 👇\n\nSources: CryptoNews, Cointelegraph, The Block\n\n#crypto #predictionmarkets #cryptonews #regulation #CFTC #sportsbetting",
+    "event": "US Congress passes the DEATH BETS Act banning prediction market contracts on war and death, sending it to President Trump",
+    "title": "Betting on *war or death*? Congress says *no*",
     "source_titles": [
-      "DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans",
-      "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-      "DOJ Shuts Down 48 Websites Linked to Crypto Ponzi Scheme",
-      "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme"
+      "House clears DEATH BETS Act; war and death ban leaves sports bets out",
+      "US Congress passes bill to ban prediction market bets on war, death",
+      "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk"
     ],
     "source_urls": [
-      "https://bitcoinmagazine.com/news/doj-seizes-48-web-domains-used-in-crypto",
-      "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-      "https://u.today/doj-shuts-down-48-websites-linked-to-crypto-ponzi-scheme",
-      "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459"
+      "https://cryptonews.com/news/death-bets-act-house-passes-sports-bets/",
+      "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425"
     ]
   }
 ]
