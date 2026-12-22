@@ -1,46 +1,48 @@
 [
   {
-    "dir": "posts/2026-12-22/170144-1",
+    "dir": "posts/2026-12-22/170646-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 3,
+      "slides": 4,
       "end": true,
-      "layout": "frame",
-      "palette": "news",
-      "font": "dmserif",
-      "art_style": "isometric 3D miniature diorama, tilt-shift, tiny detailed world",
+      "layout": "split",
+      "palette": "violet",
+      "font": "playfair",
+      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
       "slide_layouts": [
-        "stat",
+        "quote",
+        "plain",
         "split",
-        "bignum"
+        "center"
       ],
       "mark": false,
       "next_word": "Swipe",
-      "follow_head": "Save this *post*"
+      "follow_head": "Follow for *more*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
       "slide_04.png",
-      "slide_05.png"
+      "slide_05.png",
+      "slide_06.png"
     ],
     "story": "story.png",
-    "caption": "A bitcoin treasury firm wants out, and its stock flew 🚀\nBitmax plans to trade all 551.5 BTC for the USDT stablecoin by year-end.\nSmart escape or selling at the worst time? 👇\n\nSources: Bitcoin Magazine, Cointelegraph, U.Today\n\n#crypto #bitcoin #btc #cryptonews #southkorea #bitcointreasury",
-    "event": "South Korea's Bitmax, the country's largest listed bitcoin holder, plans to sell all 551.5 BTC for USDT and its shares hit the daily limit",
-    "title": "Dumping *all its bitcoin*? Stock *soars*",
+    "caption": "48 websites, gone. 🚨\nThe DOJ says a crypto scheme aimed at Americans paid early investors with newer deposits.\nHas anyone ever pitched you “easy” crypto returns? What tipped you off? 👇\n\nSources: Bitcoin Magazine, Decrypt, U.Today\n\n#crypto #cryptonews #cryptoscam #ponzischeme #DOJ #bitcoin",
+    "event": "US Justice Department seizes 48 web domains tied to the alleged PO Wealth Sharing and Vantapeak crypto Ponzi scheme",
+    "title": "The DOJ just pulled *48 websites* offline",
     "source_titles": [
-      "South Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit",
-      "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-      "South Korea's Largest Bitcoin Treasury Firm Soars 30% on Plans to Sell All BTC",
-      "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit"
+      "DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans",
+      "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+      "DOJ Shuts Down 48 Websites Linked to Crypto Ponzi Scheme",
+      "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme"
     ],
     "source_urls": [
-      "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all",
-      "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://u.today/south-koreas-largest-bitcoin-treasury-firm-soars-30-on-plans-to-sell-all-btc",
-      "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit"
+      "https://bitcoinmagazine.com/news/doj-seizes-48-web-domains-used-in-crypto",
+      "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+      "https://u.today/doj-shuts-down-48-websites-linked-to-crypto-ponzi-scheme",
+      "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459"
     ]
   }
 ]

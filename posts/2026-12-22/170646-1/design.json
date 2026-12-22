@@ -1,0 +1,18 @@
+{
+  "format": "carousel",
+  "slides": 4,
+  "end": true,
+  "layout": "split",
+  "palette": "violet",
+  "font": "playfair",
+  "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
+  "slide_layouts": [
+    "quote",
+    "plain",
+    "split",
+    "center"
+  ],
+  "mark": false,
+  "next_word": "Swipe",
+  "follow_head": "Follow for *more*"
+}
