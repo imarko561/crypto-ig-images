@@ -1,37 +1,46 @@
 [
   {
-    "dir": "posts/2026-12-21/190642-1",
+    "dir": "posts/2026-12-22/170144-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 1,
-      "end": false,
-      "layout": "stat",
-      "palette": "gold",
-      "font": "bebas",
-      "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
+      "slides": 3,
+      "end": true,
+      "layout": "frame",
+      "palette": "news",
+      "font": "dmserif",
+      "art_style": "isometric 3D miniature diorama, tilt-shift, tiny detailed world",
       "slide_layouts": [
-        "center"
+        "stat",
+        "split",
+        "bignum"
       ],
       "mark": false,
-      "next_word": "Next",
-      "follow_head": "Don't miss the *next one*"
+      "next_word": "Swipe",
+      "follow_head": "Save this *post*"
     },
     "images": [
       "slide_01.png",
-      "slide_02.png"
+      "slide_02.png",
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Septillions of fake DOGE, real cash gone 🐕💸 A bridge exploit let an attacker mint unbacked tokens and sell a sliver for roughly $2-5M, per reports. Are bridges just too risky to use?\n\nSources: The Block, U.Today\n\n#crypto #dogecoin #hack #bridge #defi #cryptonews",
-    "event": "Attacker mints septillions of unbacked DOGE on the doge.gay bridge and cashes out about $5 million",
-    "title": "A hacker printed *septillions* of fake *DOGE*",
+    "caption": "A bitcoin treasury firm wants out, and its stock flew 🚀\nBitmax plans to trade all 551.5 BTC for the USDT stablecoin by year-end.\nSmart escape or selling at the worst time? 👇\n\nSources: Bitcoin Magazine, Cointelegraph, U.Today\n\n#crypto #bitcoin #btc #cryptonews #southkorea #bitcointreasury",
+    "event": "South Korea's Bitmax, the country's largest listed bitcoin holder, plans to sell all 551.5 BTC for USDT and its shares hit the daily limit",
+    "title": "Dumping *all its bitcoin*? Stock *soars*",
     "source_titles": [
-      "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
-      "Fake DOGE Floods Market"
+      "South Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit",
+      "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "South Korea's Largest Bitcoin Treasury Firm Soars 30% on Plans to Sell All BTC",
+      "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit"
     ],
     "source_urls": [
-      "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-      "https://u.today/fake-doge-floods-market"
+      "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all",
+      "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://u.today/south-koreas-largest-bitcoin-treasury-firm-soars-30-on-plans-to-sell-all-btc",
+      "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit"
     ]
   }
 ]

@@ -1,0 +1,17 @@
+{
+  "format": "carousel",
+  "slides": 3,
+  "end": true,
+  "layout": "frame",
+  "palette": "news",
+  "font": "dmserif",
+  "art_style": "isometric 3D miniature diorama, tilt-shift, tiny detailed world",
+  "slide_layouts": [
+    "stat",
+    "split",
+    "bignum"
+  ],
+  "mark": false,
+  "next_word": "Swipe",
+  "follow_head": "Save this *post*"
+}
