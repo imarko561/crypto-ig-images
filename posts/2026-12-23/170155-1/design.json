@@ -1,0 +1,17 @@
+{
+  "format": "carousel",
+  "slides": 3,
+  "end": true,
+  "layout": "poster",
+  "palette": "red",
+  "font": "archivo",
+  "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
+  "slide_layouts": [
+    "bignum",
+    "band",
+    "plain"
+  ],
+  "mark": false,
+  "next_word": "More",
+  "follow_head": "Follow for *more*"
+}

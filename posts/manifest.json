@@ -1,41 +1,42 @@
 [
   {
-    "dir": "posts/2026-12-22/190625-1",
+    "dir": "posts/2026-12-23/170155-1",
     "theme": "studio",
     "design": {
-      "format": "gallery",
-      "slides": 2,
-      "end": false,
-      "layout": "overlay",
-      "palette": "blue",
-      "font": "anton",
-      "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
+      "format": "carousel",
+      "slides": 3,
+      "end": true,
+      "layout": "poster",
+      "palette": "red",
+      "font": "archivo",
+      "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
       "slide_layouts": [
-        "imgbot",
-        "full"
+        "bignum",
+        "band",
+        "plain"
       ],
       "mark": false,
-      "next_word": "Swipe",
-      "follow_head": "Don't miss the *next one*"
+      "next_word": "More",
+      "follow_head": "Follow for *more*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png"
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Some bets may soon be off the table ⛔\nCongress passed a ban on war and death contracts, but sports were left out. It still needs Trump's signature.\nWhere would YOU draw the line? 👇\n\nSources: CryptoNews, Cointelegraph, The Block\n\n#crypto #predictionmarkets #cryptonews #regulation #CFTC #sportsbetting",
-    "event": "US Congress passes the DEATH BETS Act banning prediction market contracts on war and death, sending it to President Trump",
-    "title": "Betting on *war or death*? Congress says *no*",
+    "caption": "An Emirati-backed investor is walking away from 49% of Trump's crypto firm. 🤯\nThe stake isn't going to a buyer but to a trust run by a Democrat.\nSmart exit or damage control? 👇\n\nSources: Decrypt, NewsBTC\n\n#crypto #cryptonews #WorldLibertyFinancial #WLFI #Trump #UAE",
+    "event": "UAE-backed entity tied to Sheikh Tahnoon gives its 49% stake in Trump-backed World Liberty Financial to a charitable trust overseen by former Democratic Senator Tom Harkin",
+    "title": "Why *give away* 49% of Trump's crypto?",
     "source_titles": [
-      "House clears DEATH BETS Act; war and death ban leaves sports bets out",
-      "US Congress passes bill to ban prediction market bets on war, death",
-      "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk"
+      "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+      "Who Owns the 49% Stake in Trump Crypto Firm World Liberty Financial?"
     ],
     "source_urls": [
-      "https://cryptonews.com/news/death-bets-act-house-passes-sports-bets/",
-      "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425"
+      "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+      "https://www.newsbtc.com/news/world-liberty-financial-uae-stake/"
     ]
   }
 ]
