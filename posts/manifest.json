@@ -1,40 +1,39 @@
 [
   {
-    "dir": "posts/2026-12-23/170639-1",
+    "dir": "posts/2026-12-23/190658-1",
     "theme": "studio",
     "design": {
       "format": "gallery",
       "slides": 2,
-      "end": true,
-      "layout": "frame",
-      "palette": "gold",
-      "font": "dmserif",
-      "art_style": "classical oil painting, renaissance style, dramatic chiaroscuro",
+      "end": false,
+      "layout": "stack",
+      "palette": "news",
+      "font": "oswald",
+      "art_style": "glossy 3D render, soft studio lighting, smooth pastel gradient background, playful toy-like look",
       "slide_layouts": [
-        "side",
-        "imgtop"
+        "full",
+        "imgbot"
       ],
-      "mark": false,
+      "mark": true,
       "next_word": "More",
       "follow_head": "Stay *ahead*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png",
-      "slide_04.png"
+      "slide_03.png"
     ],
     "story": "story.png",
-    "caption": "An AI company paid Zcash a compliment. The market went wild 🚀\nThe praise came in notes on post-quantum cryptography, and bitcoin edged up too.\nWould you buy a coin because an AI firm praised it?\n\nSources: Decrypt, The Block\n\n#crypto #zcash #ZEC #bitcoin #privacycoin #cryptonews",
-    "event": "Zcash surges about 25% after Anthropic praises its cryptography in post-quantum research notes",
-    "title": "An AI firm's *praise* sent *Zcash* flying",
+    "caption": "Ukraine just made crypto official 🇺🇦\nThe price of going legal: an 18% tax on gains from July 2027, with a 5% option for some older coins.\nFair deal or too steep? 👇\n\nSources: Cointelegraph, Bitcoin Magazine\n\n#crypto #bitcoin #ukraine #cryptonews #cryptotax #cryptoregulation",
+    "event": "Ukraine's President Zelenskyy signs a law legalizing and regulating the crypto market and taxing profits from July 2027",
+    "title": "Ukraine makes crypto *legal*. The *catch?*",
     "source_titles": [
-      "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-      "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes"
+      "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027"
     ],
     "source_urls": [
-      "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-      "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
+      "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://bitcoinmagazine.com/news/zelenskyy-signs-ukraine-crypto-legalize"
     ]
   }
 ]

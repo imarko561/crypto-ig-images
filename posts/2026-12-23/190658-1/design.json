@@ -1,0 +1,16 @@
+{
+  "format": "gallery",
+  "slides": 2,
+  "end": false,
+  "layout": "stack",
+  "palette": "news",
+  "font": "oswald",
+  "art_style": "glossy 3D render, soft studio lighting, smooth pastel gradient background, playful toy-like look",
+  "slide_layouts": [
+    "full",
+    "imgbot"
+  ],
+  "mark": true,
+  "next_word": "More",
+  "follow_head": "Stay *ahead*"
+}
