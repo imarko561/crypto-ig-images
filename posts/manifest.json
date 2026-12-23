@@ -1,42 +1,40 @@
 [
   {
-    "dir": "posts/2026-12-23/170155-1",
+    "dir": "posts/2026-12-23/170639-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 3,
+      "format": "gallery",
+      "slides": 2,
       "end": true,
-      "layout": "poster",
-      "palette": "red",
-      "font": "archivo",
-      "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
+      "layout": "frame",
+      "palette": "gold",
+      "font": "dmserif",
+      "art_style": "classical oil painting, renaissance style, dramatic chiaroscuro",
       "slide_layouts": [
-        "bignum",
-        "band",
-        "plain"
+        "side",
+        "imgtop"
       ],
       "mark": false,
       "next_word": "More",
-      "follow_head": "Follow for *more*"
+      "follow_head": "Stay *ahead*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
+      "slide_04.png"
     ],
     "story": "story.png",
-    "caption": "An Emirati-backed investor is walking away from 49% of Trump's crypto firm. 🤯\nThe stake isn't going to a buyer but to a trust run by a Democrat.\nSmart exit or damage control? 👇\n\nSources: Decrypt, NewsBTC\n\n#crypto #cryptonews #WorldLibertyFinancial #WLFI #Trump #UAE",
-    "event": "UAE-backed entity tied to Sheikh Tahnoon gives its 49% stake in Trump-backed World Liberty Financial to a charitable trust overseen by former Democratic Senator Tom Harkin",
-    "title": "Why *give away* 49% of Trump's crypto?",
+    "caption": "An AI company paid Zcash a compliment. The market went wild 🚀\nThe praise came in notes on post-quantum cryptography, and bitcoin edged up too.\nWould you buy a coin because an AI firm praised it?\n\nSources: Decrypt, The Block\n\n#crypto #zcash #ZEC #bitcoin #privacycoin #cryptonews",
+    "event": "Zcash surges about 25% after Anthropic praises its cryptography in post-quantum research notes",
+    "title": "An AI firm's *praise* sent *Zcash* flying",
     "source_titles": [
-      "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-      "Who Owns the 49% Stake in Trump Crypto Firm World Liberty Financial?"
+      "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+      "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes"
     ],
     "source_urls": [
-      "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
-      "https://www.newsbtc.com/news/world-liberty-financial-uae-stake/"
+      "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+      "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
     ]
   }
 ]

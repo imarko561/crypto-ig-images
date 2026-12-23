@@ -1,0 +1,16 @@
+{
+  "format": "gallery",
+  "slides": 2,
+  "end": true,
+  "layout": "frame",
+  "palette": "gold",
+  "font": "dmserif",
+  "art_style": "classical oil painting, renaissance style, dramatic chiaroscuro",
+  "slide_layouts": [
+    "side",
+    "imgtop"
+  ],
+  "mark": false,
+  "next_word": "More",
+  "follow_head": "Stay *ahead*"
+}
