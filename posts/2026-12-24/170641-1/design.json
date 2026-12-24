@@ -1,0 +1,16 @@
+{
+  "format": "carousel",
+  "slides": 2,
+  "end": true,
+  "layout": "poster",
+  "palette": "orange",
+  "font": "dmserif",
+  "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
+  "slide_layouts": [
+    "split",
+    "center"
+  ],
+  "mark": false,
+  "next_word": "Next",
+  "follow_head": "Don't miss the *next one*"
+}

@@ -1,40 +1,40 @@
 [
   {
-    "dir": "posts/2026-12-24/170147-1",
+    "dir": "posts/2026-12-24/170641-1",
     "theme": "studio",
     "design": {
-      "format": "gallery",
-      "slides": 3,
+      "format": "carousel",
+      "slides": 2,
       "end": true,
-      "layout": "overlay",
-      "palette": "violet",
-      "font": "archivo",
-      "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
+      "layout": "poster",
+      "palette": "orange",
+      "font": "dmserif",
+      "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
       "slide_layouts": [
-        "imgtop",
-        "side",
-        "imgbot"
+        "split",
+        "center"
       ],
       "mark": false,
-      "next_word": "More",
-      "follow_head": "Follow for *more*"
+      "next_word": "Next",
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
+      "slide_04.png"
     ],
     "story": "story.png",
-    "caption": "Your bank app, now with Bitcoin 👀\nRussia's largest bank, Sberbank, has launched BTC and ETH trading.\nWould you buy crypto from your bank, or stick with an exchange? 👇\n\nSource: Cointelegraph\n\n#crypto #bitcoin #ethereum #sberbank #cryptonews #banking",
-    "event": "Russia's largest bank Sberbank launches Bitcoin and Ether trading in its banking app",
-    "title": "Russia's *biggest bank* now sells *Bitcoin*",
+    "caption": "XRP is racing the calendar ⏳\nDown about 48% this quarter, it needs roughly 15% in a week to avoid its worst Q4 ever.\nDoes it escape or set the record? 👇\n\nSources: U.Today, BeInCrypto\n\n#crypto #xrp #xrpcommunity #altcoins #cryptonews #cryptotrading",
+    "event": "XRP is down about 48% this quarter and on track for its worst Q4 on record, with one week left",
+    "title": "*XRP* has 7 days to dodge *history*",
     "source_titles": [
-      "Russia’s largest bank Sberbank rolls out crypto trading"
+      "XRP Eyes Biggest Q4 Loss Ever",
+      "XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever"
     ],
     "source_urls": [
-      "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "https://u.today/xrp-eyes-biggest-q4-loss-ever",
+      "https://beincrypto.com/xrp-price-worst-q4-etf-outflows/"
     ]
   }
 ]
