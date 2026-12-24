@@ -1,40 +1,37 @@
 [
   {
-    "dir": "posts/2026-12-24/170641-1",
+    "dir": "posts/2026-12-24/190644-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
+      "format": "gallery",
       "slides": 2,
-      "end": true,
-      "layout": "poster",
-      "palette": "orange",
-      "font": "dmserif",
-      "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
+      "end": false,
+      "layout": "stat",
+      "palette": "red",
+      "font": "bebas",
+      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
       "slide_layouts": [
-        "split",
-        "center"
+        "imgbot",
+        "full"
       ],
-      "mark": false,
-      "next_word": "Next",
+      "mark": true,
+      "next_word": "Keep reading",
       "follow_head": "Don't miss the *next one*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png",
-      "slide_04.png"
+      "slide_03.png"
     ],
     "story": "story.png",
-    "caption": "XRP is racing the calendar ⏳\nDown about 48% this quarter, it needs roughly 15% in a week to avoid its worst Q4 ever.\nDoes it escape or set the record? 👇\n\nSources: U.Today, BeInCrypto\n\n#crypto #xrp #xrpcommunity #altcoins #cryptonews #cryptotrading",
-    "event": "XRP is down about 48% this quarter and on track for its worst Q4 on record, with one week left",
-    "title": "*XRP* has 7 days to dodge *history*",
+    "caption": "Bears got coal for Christmas 🎄\nBitcoin's run toward $50K crushed short sellers, but weak ETF demand could spoil the party.\nDoes BTC break $50K this week, or fade? 👇\n\nSource: CryptoPotato\n\n#crypto #bitcoin #btc #cryptonews #cryptotrading #shortsqueeze",
+    "event": "Bitcoin rallies toward $50,000 on Christmas Eve, with $100 million in liquidations in an hour, mostly short positions",
+    "title": "Santa just *wrecked* the Bitcoin *bears*",
     "source_titles": [
-      "XRP Eyes Biggest Q4 Loss Ever",
-      "XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever"
+      "Christmas Eve Rally Sends Bitcoin Toward $50K as Liquidations Hit $100M in an Hour"
     ],
     "source_urls": [
-      "https://u.today/xrp-eyes-biggest-q4-loss-ever",
-      "https://beincrypto.com/xrp-price-worst-q4-etf-outflows/"
+      "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/"
     ]
   }
 ]
