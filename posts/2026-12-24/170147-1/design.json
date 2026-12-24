@@ -1,0 +1,17 @@
+{
+  "format": "gallery",
+  "slides": 3,
+  "end": true,
+  "layout": "overlay",
+  "palette": "violet",
+  "font": "archivo",
+  "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
+  "slide_layouts": [
+    "imgtop",
+    "side",
+    "imgbot"
+  ],
+  "mark": false,
+  "next_word": "More",
+  "follow_head": "Follow for *more*"
+}

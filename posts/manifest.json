@@ -1,39 +1,40 @@
 [
   {
-    "dir": "posts/2026-12-23/190658-1",
+    "dir": "posts/2026-12-24/170147-1",
     "theme": "studio",
     "design": {
       "format": "gallery",
-      "slides": 2,
-      "end": false,
-      "layout": "stack",
-      "palette": "news",
-      "font": "oswald",
-      "art_style": "glossy 3D render, soft studio lighting, smooth pastel gradient background, playful toy-like look",
+      "slides": 3,
+      "end": true,
+      "layout": "overlay",
+      "palette": "violet",
+      "font": "archivo",
+      "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
       "slide_layouts": [
-        "full",
+        "imgtop",
+        "side",
         "imgbot"
       ],
-      "mark": true,
+      "mark": false,
       "next_word": "More",
-      "follow_head": "Stay *ahead*"
+      "follow_head": "Follow for *more*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png"
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Ukraine just made crypto official 🇺🇦\nThe price of going legal: an 18% tax on gains from July 2027, with a 5% option for some older coins.\nFair deal or too steep? 👇\n\nSources: Cointelegraph, Bitcoin Magazine\n\n#crypto #bitcoin #ukraine #cryptonews #cryptotax #cryptoregulation",
-    "event": "Ukraine's President Zelenskyy signs a law legalizing and regulating the crypto market and taxing profits from July 2027",
-    "title": "Ukraine makes crypto *legal*. The *catch?*",
+    "caption": "Your bank app, now with Bitcoin 👀\nRussia's largest bank, Sberbank, has launched BTC and ETH trading.\nWould you buy crypto from your bank, or stick with an exchange? 👇\n\nSource: Cointelegraph\n\n#crypto #bitcoin #ethereum #sberbank #cryptonews #banking",
+    "event": "Russia's largest bank Sberbank launches Bitcoin and Ether trading in its banking app",
+    "title": "Russia's *biggest bank* now sells *Bitcoin*",
     "source_titles": [
-      "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027"
+      "Russia’s largest bank Sberbank rolls out crypto trading"
     ],
     "source_urls": [
-      "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://bitcoinmagazine.com/news/zelenskyy-signs-ukraine-crypto-legalize"
+      "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     ]
   }
 ]
