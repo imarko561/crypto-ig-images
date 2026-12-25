@@ -1,40 +1,38 @@
 [
   {
-    "dir": "posts/2026-12-25/170144-1",
+    "dir": "posts/2026-12-25/170640-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 3,
+      "slides": 2,
       "end": true,
-      "layout": "split",
-      "palette": "mint",
-      "font": "oswald",
-      "art_style": "surreal conceptual art, impossible scale, clean simple composition",
+      "layout": "stack",
+      "palette": "blue",
+      "font": "anton",
+      "art_style": "classical oil painting, renaissance style, dramatic chiaroscuro",
       "slide_layouts": [
-        "plain",
         "card",
-        "center"
+        "split"
       ],
       "mark": false,
-      "next_word": "Next",
+      "next_word": "Keep reading",
       "follow_head": "Stay *ahead*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
+      "slide_04.png"
     ],
     "story": "story.png",
-    "caption": "Santa didn't bring this one 🎅\nA bug let attackers take Coinbase's own cash. The full loss isn't confirmed yet.\nWould you still keep your crypto on an exchange?\n\nSource: BeInCrypto\n\n#crypto #coinbase #cryptonews #bitcoin #cryptosecurity #hack",
-    "event": "Coinbase confirms attackers exploited a deposit processing bug on Christmas Day to steal corporate funds",
-    "title": "*Coinbase* got robbed on *Christmas Day*",
+    "caption": "Even Ripple's friends shop around 👀\nSBI's yen stablecoin goes public on Ethereum, not the XRP Ledger.\nXRP holders: smart business or a snub? 👇\n\nSource: U.Today\n\n#crypto #xrp #ethereum #ripple #stablecoins #cryptonews",
+    "event": "Ripple partner SBI will open its JPYSC yen stablecoin to public transfers on Ethereum only, not the XRP Ledger, from January 6",
+    "title": "Ripple's partner just picked *Ethereum* over *XRP*",
     "source_titles": [
-      "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit"
+      "Ripple Partner SBI Taps Ethereum Over XRP Ledger for Jan. 6 Rollout of ¥32.5 Billion Stablecoin"
     ],
     "source_urls": [
-      "https://beincrypto.com/coinbase-christmas-hack-q3-profit/"
+      "https://u.today/ripple-partner-sbi-taps-ethereum-over-xrp-ledger-for-jan-6-rollout-of-y325-billion-stablecoin"
     ]
   }
 ]
