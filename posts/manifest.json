@@ -1,37 +1,40 @@
 [
   {
-    "dir": "posts/2026-12-24/190644-1",
+    "dir": "posts/2026-12-25/170144-1",
     "theme": "studio",
     "design": {
-      "format": "gallery",
-      "slides": 2,
-      "end": false,
-      "layout": "stat",
-      "palette": "red",
-      "font": "bebas",
-      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
+      "format": "carousel",
+      "slides": 3,
+      "end": true,
+      "layout": "split",
+      "palette": "mint",
+      "font": "oswald",
+      "art_style": "surreal conceptual art, impossible scale, clean simple composition",
       "slide_layouts": [
-        "imgbot",
-        "full"
+        "plain",
+        "card",
+        "center"
       ],
-      "mark": true,
-      "next_word": "Keep reading",
-      "follow_head": "Don't miss the *next one*"
+      "mark": false,
+      "next_word": "Next",
+      "follow_head": "Stay *ahead*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png"
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Bears got coal for Christmas 🎄\nBitcoin's run toward $50K crushed short sellers, but weak ETF demand could spoil the party.\nDoes BTC break $50K this week, or fade? 👇\n\nSource: CryptoPotato\n\n#crypto #bitcoin #btc #cryptonews #cryptotrading #shortsqueeze",
-    "event": "Bitcoin rallies toward $50,000 on Christmas Eve, with $100 million in liquidations in an hour, mostly short positions",
-    "title": "Santa just *wrecked* the Bitcoin *bears*",
+    "caption": "Santa didn't bring this one 🎅\nA bug let attackers take Coinbase's own cash. The full loss isn't confirmed yet.\nWould you still keep your crypto on an exchange?\n\nSource: BeInCrypto\n\n#crypto #coinbase #cryptonews #bitcoin #cryptosecurity #hack",
+    "event": "Coinbase confirms attackers exploited a deposit processing bug on Christmas Day to steal corporate funds",
+    "title": "*Coinbase* got robbed on *Christmas Day*",
     "source_titles": [
-      "Christmas Eve Rally Sends Bitcoin Toward $50K as Liquidations Hit $100M in an Hour"
+      "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit"
     ],
     "source_urls": [
-      "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/"
+      "https://beincrypto.com/coinbase-christmas-hack-q3-profit/"
     ]
   }
 ]
