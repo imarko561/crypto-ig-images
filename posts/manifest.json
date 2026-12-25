@@ -1,38 +1,34 @@
 [
   {
-    "dir": "posts/2026-12-25/170640-1",
+    "dir": "posts/2026-12-25/190636-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 2,
-      "end": true,
-      "layout": "stack",
-      "palette": "blue",
-      "font": "anton",
-      "art_style": "classical oil painting, renaissance style, dramatic chiaroscuro",
-      "slide_layouts": [
-        "card",
-        "split"
-      ],
+      "format": "single",
+      "slides": 0,
+      "end": false,
+      "layout": "overlay",
+      "palette": "violet",
+      "font": "grotesk",
+      "art_style": "isometric 3D miniature diorama, tilt-shift, tiny detailed world",
+      "slide_layouts": [],
       "mark": false,
       "next_word": "Keep reading",
-      "follow_head": "Stay *ahead*"
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
-      "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png"
+      "slide_01.png"
     ],
     "story": "story.png",
-    "caption": "Even Ripple's friends shop around 👀\nSBI's yen stablecoin goes public on Ethereum, not the XRP Ledger.\nXRP holders: smart business or a snub? 👇\n\nSource: U.Today\n\n#crypto #xrp #ethereum #ripple #stablecoins #cryptonews",
-    "event": "Ripple partner SBI will open its JPYSC yen stablecoin to public transfers on Ethereum only, not the XRP Ledger, from January 6",
-    "title": "Ripple's partner just picked *Ethereum* over *XRP*",
+    "caption": "Your stablecoin can be fully backed and still hit a freeze 🧊\nThe US OCC is rethinking that expense rule before January.\nSmart safety net or startup killer? 👇\n\n▪️ A fully backed stablecoin could still be blocked from issuing new tokens under this rule.\n▪️ The OCC says it may revise the 12-month expense cushion and will hear requests to lower it.\n▪️ Rules are set to start in January. Some business models could become unviable as written.\n\nSources: CryptoNews, NewsBTC\n\n#crypto #stablecoins #cryptonews #cryptoregulation #GENIUSAct #fintech",
+    "event": "US OCC considers revising its 12-month expense backstop rule for stablecoin issuers before GENIUS Act rules take effect",
+    "title": "Fully backed, yet *frozen*? Stablecoins' *catch*",
     "source_titles": [
-      "Ripple Partner SBI Taps Ethereum Over XRP Ledger for Jan. 6 Rollout of ¥32.5 Billion Stablecoin"
+      "OCC weighs changes to $1.3 billion stablecoin expense rule weeks before GENIUS Act starts",
+      "US Regulator Rethinks $1.3 Billion Stablecoin Buffer Ahead of GENIUS Act"
     ],
     "source_urls": [
-      "https://u.today/ripple-partner-sbi-taps-ethereum-over-xrp-ledger-for-jan-6-rollout-of-y325-billion-stablecoin"
+      "https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/",
+      "https://www.newsbtc.com/news/genius-act-stablecoin-buffer-review/"
     ]
   }
 ]
