@@ -1,38 +1,40 @@
 [
   {
-    "dir": "posts/2026-12-26/170709-1",
+    "dir": "posts/2026-12-26/190649-1",
     "theme": "studio",
     "design": {
       "format": "gallery",
-      "slides": 2,
+      "slides": 3,
       "end": true,
-      "layout": "poster",
-      "palette": "orange",
-      "font": "bebas",
-      "art_style": "photorealistic editorial news photograph, shallow depth of field, natural dramatic light",
+      "layout": "stack",
+      "palette": "red",
+      "font": "anton",
+      "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
       "slide_layouts": [
-        "side",
-        "imgtop"
+        "full",
+        "imgbot",
+        "side"
       ],
-      "mark": true,
-      "next_word": "Keep reading",
+      "mark": false,
+      "next_word": "Next",
       "follow_head": "Stay *ahead*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
-      "slide_04.png"
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "$289M in staked ETH reportedly went idle before the news came out 👀\nThe figure is an onchain estimate tied to a breach at a Lido operator.\nShould stakers have been told sooner?\n\nSource: Cointelegraph\n\n#crypto #ethereum #lido #staking #cryptonews #defi",
-    "event": "Lido node operator Launchnodes is exiting its Ethereum validators after a security breach",
-    "title": "*$289 million* in ETH went quiet. Why?",
+    "caption": "Wall Street's bitcoin love story just hit a wall 🧱\nUS spot ETFs are on track for their first year of net outflows.\nIs big money giving up, or is this the time to buy? 👇\n\nSource: CryptoNews\n\n#crypto #bitcoin #bitcoinetf #btc #investing #cryptonews",
+    "event": "US spot bitcoin ETFs are heading for their first year of net outflows after a $7.45 billion exit",
+    "title": "Bitcoin ETFs are about to *break* their *streak*",
     "source_titles": [
-      "Lido operator Launchnodes to exit Ethereum validators following security breach"
+      "US spot bitcoin ETFs head for first year of net outflows after $7.45 billion exit"
     ],
     "source_urls": [
-      "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/"
     ]
   }
 ]

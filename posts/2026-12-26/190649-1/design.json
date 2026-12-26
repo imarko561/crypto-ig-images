@@ -1,0 +1,17 @@
+{
+  "format": "gallery",
+  "slides": 3,
+  "end": true,
+  "layout": "stack",
+  "palette": "red",
+  "font": "anton",
+  "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
+  "slide_layouts": [
+    "full",
+    "imgbot",
+    "side"
+  ],
+  "mark": false,
+  "next_word": "Next",
+  "follow_head": "Stay *ahead*"
+}
