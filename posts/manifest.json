@@ -1,39 +1,38 @@
 [
   {
-    "dir": "posts/2026-12-26/170142-1",
+    "dir": "posts/2026-12-26/170709-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
+      "format": "gallery",
       "slides": 2,
-      "end": false,
-      "layout": "frame",
-      "palette": "paper",
-      "font": "dmserif",
-      "art_style": "retro 1980s synthwave poster art, sunset grid, chrome reflections",
+      "end": true,
+      "layout": "poster",
+      "palette": "orange",
+      "font": "bebas",
+      "art_style": "photorealistic editorial news photograph, shallow depth of field, natural dramatic light",
       "slide_layouts": [
-        "band",
-        "quote"
+        "side",
+        "imgtop"
       ],
-      "mark": false,
-      "next_word": "Next",
-      "follow_head": "Save this *post*"
+      "mark": true,
+      "next_word": "Keep reading",
+      "follow_head": "Stay *ahead*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png"
+      "slide_03.png",
+      "slide_04.png"
     ],
     "story": "story.png",
-    "caption": "$25 billion in XRP, up in smoke? 🔥\nA developer proposes burning Ripple's escrowed coins. It's only a proposal for now.\nWould you vote yes or no? 👇\n\nSources: CryptoNews, CryptoSlate\n\n#crypto #xrp #ripple #xrpledger #cryptonews #altcoins",
-    "event": "Pseudonymous developer proposes an XRP Ledger amendment to permanently burn 30.8 billion XRP in Ripple's escrows",
-    "title": "Someone wants to *burn $25 billion* of XRP",
+    "caption": "$289M in staked ETH reportedly went idle before the news came out 👀\nThe figure is an onchain estimate tied to a breach at a Lido operator.\nShould stakers have been told sooner?\n\nSource: Cointelegraph\n\n#crypto #ethereum #lido #staking #cryptonews #defi",
+    "event": "Lido node operator Launchnodes is exiting its Ethereum validators after a security breach",
+    "title": "*$289 million* in ETH went quiet. Why?",
     "source_titles": [
-      "XRP Ledger proposal would burn $25 billion of Ripple’s own escrowed XRP",
-      "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings"
+      "Lido operator Launchnodes to exit Ethereum validators following security breach"
     ],
     "source_urls": [
-      "https://cryptonews.com/news/xrp-ledger-escrowburn-proposal/",
-      "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/"
+      "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     ]
   }
 ]

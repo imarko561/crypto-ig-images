@@ -1,0 +1,16 @@
+{
+  "format": "gallery",
+  "slides": 2,
+  "end": true,
+  "layout": "poster",
+  "palette": "orange",
+  "font": "bebas",
+  "art_style": "photorealistic editorial news photograph, shallow depth of field, natural dramatic light",
+  "slide_layouts": [
+    "side",
+    "imgtop"
+  ],
+  "mark": true,
+  "next_word": "Keep reading",
+  "follow_head": "Stay *ahead*"
+}
