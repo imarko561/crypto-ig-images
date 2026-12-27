@@ -1,0 +1,16 @@
+{
+  "format": "gallery",
+  "slides": 2,
+  "end": false,
+  "layout": "overlay",
+  "palette": "blue",
+  "font": "bebas",
+  "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
+  "slide_layouts": [
+    "imgtop",
+    "side"
+  ],
+  "mark": false,
+  "next_word": "More",
+  "follow_head": "Don't miss the *next one*"
+}

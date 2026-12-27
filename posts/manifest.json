@@ -1,34 +1,37 @@
 [
   {
-    "dir": "posts/2026-12-27/170142-1",
+    "dir": "posts/2026-12-27/170710-1",
     "theme": "studio",
     "design": {
-      "format": "single",
-      "slides": 0,
+      "format": "gallery",
+      "slides": 2,
       "end": false,
-      "layout": "stat",
-      "palette": "gold",
-      "font": "grotesk",
-      "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
-      "slide_layouts": [],
+      "layout": "overlay",
+      "palette": "blue",
+      "font": "bebas",
+      "art_style": "comic book panel, ink lines, halftone dots, dynamic camera angle",
+      "slide_layouts": [
+        "imgtop",
+        "side"
+      ],
       "mark": false,
-      "next_word": "Keep reading",
-      "follow_head": "Stay *ahead*"
+      "next_word": "More",
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
-      "slide_01.png"
+      "slide_01.png",
+      "slide_02.png",
+      "slide_03.png"
     ],
     "story": "story.png",
-    "caption": "Follow the money 👀 A new ProPublica investigation maps crypto payouts to wallets it ties to the Trump family, based on inference. Smart timing, coincidence or a real problem? 👇\n\n▪️ ProPublica traced $366M from Trump's crypto venture to wallets it links to the family.\n▪️ The wallet links are inferred from payout patterns and public disclosures.\n▪️ One ether transfer came under 2 hours before Eric Trump promoted the asset.\n\nSources: CryptoPotato, The Defiant\n\n#crypto #cryptonews #Trump #WorldLibertyFinancial #ethereum #blockchain",
-    "event": "ProPublica investigation traces $366 million in crypto transfers to wallets it infers are linked to the Trump family",
-    "title": "*$366 million* traced to Trump-linked wallets?",
+    "caption": "Someone just made a $300M call: Ethereum over Bitcoin 🐋\nMost of the new ETH is already headed into staking.\nWould you make the same swap? BTC or ETH for 2027? 👇\n\nSource: U.Today\n\n#crypto #bitcoin #ethereum #cryptowhale #ethstaking #cryptonews",
+    "event": "Unidentified bitcoin whale swaps nearly $300 million in BTC for ether and stakes about 83% of it",
+    "title": "A whale just *dumped Bitcoin* for *Ethereum*",
     "source_titles": [
-      "How Trump’s Crypto Venture Sent $366 Million to Family-Linked Wallets: Report",
-      "ProPublica Traces $366M to Trump-Linked Crypto Wallets"
+      "Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH)"
     ],
     "source_urls": [
-      "https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/",
-      "https://thedefiant.io/news/regulation/propublica-traces-366m-to-trump-linked-crypto-wallets"
+      "https://u.today/almost-300-million-in-btc-in-24-hours-mysterious-bitcoin-whale-goes-all-in-on-ethereum-eth"
     ]
   }
 ]
