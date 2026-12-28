@@ -1,42 +1,40 @@
 [
   {
-    "dir": "posts/2026-12-28/170154-1",
+    "dir": "posts/2026-12-28/170646-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 2,
+      "format": "gallery",
+      "slides": 3,
       "end": true,
-      "layout": "poster",
-      "palette": "violet",
-      "font": "anton",
-      "art_style": "retro 1980s synthwave poster art, sunset grid, chrome reflections",
+      "layout": "split",
+      "palette": "red",
+      "font": "oswald",
+      "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
       "slide_layouts": [
-        "center",
-        "bignum"
+        "imgbot",
+        "full",
+        "imgtop"
       ],
       "mark": true,
-      "next_word": "Swipe",
-      "follow_head": "Save this *post*"
+      "next_word": "Keep reading",
+      "follow_head": "Follow for *more*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
-      "slide_04.png"
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "A dead exchange just woke up 👀\nMt. Gox moved almost all its labeled bitcoin as BTC slid to around $48K amid US-Cuba tensions too.\nDump incoming or just housekeeping? 👇\n\nSources: Decrypt, Bitcoinist, The Block\n\n#crypto #bitcoin #mtgox #btc #cryptonews #whalealert",
-    "event": "Mt. Gox-linked wallets move about 34,358 BTC ($1.66 billion) to new addresses, nearly emptying the defunct exchange's labeled stash",
-    "title": "Mt. Gox just moved *$1.66 billion*. Why?",
+    "caption": "Bitcoin's Christmas party just got crashed 🎄💥 U.S. strikes on Cuba and new China chip curbs sent it under $48K. Are you buying this dip or waiting?\n\nSource: Bitcoin Magazine\n\n#crypto #bitcoin #btc #cryptonews #cuba #markets",
+    "event": "Bitcoin slides below $48,000 after US military strikes on Cuba and tighter US chip export limits on China",
+    "title": "*Cuba strikes* just wrecked Bitcoin's *Christmas rally*",
     "source_titles": [
-      "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-      "Mt. Gox Breaks Months of Silence With $1.66 Billion Bitcoin Transfer",
-      "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause"
+      "Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000"
     ],
     "source_urls": [
-      "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
-      "https://bitcoinist.com/mt-gox-bitcoin-transfer-34358-btc/",
-      "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
+      "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike"
     ]
   }
 ]

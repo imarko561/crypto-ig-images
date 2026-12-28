@@ -1,0 +1,17 @@
+{
+  "format": "gallery",
+  "slides": 3,
+  "end": true,
+  "layout": "split",
+  "palette": "red",
+  "font": "oswald",
+  "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
+  "slide_layouts": [
+    "imgbot",
+    "full",
+    "imgtop"
+  ],
+  "mark": true,
+  "next_word": "Keep reading",
+  "follow_head": "Follow for *more*"
+}
