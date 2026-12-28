@@ -1,44 +1,42 @@
 [
   {
-    "dir": "posts/2026-12-27/190707-1",
+    "dir": "posts/2026-12-28/170154-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 4,
+      "slides": 2,
       "end": true,
-      "layout": "frame",
-      "palette": "paper",
-      "font": "archivo",
-      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
+      "layout": "poster",
+      "palette": "violet",
+      "font": "anton",
+      "art_style": "retro 1980s synthwave poster art, sunset grid, chrome reflections",
       "slide_layouts": [
-        "quote",
         "center",
-        "plain",
-        "stat"
+        "bignum"
       ],
-      "mark": false,
-      "next_word": "More",
-      "follow_head": "Follow for *more*"
+      "mark": true,
+      "next_word": "Swipe",
+      "follow_head": "Save this *post*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
-      "slide_04.png",
-      "slide_05.png",
-      "slide_06.png"
+      "slide_04.png"
     ],
     "story": "story.png",
-    "caption": "Bitcoin just got easier to mine 👀\nDifficulty fell 5.94%, the second cut in a row, and sits 14.6% under its October high.\nMiners in trouble, or a fresh chance for survivors? 👇\n\nSources: CryptoPotato, NewsBTC\n\n#crypto #bitcoin #btc #bitcoinmining #cryptonews #mining",
-    "event": "Bitcoin mining difficulty falls 5.94% in a second straight cut, now 14.6% below its October high",
-    "title": "Why did *mining bitcoin* just get *easier*?",
+    "caption": "A dead exchange just woke up 👀\nMt. Gox moved almost all its labeled bitcoin as BTC slid to around $48K amid US-Cuba tensions too.\nDump incoming or just housekeeping? 👇\n\nSources: Decrypt, Bitcoinist, The Block\n\n#crypto #bitcoin #mtgox #btc #cryptonews #whalealert",
+    "event": "Mt. Gox-linked wallets move about 34,358 BTC ($1.66 billion) to new addresses, nearly emptying the defunct exchange's labeled stash",
+    "title": "Mt. Gox just moved *$1.66 billion*. Why?",
     "source_titles": [
-      "Second Straight Cut: Bitcoin Difficulty Falls 5.94%, Down 14.6% From Its October High",
-      "Bitcoin Mining Difficulty Falls 5.94%. Who Can Afford to Switch Back On?"
+      "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+      "Mt. Gox Breaks Months of Silence With $1.66 Billion Bitcoin Transfer",
+      "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause"
     ],
     "source_urls": [
-      "https://cryptopotato.com/second-straight-cut-bitcoin-difficulty-falls-5-94-down-14-6-from-its-october-high/",
-      "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost/"
+      "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+      "https://bitcoinist.com/mt-gox-bitcoin-transfer-34358-btc/",
+      "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
     ]
   }
 ]

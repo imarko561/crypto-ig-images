@@ -1,0 +1,16 @@
+{
+  "format": "carousel",
+  "slides": 2,
+  "end": true,
+  "layout": "poster",
+  "palette": "violet",
+  "font": "anton",
+  "art_style": "retro 1980s synthwave poster art, sunset grid, chrome reflections",
+  "slide_layouts": [
+    "center",
+    "bignum"
+  ],
+  "mark": true,
+  "next_word": "Swipe",
+  "follow_head": "Save this *post*"
+}
