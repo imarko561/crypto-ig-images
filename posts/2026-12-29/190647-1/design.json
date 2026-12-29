@@ -1,0 +1,16 @@
+{
+  "format": "carousel",
+  "slides": 2,
+  "end": true,
+  "layout": "poster",
+  "palette": "mint",
+  "font": "anton",
+  "art_style": "surreal conceptual art, impossible scale, clean simple composition",
+  "slide_layouts": [
+    "bignum",
+    "band"
+  ],
+  "mark": true,
+  "next_word": "Keep reading",
+  "follow_head": "Follow for *more*"
+}

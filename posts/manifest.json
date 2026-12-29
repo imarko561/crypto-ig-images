@@ -1,36 +1,44 @@
 [
   {
-    "dir": "posts/2026-12-29/170644-1",
+    "dir": "posts/2026-12-29/190647-1",
     "theme": "studio",
     "design": {
-      "format": "single",
-      "slides": 0,
-      "end": false,
-      "layout": "overlay",
-      "palette": "orange",
-      "font": "bebas",
-      "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
-      "slide_layouts": [],
+      "format": "carousel",
+      "slides": 2,
+      "end": true,
+      "layout": "poster",
+      "palette": "mint",
+      "font": "anton",
+      "art_style": "surreal conceptual art, impossible scale, clean simple composition",
+      "slide_layouts": [
+        "bignum",
+        "band"
+      ],
       "mark": true,
-      "next_word": "Next",
-      "follow_head": "Don't miss the *next one*"
+      "next_word": "Keep reading",
+      "follow_head": "Follow for *more*"
     },
     "images": [
-      "slide_01.png"
+      "slide_01.png",
+      "slide_02.png",
+      "slide_03.png",
+      "slide_04.png"
     ],
     "story": "story.png",
-    "caption": "No bitcoin for Strategy this week 👀\nIt sold stock and mostly used the money to buy back its own preferred shares.\nSmart breather or warning sign? 👇\n\n▪️ Strategy bought none in the week to Dec. 27. Its stash stayed at 855,000 BTC.\n▪️ It raised $300M by selling its own common stock (MSTR).\n▪️ $242.6M bought back its STRC preferred shares, and $57.4M went to cash.\n\nSources: CryptoNews, The Block, Cointelegraph\n\n#crypto #bitcoin #btc #strategy #mstr #cryptonews",
-    "event": "Strategy bought no bitcoin in the week to December 27 and spent $242.6M buying back its STRC preferred shares",
-    "title": "Bitcoin's biggest fan just *didn't buy* any",
+    "caption": "Kazakhstan found a way to stack bitcoin: let miners dig it up 👀\n\nPower deals in, a slice of coins out. The reserve's size is still unclear.\n\nShould your country do this? 👇\n\nSources: The Defiant, NewsBTC, Cointelegraph\n\n#crypto #bitcoin #btc #bitcoinmining #kazakhstan #cryptonews",
+    "event": "Kazakhstan launches its first strategic bitcoin mining project, with part of the output going to its state crypto reserve",
+    "title": "A country getting *bitcoin* without *buying* it?",
     "source_titles": [
-      "Strategy buys no Bitcoin for a week, spends $242.6M on STRC buyback",
-      "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
-      "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares"
+      "Kazakhstan Says Mined Bitcoin Is Bound for State Reserve",
+      "Kazakhstan’s Crypto Reserve Gets Bitcoin. The Power Bill Comes First",
+      "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "Kazakhstan Starts Sending Mined Bitcoin to Its State Crypto Reserve"
     ],
     "source_urls": [
-      "https://cryptonews.com/news/strategy-no-bitcoin-purchases-strc-buyback/",
-      "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
-      "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "https://thedefiant.io/news/regulation/kazakhstan-says-mined-bitcoin-is-bound-for-state-reserve",
+      "https://www.newsbtc.com/bitcoin-news/kazakhstan-crypto-reserve-bitcoin-mining/",
+      "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://beincrypto.com/kazakhstan-starts-sending-mined-bitcoin-crypto-reserve/"
     ]
   }
 ]
