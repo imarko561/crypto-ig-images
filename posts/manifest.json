@@ -1,40 +1,46 @@
 [
   {
-    "dir": "posts/2026-12-28/170646-1",
+    "dir": "posts/2026-12-29/170146-1",
     "theme": "studio",
     "design": {
-      "format": "gallery",
-      "slides": 3,
+      "format": "carousel",
+      "slides": 4,
       "end": true,
-      "layout": "split",
-      "palette": "red",
-      "font": "oswald",
-      "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
+      "layout": "stack",
+      "palette": "gold",
+      "font": "archivo",
+      "art_style": "glossy 3D render, soft studio lighting, smooth pastel gradient background, playful toy-like look",
       "slide_layouts": [
-        "imgbot",
-        "full",
-        "imgtop"
+        "stat",
+        "plain",
+        "center",
+        "quote"
       ],
       "mark": true,
-      "next_word": "Keep reading",
-      "follow_head": "Follow for *more*"
+      "next_word": "More",
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
       "slide_04.png",
-      "slide_05.png"
+      "slide_05.png",
+      "slide_06.png"
     ],
     "story": "story.png",
-    "caption": "Bitcoin's Christmas party just got crashed 🎄💥 U.S. strikes on Cuba and new China chip curbs sent it under $48K. Are you buying this dip or waiting?\n\nSource: Bitcoin Magazine\n\n#crypto #bitcoin #btc #cryptonews #cuba #markets",
-    "event": "Bitcoin slides below $48,000 after US military strikes on Cuba and tighter US chip export limits on China",
-    "title": "*Cuba strikes* just wrecked Bitcoin's *Christmas rally*",
+    "caption": "Unregistered mining in Russia can now mean prison 🚨\n\nPutin signed the law, with up to 5 years in the worst cases.\n\nFair crackdown or too harsh? 👇\n\nSources: Bitcoin Magazine, BeInCrypto, The Block\n\n#crypto #bitcoin #cryptomining #russia #cryptonews #regulation",
+    "event": "Putin signs a law making unregistered crypto mining in Russia a criminal offense, with prison terms of up to five years",
+    "title": "Mine crypto, go to *prison?* In *Russia*",
     "source_titles": [
-      "Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000"
+      "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
+      "Russia's Crypto Mining Law Has a 5-Year Prison Term. Few Miners Will Ever See It",
+      "Putin signs law imposing up to five years in prison for illegal crypto mining"
     ],
     "source_urls": [
-      "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike"
+      "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
+      "https://beincrypto.com/russia-crypto-mining-law-5-year-prison/",
+      "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944"
     ]
   }
 ]

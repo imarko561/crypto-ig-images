@@ -1,0 +1,18 @@
+{
+  "format": "carousel",
+  "slides": 4,
+  "end": true,
+  "layout": "stack",
+  "palette": "gold",
+  "font": "archivo",
+  "art_style": "glossy 3D render, soft studio lighting, smooth pastel gradient background, playful toy-like look",
+  "slide_layouts": [
+    "stat",
+    "plain",
+    "center",
+    "quote"
+  ],
+  "mark": true,
+  "next_word": "More",
+  "follow_head": "Don't miss the *next one*"
+}
