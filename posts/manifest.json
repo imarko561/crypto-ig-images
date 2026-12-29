@@ -1,46 +1,36 @@
 [
   {
-    "dir": "posts/2026-12-29/170146-1",
+    "dir": "posts/2026-12-29/170644-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 4,
-      "end": true,
-      "layout": "stack",
-      "palette": "gold",
-      "font": "archivo",
-      "art_style": "glossy 3D render, soft studio lighting, smooth pastel gradient background, playful toy-like look",
-      "slide_layouts": [
-        "stat",
-        "plain",
-        "center",
-        "quote"
-      ],
+      "format": "single",
+      "slides": 0,
+      "end": false,
+      "layout": "overlay",
+      "palette": "orange",
+      "font": "bebas",
+      "art_style": "vintage paper collage, cut-out shapes, halftone print texture, muted retro colours",
+      "slide_layouts": [],
       "mark": true,
-      "next_word": "More",
+      "next_word": "Next",
       "follow_head": "Don't miss the *next one*"
     },
     "images": [
-      "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png",
-      "slide_06.png"
+      "slide_01.png"
     ],
     "story": "story.png",
-    "caption": "Unregistered mining in Russia can now mean prison 🚨\n\nPutin signed the law, with up to 5 years in the worst cases.\n\nFair crackdown or too harsh? 👇\n\nSources: Bitcoin Magazine, BeInCrypto, The Block\n\n#crypto #bitcoin #cryptomining #russia #cryptonews #regulation",
-    "event": "Putin signs a law making unregistered crypto mining in Russia a criminal offense, with prison terms of up to five years",
-    "title": "Mine crypto, go to *prison?* In *Russia*",
+    "caption": "No bitcoin for Strategy this week 👀\nIt sold stock and mostly used the money to buy back its own preferred shares.\nSmart breather or warning sign? 👇\n\n▪️ Strategy bought none in the week to Dec. 27. Its stash stayed at 855,000 BTC.\n▪️ It raised $300M by selling its own common stock (MSTR).\n▪️ $242.6M bought back its STRC preferred shares, and $57.4M went to cash.\n\nSources: CryptoNews, The Block, Cointelegraph\n\n#crypto #bitcoin #btc #strategy #mstr #cryptonews",
+    "event": "Strategy bought no bitcoin in the week to December 27 and spent $242.6M buying back its STRC preferred shares",
+    "title": "Bitcoin's biggest fan just *didn't buy* any",
     "source_titles": [
-      "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
-      "Russia's Crypto Mining Law Has a 5-Year Prison Term. Few Miners Will Ever See It",
-      "Putin signs law imposing up to five years in prison for illegal crypto mining"
+      "Strategy buys no Bitcoin for a week, spends $242.6M on STRC buyback",
+      "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+      "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares"
     ],
     "source_urls": [
-      "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
-      "https://beincrypto.com/russia-crypto-mining-law-5-year-prison/",
-      "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944"
+      "https://cryptonews.com/news/strategy-no-bitcoin-purchases-strc-buyback/",
+      "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+      "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     ]
   }
 ]
