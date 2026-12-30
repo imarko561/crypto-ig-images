@@ -1,23 +1,22 @@
 [
   {
-    "dir": "posts/2026-12-30/170148-1",
+    "dir": "posts/2026-12-30/170646-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 4,
+      "slides": 3,
       "end": true,
-      "layout": "stat",
-      "palette": "red",
-      "font": "oswald",
-      "art_style": "photorealistic editorial news photograph, shallow depth of field, natural dramatic light",
+      "layout": "frame",
+      "palette": "violet",
+      "font": "grotesk",
+      "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
       "slide_layouts": [
+        "center",
         "quote",
-        "card",
-        "plain",
-        "split"
+        "bignum"
       ],
       "mark": false,
-      "next_word": "Swipe",
+      "next_word": "Next",
       "follow_head": "Follow for *more*"
     },
     "images": [
@@ -25,22 +24,23 @@
       "slide_02.png",
       "slide_03.png",
       "slide_04.png",
-      "slide_05.png",
-      "slide_06.png"
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "A blockchain just stopped mid-hack 🛑\nBittensor's co-founder pledges to repay users after about 230,000 TAO was moved.\nPausing the chain: smart rescue or red flag? 👇\n\nSources: CryptoPotato, CryptoNews, The Defiant\n\n#crypto #bittensor #TAO #cryptohack #blockchain #cryptonews",
-    "event": "Bittensor halts its chain after an exploit moves about 230,000 TAO, and co-founder pledges to repay affected users",
-    "title": "Hacked, then the blockchain *hit pause*",
+    "caption": "An $11.4B crypto mega-deal just hit a wall 🧱\nSouth Korea says joining Naver's payments arm with Upbit's owner could hurt competition.\nSmart call or missed chance? 👇\n\nSources: CryptoNews, Bitcoin Magazine, Cointelegraph\n\n#crypto #bitcoin #upbit #southkorea #cryptonews #stablecoins",
+    "event": "South Korea's Fair Trade Commission blocks Naver Financial's $11.4 billion takeover of Upbit operator Dunamu over competition concerns",
+    "title": "South Korea just *killed* an *$11B* deal",
     "source_titles": [
-      "230,000 TAO Stolen, 91,000 Recovered: Bittensor Co-Founder Pledges to Make Victims Whole",
-      "Bittensor halts chain after 230,000 TAO exploit, co-founder pledges to repay users",
-      "Bittensor Co-Founder Reports 91,000 TAO Recovered"
+      "South Korea blocks Naver’s $11B takeover of Upbit operator Dunamu",
+      "South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks",
+      "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+      "Why South Korea Blocked Naver’s $11 Billion Upbit Deal"
     ],
     "source_urls": [
-      "https://cryptopotato.com/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole/",
-      "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/",
-      "https://thedefiant.io/news/hacks/bittensor-co-founder-reports-91-000-tao-recovered"
+      "https://cryptonews.com/news/south-korea-ftc-blocks-naver-dunamu-upbit-takeover/",
+      "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu",
+      "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://www.newsbtc.com/crypto-news/naver-upbit-deal-blocked/"
     ]
   }
 ]
