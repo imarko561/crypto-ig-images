@@ -1,46 +1,41 @@
 [
   {
-    "dir": "posts/2026-12-30/170646-1",
+    "dir": "posts/2026-12-30/190640-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 3,
-      "end": true,
-      "layout": "frame",
-      "palette": "violet",
-      "font": "grotesk",
-      "art_style": "bold flat vector illustration, thick outlines, limited bright colour palette",
+      "slides": 2,
+      "end": false,
+      "layout": "split",
+      "palette": "news",
+      "font": "archivo",
+      "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
       "slide_layouts": [
-        "center",
-        "quote",
-        "bignum"
+        "card",
+        "stat"
       ],
       "mark": false,
-      "next_word": "Next",
-      "follow_head": "Follow for *more*"
+      "next_word": "Swipe",
+      "follow_head": "Save this *post*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
+      "slide_03.png"
     ],
     "story": "story.png",
-    "caption": "An $11.4B crypto mega-deal just hit a wall 🧱\nSouth Korea says joining Naver's payments arm with Upbit's owner could hurt competition.\nSmart call or missed chance? 👇\n\nSources: CryptoNews, Bitcoin Magazine, Cointelegraph\n\n#crypto #bitcoin #upbit #southkorea #cryptonews #stablecoins",
-    "event": "South Korea's Fair Trade Commission blocks Naver Financial's $11.4 billion takeover of Upbit operator Dunamu over competition concerns",
-    "title": "South Korea just *killed* an *$11B* deal",
+    "caption": "Stock perps just hit a legal wall 🧊\nA judge froze approvals, but Kalshi's Bitcoin perp was left untouched.\nWill the CFTC win on appeal? Tell us 👇\n\nSources: Cointelegraph, CryptoSlate, NewsBTC\n\n#crypto #coinbase #kalshi #cryptoregulation #cftc #cryptonews",
+    "event": "US federal judge suspends CFTC approvals for stock perpetual contracts affecting Coinbase, Kalshi and Bitnomial; CFTC plans to appeal",
+    "title": "Holding *stock perps*? A judge just *intervened*",
     "source_titles": [
-      "South Korea blocks Naver’s $11B takeover of Upbit operator Dunamu",
-      "South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks",
-      "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-      "Why South Korea Blocked Naver’s $11 Billion Upbit Deal"
+      "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+      "US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched",
+      "Judge Blocks Coinbase and Kalshi Stock Perps. What Happens to Open Trades?"
     ],
     "source_urls": [
-      "https://cryptonews.com/news/south-korea-ftc-blocks-naver-dunamu-upbit-takeover/",
-      "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu",
-      "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://www.newsbtc.com/crypto-news/naver-upbit-deal-blocked/"
+      "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/",
+      "https://www.newsbtc.com/news/coinbase-kalshi-stock-perps-court-order/"
     ]
   }
 ]

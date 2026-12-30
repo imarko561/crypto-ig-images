@@ -1,0 +1,16 @@
+{
+  "format": "carousel",
+  "slides": 2,
+  "end": false,
+  "layout": "split",
+  "palette": "news",
+  "font": "archivo",
+  "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
+  "slide_layouts": [
+    "card",
+    "stat"
+  ],
+  "mark": false,
+  "next_word": "Swipe",
+  "follow_head": "Save this *post*"
+}
