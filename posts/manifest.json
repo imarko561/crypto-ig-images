@@ -1,44 +1,46 @@
 [
   {
-    "dir": "posts/2026-12-29/190647-1",
+    "dir": "posts/2026-12-30/170148-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 2,
+      "slides": 4,
       "end": true,
-      "layout": "poster",
-      "palette": "mint",
-      "font": "anton",
-      "art_style": "surreal conceptual art, impossible scale, clean simple composition",
+      "layout": "stat",
+      "palette": "red",
+      "font": "oswald",
+      "art_style": "photorealistic editorial news photograph, shallow depth of field, natural dramatic light",
       "slide_layouts": [
-        "bignum",
-        "band"
+        "quote",
+        "card",
+        "plain",
+        "split"
       ],
-      "mark": true,
-      "next_word": "Keep reading",
+      "mark": false,
+      "next_word": "Swipe",
       "follow_head": "Follow for *more*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
-      "slide_04.png"
+      "slide_04.png",
+      "slide_05.png",
+      "slide_06.png"
     ],
     "story": "story.png",
-    "caption": "Kazakhstan found a way to stack bitcoin: let miners dig it up 👀\n\nPower deals in, a slice of coins out. The reserve's size is still unclear.\n\nShould your country do this? 👇\n\nSources: The Defiant, NewsBTC, Cointelegraph\n\n#crypto #bitcoin #btc #bitcoinmining #kazakhstan #cryptonews",
-    "event": "Kazakhstan launches its first strategic bitcoin mining project, with part of the output going to its state crypto reserve",
-    "title": "A country getting *bitcoin* without *buying* it?",
+    "caption": "A blockchain just stopped mid-hack 🛑\nBittensor's co-founder pledges to repay users after about 230,000 TAO was moved.\nPausing the chain: smart rescue or red flag? 👇\n\nSources: CryptoPotato, CryptoNews, The Defiant\n\n#crypto #bittensor #TAO #cryptohack #blockchain #cryptonews",
+    "event": "Bittensor halts its chain after an exploit moves about 230,000 TAO, and co-founder pledges to repay affected users",
+    "title": "Hacked, then the blockchain *hit pause*",
     "source_titles": [
-      "Kazakhstan Says Mined Bitcoin Is Bound for State Reserve",
-      "Kazakhstan’s Crypto Reserve Gets Bitcoin. The Power Bill Comes First",
-      "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-      "Kazakhstan Starts Sending Mined Bitcoin to Its State Crypto Reserve"
+      "230,000 TAO Stolen, 91,000 Recovered: Bittensor Co-Founder Pledges to Make Victims Whole",
+      "Bittensor halts chain after 230,000 TAO exploit, co-founder pledges to repay users",
+      "Bittensor Co-Founder Reports 91,000 TAO Recovered"
     ],
     "source_urls": [
-      "https://thedefiant.io/news/regulation/kazakhstan-says-mined-bitcoin-is-bound-for-state-reserve",
-      "https://www.newsbtc.com/bitcoin-news/kazakhstan-crypto-reserve-bitcoin-mining/",
-      "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://beincrypto.com/kazakhstan-starts-sending-mined-bitcoin-crypto-reserve/"
+      "https://cryptopotato.com/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole/",
+      "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/",
+      "https://thedefiant.io/news/hacks/bittensor-co-founder-reports-91-000-tao-recovered"
     ]
   }
 ]
