@@ -1,44 +1,37 @@
 [
   {
-    "dir": "posts/2026-12-31/170151-1",
+    "dir": "posts/2026-12-31/170641-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 4,
-      "end": true,
-      "layout": "stack",
-      "palette": "gold",
-      "font": "bebas",
-      "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
+      "slides": 1,
+      "end": false,
+      "layout": "stat",
+      "palette": "blue",
+      "font": "anton",
+      "art_style": "retro 1980s synthwave poster art, sunset grid, chrome reflections",
       "slide_layouts": [
-        "bignum",
-        "band",
-        "split",
         "quote"
       ],
-      "mark": true,
+      "mark": false,
       "next_word": "Swipe",
-      "follow_head": "Don't miss the *next one*"
+      "follow_head": "Follow for *more*"
     },
     "images": [
       "slide_01.png",
-      "slide_02.png",
-      "slide_03.png",
-      "slide_04.png",
-      "slide_05.png",
-      "slide_06.png"
+      "slide_02.png"
     ],
     "story": "story.png",
-    "caption": "The NSA wants quantum-proof locks, faster ⏳\nIts updated notice flags the kind of math Bitcoin uses. It's a warning, not a hack.\nWill Bitcoin upgrade in time? 👇\n\nSources: The Block, Bitcoin Magazine\n\n#crypto #bitcoin #quantumcomputing #cybersecurity #cryptonews #btc",
-    "event": "NSA and four other US government offices issue an updated notice urging faster post-quantum migration, flagging elliptic-curve algorithms like those Bitcoin uses",
-    "title": "The *NSA* just flagged *Bitcoin's* kind of lock",
+    "caption": "Bitcoin got busier and emptier at once 👀\nOver Christmas week, transactions jumped 37% while fees sank to their lowest since 2020.\nHoliday blip or are users leaving? 👇\n\nSources: The Defiant, Cointelegraph\n\n#crypto #bitcoin #btc #cryptonews #onchain #blockchain",
+    "event": "Bitcoin active addresses fall 11% in a week to their lowest since 2019 while daily transactions rise 37%",
+    "title": "More Bitcoin *transactions*, fewer *users*. What?",
     "source_titles": [
-      "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
-      "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s"
+      "Bitcoin Active Addresses Fall 11% as Transactions Rise",
+      "Bitcoin active addresses fall 11% in a week to lowest since 2019"
     ],
     "source_urls": [
-      "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
-      "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration"
+      "https://thedefiant.io/news/blockchains/bitcoin-active-addresses-fall-11-as-transactions-rise",
+      "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     ]
   }
 ]
