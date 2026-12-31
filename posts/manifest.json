@@ -1,41 +1,44 @@
 [
   {
-    "dir": "posts/2026-12-30/190640-1",
+    "dir": "posts/2026-12-31/170151-1",
     "theme": "studio",
     "design": {
       "format": "carousel",
-      "slides": 2,
-      "end": false,
-      "layout": "split",
-      "palette": "news",
-      "font": "archivo",
-      "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
+      "slides": 4,
+      "end": true,
+      "layout": "stack",
+      "palette": "gold",
+      "font": "bebas",
+      "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
       "slide_layouts": [
-        "card",
-        "stat"
+        "bignum",
+        "band",
+        "split",
+        "quote"
       ],
-      "mark": false,
+      "mark": true,
       "next_word": "Swipe",
-      "follow_head": "Save this *post*"
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
-      "slide_03.png"
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png",
+      "slide_06.png"
     ],
     "story": "story.png",
-    "caption": "Stock perps just hit a legal wall 🧊\nA judge froze approvals, but Kalshi's Bitcoin perp was left untouched.\nWill the CFTC win on appeal? Tell us 👇\n\nSources: Cointelegraph, CryptoSlate, NewsBTC\n\n#crypto #coinbase #kalshi #cryptoregulation #cftc #cryptonews",
-    "event": "US federal judge suspends CFTC approvals for stock perpetual contracts affecting Coinbase, Kalshi and Bitnomial; CFTC plans to appeal",
-    "title": "Holding *stock perps*? A judge just *intervened*",
+    "caption": "The NSA wants quantum-proof locks, faster ⏳\nIts updated notice flags the kind of math Bitcoin uses. It's a warning, not a hack.\nWill Bitcoin upgrade in time? 👇\n\nSources: The Block, Bitcoin Magazine\n\n#crypto #bitcoin #quantumcomputing #cybersecurity #cryptonews #btc",
+    "event": "NSA and four other US government offices issue an updated notice urging faster post-quantum migration, flagging elliptic-curve algorithms like those Bitcoin uses",
+    "title": "The *NSA* just flagged *Bitcoin's* kind of lock",
     "source_titles": [
-      "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-      "US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched",
-      "Judge Blocks Coinbase and Kalshi Stock Perps. What Happens to Open Trades?"
+      "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+      "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s"
     ],
     "source_urls": [
-      "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/",
-      "https://www.newsbtc.com/news/coinbase-kalshi-stock-perps-court-order/"
+      "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+      "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration"
     ]
   }
 ]

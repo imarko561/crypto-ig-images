@@ -1,0 +1,18 @@
+{
+  "format": "carousel",
+  "slides": 4,
+  "end": true,
+  "layout": "stack",
+  "palette": "gold",
+  "font": "bebas",
+  "art_style": "aerial drone photograph, wide cinematic landscape, golden hour",
+  "slide_layouts": [
+    "bignum",
+    "band",
+    "split",
+    "quote"
+  ],
+  "mark": true,
+  "next_word": "Swipe",
+  "follow_head": "Don't miss the *next one*"
+}
