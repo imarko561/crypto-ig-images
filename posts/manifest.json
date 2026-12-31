@@ -1,37 +1,42 @@
 [
   {
-    "dir": "posts/2026-12-31/170641-1",
+    "dir": "posts/2026-12-31/190700-1",
     "theme": "studio",
     "design": {
-      "format": "carousel",
-      "slides": 1,
-      "end": false,
-      "layout": "stat",
-      "palette": "blue",
-      "font": "anton",
-      "art_style": "retro 1980s synthwave poster art, sunset grid, chrome reflections",
+      "format": "gallery",
+      "slides": 3,
+      "end": true,
+      "layout": "frame",
+      "palette": "violet",
+      "font": "playfair",
+      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
       "slide_layouts": [
-        "quote"
+        "imgbot",
+        "imgtop",
+        "side"
       ],
       "mark": false,
-      "next_word": "Swipe",
-      "follow_head": "Follow for *more*"
+      "next_word": "Next",
+      "follow_head": "Save this *post*"
     },
     "images": [
       "slide_01.png",
-      "slide_02.png"
+      "slide_02.png",
+      "slide_03.png",
+      "slide_04.png",
+      "slide_05.png"
     ],
     "story": "story.png",
-    "caption": "Bitcoin got busier and emptier at once 👀\nOver Christmas week, transactions jumped 37% while fees sank to their lowest since 2020.\nHoliday blip or are users leaving? 👇\n\nSources: The Defiant, Cointelegraph\n\n#crypto #bitcoin #btc #cryptonews #onchain #blockchain",
-    "event": "Bitcoin active addresses fall 11% in a week to their lowest since 2019 while daily transactions rise 37%",
-    "title": "More Bitcoin *transactions*, fewer *users*. What?",
+    "caption": "Would you pull your money out with no proof? 👀\nAn Ethereum Foundation researcher warns ~$500M in privacy pools could be drained. The break is unproven.\nLeave now or wait? 👇\n\nSources: Cointelegraph, U.Today\n\n#crypto #ethereum #cryptonews #cryptosecurity #defi #privacy",
+    "event": "Ethereum Foundation researcher Justin Drake urges users to withdraw from privacy protocols, warning about $500 million could be drained, without publishing proof",
+    "title": "\"Get your money *out now*.\" Why?",
     "source_titles": [
-      "Bitcoin Active Addresses Fall 11% as Transactions Rise",
-      "Bitcoin active addresses fall 11% in a week to lowest since 2019"
+      "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "Ethereum Researcher Urges Immediate Exit From Major Privacy Protocols"
     ],
     "source_urls": [
-      "https://thedefiant.io/news/blockchains/bitcoin-active-addresses-fall-11-as-transactions-rise",
-      "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://u.today/ethereum-researcher-urges-immediate-exit-from-major-privacy-protocols"
     ]
   }
 ]
