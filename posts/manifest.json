@@ -1,42 +1,40 @@
 [
   {
-    "dir": "posts/2026-12-31/190700-1",
+    "dir": "posts/2027-01-01/170138-1",
     "theme": "studio",
     "design": {
       "format": "gallery",
-      "slides": 3,
+      "slides": 2,
       "end": true,
-      "layout": "frame",
-      "palette": "violet",
-      "font": "playfair",
-      "art_style": "minimal still life of a single object on a solid colour background, hard shadow, studio product shot",
+      "layout": "split",
+      "palette": "mint",
+      "font": "grotesk",
+      "art_style": "isometric 3D miniature diorama, tilt-shift, tiny detailed world",
       "slide_layouts": [
-        "imgbot",
-        "imgtop",
-        "side"
+        "full",
+        "imgbot"
       ],
       "mark": false,
-      "next_word": "Next",
-      "follow_head": "Save this *post*"
+      "next_word": "More",
+      "follow_head": "Don't miss the *next one*"
     },
     "images": [
       "slide_01.png",
       "slide_02.png",
       "slide_03.png",
-      "slide_04.png",
-      "slide_05.png"
+      "slide_04.png"
     ],
     "story": "story.png",
-    "caption": "Would you pull your money out with no proof? 👀\nAn Ethereum Foundation researcher warns ~$500M in privacy pools could be drained. The break is unproven.\nLeave now or wait? 👇\n\nSources: Cointelegraph, U.Today\n\n#crypto #ethereum #cryptonews #cryptosecurity #defi #privacy",
-    "event": "Ethereum Foundation researcher Justin Drake urges users to withdraw from privacy protocols, warning about $500 million could be drained, without publishing proof",
-    "title": "\"Get your money *out now*.\" Why?",
+    "caption": "Hours into 2027 and crypto already has a suspected hack 🚨\nRelay paused services and says it's working on a fix.\nDo you revoke wallet approvals after a scare like this, or wait it out?\n\nSources: Cointelegraph, The Defiant\n\n#crypto #cryptonews #cryptohack #defi #web3security #bitcoin",
+    "event": "Crosschain service Relay pauses operations after a suspected exploit of about $11 million as 2027 begins",
+    "title": "2027's first big crypto *hack* is here",
     "source_titles": [
-      "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-      "Ethereum Researcher Urges Immediate Exit From Major Privacy Protocols"
+      "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "Relay Pauses Crosschain Service Amid Suspected Exploit"
     ],
     "source_urls": [
-      "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://u.today/ethereum-researcher-urges-immediate-exit-from-major-privacy-protocols"
+      "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit"
     ]
   }
 ]
