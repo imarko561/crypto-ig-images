@@ -1,34 +1,39 @@
 [
   {
-    "dir": "posts/2027-01-01/170715-1",
+    "dir": "posts/2027-01-01/190629-1",
     "theme": "studio",
     "design": {
-      "format": "single",
-      "slides": 0,
+      "format": "carousel",
+      "slides": 2,
       "end": false,
-      "layout": "poster",
-      "palette": "gold",
-      "font": "archivo",
-      "art_style": "surreal conceptual art, impossible scale, clean simple composition",
-      "slide_layouts": [],
-      "mark": true,
-      "next_word": "Swipe",
-      "follow_head": "Follow for *more*"
+      "layout": "stack",
+      "palette": "orange",
+      "font": "bebas",
+      "art_style": "neon-lit cyberpunk night scene, rain reflections, magenta and cyan glow",
+      "slide_layouts": [
+        "center",
+        "quote"
+      ],
+      "mark": false,
+      "next_word": "Next",
+      "follow_head": "Save this *post*"
     },
     "images": [
-      "slide_01.png"
+      "slide_01.png",
+      "slide_02.png",
+      "slide_03.png"
     ],
     "story": "story.png",
-    "caption": "Did someone know the strikes were coming? 👀\n61 new wallets bet early, and a US senator wants Polymarket's answers. Insider trading isn't proven.\nShould betting on military action even be allowed?\n\n▪️ BETINT found 61 new wallets that bet early on US strikes on Cuba.\n▪️ Sen. Blumenthal asked Polymarket's CEO for answers and told the company to keep its logs.\n▪️ He calls Polymarket a \"notorious haven\" for insider trading. The bets aren't proof of it.\n\nSources: CryptoNews, The Block\n\n#crypto #polymarket #predictionmarkets #cryptonews #insidertrading #regulation",
-    "event": "US Senator Blumenthal presses Polymarket's CEO over suspicious bets placed ahead of US strikes on Cuba",
-    "title": "*61 new wallets* bet early on Cuba strikes",
+    "caption": "Kalshi's legal bill is running by the day ⏱️\nA Washington judge found the prediction market in contempt, with fines backdated to Nov. 5.\nShould states get to block prediction markets? 👇\n\nSources: CryptoNews, The Defiant\n\n#crypto #kalshi #predictionmarkets #cryptonews #regulation #fintech",
+    "event": "Washington state judge holds prediction market Kalshi in contempt, fining it $125,000 plus $120,000 a day",
+    "title": "This fine grows *$120,000* every single *day*",
     "source_titles": [
-      "Blumenthal Demands Answers From Polymarket CEO Over Cuba-Strike Bets",
-      "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba"
+      "Washington judge holds Kalshi in contempt, fines it $125,000 plus $120,000 a day",
+      "Washington Judge Fines Kalshi $120,000 a Day for Contempt"
     ],
     "source_urls": [
-      "https://cryptonews.com/news/blumenthal-polymarket-cuba-bets/",
-      "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102"
+      "https://cryptonews.com/news/kalshi-contempt-washington-brokers-120000-daily/",
+      "https://thedefiant.io/news/regulation/washington-judge-fines-kalshi-120-000-a-day-for-contempt"
     ]
   }
 ]
